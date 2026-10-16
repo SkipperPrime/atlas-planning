@@ -30,9 +30,9 @@ acceptance, or closure.
 
 - Historical coverage: ATLAS-001 through ATLAS-037; see the [historical index](milestones/historical/Atlas_001-037_History.md).
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.
-- Most recently closed product milestone: [ATLAS-038](milestones/ATLAS-038.md), Accepted / Closed (2026-10-15); published Atlas checkpoint `64f436f705caae5c65800865e7abd1bb0081ab3c`.
-- Current milestone: [ATLAS-039](milestones/ATLAS-039.md), Proposed; planning accepted, implementation not authorized.
-- Forward work: [ATLAS-039 onward](roadmap/Atlas_Forward_Roadmap.md).
+- Most recently closed product milestone: [ATLAS-039](milestones/ATLAS-039.md), Closed (2026-10-16); verified local implementation `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
+- Next priorities: Bumper, Slate, Audio, then final Movie acceptance; identifiers and implementation kickoffs remain unassigned. ATLAS-040 retains Performance & Optimization.
+- Forward work: [Remaining Movie work and future milestones](roadmap/Atlas_Forward_Roadmap.md).
 - Canonical implementation: [Atlas](https://github.com/SkipperPrime/atlas).
 - Planning architecture and deferrals: [planning ADR index](decisions/README.md).
 - Implementation technical decisions: [Atlas ADR index](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/README.md).

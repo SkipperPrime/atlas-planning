@@ -13,7 +13,7 @@ implementation repository; prospective scope and governance live here.
 | ATLAS-035–037 | Closed/accepted product milestones; ATLAS-036 and ATLAS-037 checkpoints are verified below. |
 | ATLAS-PLANNING-001 | Accepted / Closed; original planning checkpoint `419dae60ceb24137d0535a01926c2266c2355680`. |
 | ATLAS-038 | Accepted / Closed 2026-10-15; implementation published and verified on Atlas `origin/main` at `64f436f705caae5c65800865e7abd1bb0081ab3c`. |
-| ATLAS-039 | Proposed; planning architecture accepted in ADR-0065, implementation not authorized. See [milestone plan](../milestones/ATLAS-039.md) and [deferred layout capabilities](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md). |
+| ATLAS-039 | Closed 2026-10-16 under explicit conditional closeout authority; live layout, ordered Movie recording and retained preview passed. Implementation `71153eafa7194e3fd62781552090e2ad9028a1ea` remains local/unpublished. See [acceptance and qualified recorder evidence](../milestones/ATLAS-039.md) and [deferred capabilities](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md). |
 | ATLAS-040 | Provisional; Performance & Optimization remains the established candidate assignment. |
 
 ## Verified recent implementation checkpoints
@@ -22,6 +22,7 @@ implementation repository; prospective scope and governance live here.
 |---|---|---|
 | ATLAS-036 | `6096d0a786029fcfd7af85d725e8544c3ce4a7bf` | [Movie closeout](https://github.com/SkipperPrime/atlas/blob/main/docs/audits/ATLAS-036-CLOSEOUT.md) |
 | ATLAS-037 | `da47e71f3bac50a61f8c597dfb4358793ed27103` | [Projection closeout](https://github.com/SkipperPrime/atlas/blob/main/docs/audits/ATLAS-037-CLOSEOUT.md) |
+| ATLAS-039 | `71153eafa7194e3fd62781552090e2ad9028a1ea` (local, unpublished) | [Final UX and acceptance](https://github.com/SkipperPrime/atlas/blob/71153eafa7194e3fd62781552090e2ad9028a1ea/docs/audits/ATLAS-039D-ACCEPTANCE.md) |
 
 The later maintenance checkpoint `d15cce1f7ac7b166f320c8db2bd44d5ea00c946c` consolidates the
 accepted history on implementation `main`; it is not the ATLAS-037 acceptance checkpoint.

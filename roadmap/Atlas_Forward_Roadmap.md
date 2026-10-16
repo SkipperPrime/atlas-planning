@@ -13,17 +13,25 @@ acceptance criteria.
 
 ## ATLAS-039 — Application Layout Providers & Project Layout Presets
 
-**Status: Proposed; planning only.** Establish the minimal Maya + Aria provider, Project-owned
-Layout Presets, capture/authoring, explicit independent application, and Movie execution point.
+**Status: Closed (2026-10-16).** The Maya + Aria provider, Project-owned presets, reusable
+authoring, explicit application and ordered Movie overrides are implemented. D verified all 14
+Movie steps, native recording and retained playback. Implementation `71153eafa7194e3fd62781552090e2ad9028a1ea` is local/unpublished;
+closure follows the user's conditional 039D authority.
 See [ATLAS-039](../milestones/ATLAS-039.md),
 [ADR-0065](../decisions/0065-application-layout-providers-and-project-layout-presets.md), and the
 discoverable [deferred capabilities register](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md).
 
-After 039 closes, continue with the remaining Movie priorities. Their milestone identifiers remain
+Continue with **Bumper, Slate, Audio, then final end-to-end Movie acceptance**. Their milestone identifiers remain
 unassigned until a later planning decision; do not assign them ATLAS-040, which remains Performance
 & Optimization.
 
 The earlier [proposed recording-consistency scope](https://github.com/SkipperPrime/atlas-planning/blob/acecf77cd4cb9bbd54658117e67e0c411bdbed6c/roadmap/Atlas_Forward_Roadmap.md) is retained in history. Its broader provider/editor/restoration proposals are deferred under ADR-0066; the accepted ADR-0065 governs current scope and explicit application semantics. Broader Aria 2.0 content-production refinements remain deferred, unnumbered candidate work.
+
+The historical native Start Recording rejection did not recur in D; its root cause remains unknown.
+Rejection-only diagnostics now preserve the actual failed matching condition without relaxing custody.
+The successful capture has unresolved `display-callback-order` interaction-clock correlation. Carry
+that qualified evidence into final Movie acceptance; do not treat it as a Layout Provider defect or
+claim all Movie timing/presentation work passed. See the [039 closeout](../milestones/ATLAS-039.md).
 
 ## ATLAS-040 — Performance & Optimization
 

@@ -35,3 +35,11 @@ This record is the discoverable planning register for deferred application-layou
 Future milestone assignment requires a separate roadmap decision based on observed provider,
 authoring, portability, or execution needs. Bumper, Slate, Audio, and final end-to-end Movie
 acceptance retain priority after the ATLAS-039 Maya + Aria proof.
+
+## Bounded promotion — 2026-10-16
+
+[ATLAS-041](../milestones/ATLAS-041.md) / [ADR-0067](0067-composable-layout-subtasks.md) authorize
+ordered developer-authored operations in existing presets, exact-code testing/verification and Movie
+overrides, plus only the Maya Tutorial Layout subset. This is not a public provider SDK, universal
+docking, a new approval service or automatic adapter generation. Remaining capabilities above stay
+deferred; ATLAS-039 closeout and its historical exclusions are unchanged.

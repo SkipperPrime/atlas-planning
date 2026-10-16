@@ -15,6 +15,7 @@ implementation repository; prospective scope and governance live here.
 | ATLAS-038 | Accepted / Closed 2026-10-15; implementation published and verified on Atlas `origin/main` at `64f436f705caae5c65800865e7abd1bb0081ab3c`. |
 | ATLAS-039 | Closed 2026-10-16 under explicit conditional closeout authority; live layout, ordered Movie recording and retained preview passed. Implementation `71153eafa7194e3fd62781552090e2ad9028a1ea` remains local/unpublished. See [acceptance and qualified recorder evidence](../milestones/ATLAS-039.md) and [deferred capabilities](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md). |
 | ATLAS-040 | Provisional; Performance & Optimization remains the established candidate assignment. |
+| ATLAS-041 | In Progress; explicitly authorized [Composable Layout Sub-Tasks](../milestones/ATLAS-041.md), governed by ADR-0067. Live acceptance pending. |
 
 ## Verified recent implementation checkpoints
 

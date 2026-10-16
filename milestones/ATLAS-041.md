@@ -1,0 +1,85 @@
+# ATLAS-041 — Composable Layout Sub-Tasks
+
+**Status:** In Progress
+**Authorization:** Explicit user Composable Layout Sub-Tasks planning and implementation kickoff.
+**Architecture:** [ADR-0067](../decisions/0067-composable-layout-subtasks.md), extending ADR-0065.
+**Baseline:** Atlas `71153ea`; planning `848e1f6`, both clean and unchanged after fetch.
+**Implementation branch/worktree:** `feature/atlas-041-layout-subtasks`, sibling `atlas-041`.
+**Acceptance disposition:** Not yet accepted; defined live proof is mandatory before completion.
+**Dependencies:** Existing 039 presets, owned Maya/Aria provider, host Python authority and Movie directive.
+**Boundary:** No canonical data mutation, implicit execution, new provider/Task/Scenario engine or host approval service.
+
+## Implementation plan
+
+> Use the existing execution workflow with focused tests before each implementation increment.
+
+**Goal:** Developers compose/test small application layout operations; Movies reuse them with local overrides.
+**Architecture:** One Project Layout Preset store and provider path. Legacy geometry remains valid;
+composable bodies carry ordered values and sparse Movie overrides. Host code authority remains explicit.
+**Stack:** Existing TypeScript/React, Node host, Maya Python/Qt bridge, Vitest and opt-in live harness.
+**Spec:** [ADR-0067](../decisions/0067-composable-layout-subtasks.md) and the explicit kickoff.
+
+### A — Catalog and persistence
+
+- Add `src/core/layout-subtasks.ts`: 18 descriptors, typed property validation, stable sub-task IDs,
+  exact effective fingerprints and sparse override resolution. Unsupported provider capability is explicit.
+- Extend `src/core/application-layout.ts`, `src/project/layout-presets.ts` and authoring actions with
+  a composable preset body, bounded code/sequence sizes and optimistic save. Legacy geometry stays valid.
+- Tests: catalog IDs/schema, persistence/reload, invalid code/properties/duplicate IDs, reorder/disable,
+  override resolution/reset/unknown IDs, unchanged legacy fingerprints and geometry execution.
+- Verify focused catalog/store tests and TypeScript before committing this phase.
+
+### B — Sub-Task authoring and independent testing
+
+- Extend existing host authoring actions and `LayoutPresets.tsx`; share a focused sub-task editor for
+  Project authoring and Movie inheritance. No new top-level workspace or state framework.
+- Test Sub-Task accepts an explicit draft snapshot, validates compatibility/ownership, uses the same
+  execution function as Test Layout Preset/Apply, and returns evidence bound to that snapshot.
+- Extend the existing host code authority with distinct layout source provenance, keeping all existing
+  Task authorization behavior. A trusted host exact-approval adapter defaults to deny; UI never approves.
+- Tests: edit/save without apply, list operations, stale test invalidation, missing session, code changes,
+  expired/mismatched approvals, verification failure and fail-stop evidence, existing Task authority.
+
+### C — Maya + Aria proof
+
+- Extend only existing application provider/bridge layout capabilities needed by the verified APIs.
+- Implement the tutorial workspace subset; catalog support does not imply all operations are implemented.
+- Use a saved Python camera operation with explicit verification for the developer-code proof.
+- Test provider selection and outcomes with controlled doubles first; then one purposeful owned session
+  to author/test/revise/retest/save/apply the whole layout and verify native docking or honest fallback.
+- Preserve source scene, trusted profile and canonical Project hashes. No repeated launches without a hypothesis.
+
+### D — Movie consumption and Library UX
+
+- Extend existing Movie directive/planner/runtime to carry sparse sub-task overrides; resolve same host
+  execution function and retain exact order and existing recording behavior.
+- Replace `MovieAvailableLibrary.tsx` stacked groups with Resource Type/Library/Search and one flex list;
+  Launcher Profile Add uses an existing canonical Launch Application TaskUse with local properties.
+- Tests: reference/override persistence, reset, preset immutability, stale/missing sources, sequence and
+  code authorization, selector/search/library switching without assembly changes and existing Movies.
+
+### E — Acceptance and checkpoint
+
+- Browser proof in a disposable Project: create, author code/properties, independent tests, save/reload,
+  apply, Movie overrides/reset/save/reload and explicit ordered execution.
+- Live Maya + Aria proof must verify visible and queried workspace state, exact approved code provenance,
+  parameter/code change invalidation, preset immutability and source/canonical data preservation.
+- Run focused phase regressions, TypeScript and production build; review changed files and exact evidence.
+- Commit implementation separately from planning. No implementation push. Keep this milestone open if
+  live criteria fail or authority/capability blockers remain; record limitations without reopening 039.
+
+## Review focus
+
+- Changing verification code or parameters must invalidate approval and prior test evidence.
+- Unknown/deleted sub-task override identities must fail rather than bind by array index.
+- Disabled unsupported operations must not execute; enabled unsupported operations must fail clearly.
+- Code failure after partial application must retain prior receipts and stop subsequent sub-tasks.
+- Launcher-library insertion must not fabricate canonical Tasks or imply profile selection launches.
+
+## Deferred and roadmap
+
+[ADR-0066](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md) retains
+additional providers, broader docking/workspaces, visual editing, learning/generation and advanced
+portability/restoration. Only the bounded developer-code composition and Maya proof are promoted here.
+ATLAS-039 stays Closed. ATLAS-040 stays Performance & Optimization. Bumper, Slate, Audio and broader final
+Movie acceptance stay unnumbered next priorities; this milestone adds none of those features.

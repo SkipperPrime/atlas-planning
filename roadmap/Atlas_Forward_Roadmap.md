@@ -39,6 +39,14 @@ claim all Movie timing/presentation work passed. See the [039 closeout](../miles
 synthesis context preparation, and Projection responsiveness. Use measured production workloads
 to prioritize changes; this is not an authorization for a broad architecture redesign.
 
+## ATLAS-041 — Composable Layout Sub-Tasks
+
+**Status: In Progress.** Explicitly authorized bounded extension: ordered developer-authored layout
+operations, exact-code authorization/test evidence, Maya + Aria proof, Movie overrides and unified
+resource selection. See [milestone](../milestones/ATLAS-041.md) and [ADR-0067](../decisions/0067-composable-layout-subtasks.md).
+ATLAS-039 stays closed; ATLAS-040 keeps its assignment. Bumper, Slate, Audio and final Movie acceptance
+remain next after this bounded extension; no committed dates or new provider work.
+
 ## Future directions — unnumbered
 
 - Atlas setup, design, and implementation workflow.

@@ -107,3 +107,10 @@ ATLAS-039 closes after an existing Maya scene and Aria windows can be arranged, 
 deliberately changed, and restored through independent preset application with verified results,
 including invocation at the intended point in Movie execution. Bumper, Slate, Audio, and final
 end-to-end Movie acceptance remain subsequent Movie roadmap work.
+
+## Amendment — 2026-10-16, composable developer-authored layouts
+
+[ADR-0067](0067-composable-layout-subtasks.md) extends the preset body with ordered, independently
+testable Layout Sub-Tasks and sparse Movie code/property overrides under existing host authority.
+The capture-first/no-author-scripts wording above records ATLAS-039 scope; it is not a claim that
+capture reconstructs arbitrary workspaces. Geometry presets and the closed 039 acceptance remain valid.

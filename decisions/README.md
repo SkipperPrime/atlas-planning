@@ -56,6 +56,8 @@ to an existing Atlas ADR is sufficient and follow the Atlas ADR convention.
 |---|---|---|
 | [ADR-0065](0065-application-layout-providers-and-project-layout-presets.md) | Accepted planning decision | Separate application startup, provider-owned layout mechanisms, Project-owned desired-state presets, explicit application, and ordered Movie execution. |
 | [ADR-0066](0066-application-layout-deferred-authoring-providers-and-automation.md) | Accepted deferred-decision record | Keep broader providers, visual authoring, automation, learning, and advanced execution capabilities discoverable and deferred. |
+| [ADR-0067](0067-composable-layout-subtasks.md) | Accepted extension | Composable preset sub-tasks, explicit code authority, independent testing and Movie-local overrides; ATLAS-041. |
 
 ATLAS-039 is governed by [ADR-0065](0065-application-layout-providers-and-project-layout-presets.md)
 and links the separate [deferred-capabilities record](0066-application-layout-deferred-authoring-providers-and-automation.md).
+

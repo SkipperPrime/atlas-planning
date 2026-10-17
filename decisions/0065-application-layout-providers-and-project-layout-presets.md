@@ -114,3 +114,11 @@ end-to-end Movie acceptance remain subsequent Movie roadmap work.
 testable Layout Sub-Tasks and sparse Movie code/property overrides under existing host authority.
 The capture-first/no-author-scripts wording above records ATLAS-039 scope; it is not a claim that
 capture reconstructs arbitrary workspaces. Geometry presets and the closed 039 acceptance remain valid.
+
+## Clarification — 2026-10-17, Project configuration authoring
+
+The [ADR-0067 authoring amendment](0067-composable-layout-subtasks.md#amendment--2026-10-17-authoritative-project-authoring-and-movie-eligibility)
+clarifies Project-owned proposed Launcher definitions alongside host-owned approved
+execution profiles. In-place authoring never edits or approves the trusted host revision.
+Movies retain explicit approved references and independently ordered layout directives.
+The original ATLAS-039 discovery table and accepted closeout remain historical evidence.

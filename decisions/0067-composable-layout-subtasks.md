@@ -87,3 +87,41 @@ Other providers, full catalog implementations, visual workspace design, universa
 LLM generation/learning, advanced portability/rollback and broad host approval infrastructure remain
 under ADR-0066. Bumper, Slate, Audio and final Movie acceptance remain next priorities after this bounded
 extension. ATLAS-040 remains the Performance & Optimization candidate; no new delivery dates are promised.
+
+## Amendment — 2026-10-17, authoritative Project authoring and Movie eligibility
+
+The ATLAS-041 authoring refinement establishes **Studio → Launchers & Layouts** as
+its authoritative Project resource-authoring surface. A selected Launcher provides
+Properties and Layout Presets tabs; there is no Atlas-versus-Project library selector
+in this workspace. Project Launcher configurations and Layout Presets are Project
+resources. **Studio → Movies** consumes approved launcher references and saved
+presets with occurrence-local overrides; it does not modify their source definitions.
+
+A host profile may seed an editable proposed Project Launcher configuration in the
+same inspector. Save persists that proposal in the existing non-executable Project
+draft store, associated with the originating host/profile revision where known.
+The provenance reference does not grant authority. Existing approved host execution
+revisions remain immutable to this workflow; saved changes require separate host
+review/registration before execution. Existing Movies never silently move to a pending
+configuration. Supported public fields are editable; sensitive or host-only settings
+remain explicitly identified as host-managed. No new approval service is authorized.
+
+Selecting a saved Layout Preset directly opens its editor. Selecting, editing,
+saving, tab switching and Movie insertion never execute a launcher, layout or code.
+Unsaved edits and Project identity must survive background discovery and be protected
+when navigating away. Read-only enumeration may validate Project identity/resource
+ownership without reconstructing unrelated accepted knowledge; write and execution
+validation remain authoritative.
+
+Movie authoring eligibility is evaluated at the proposed insertion position or an
+existing layout occurrence: an enabled compatible approved Launch Application must
+precede it in the declared assembly. A Movie profile association alone is insufficient.
+Scenario launches count only when resolvable through the existing execution planner.
+Disabled, later, unresolved or incompatible launch context produces actionable feedback,
+not automatic launch insertion/reordering. Runtime remains responsible for owned-session,
+provider, actual-window, code-authorization and verification checks.
+
+Cross-Project shared Launcher/Preset libraries remain deferred under
+[ADR-0066](0066-application-layout-deferred-authoring-providers-and-automation.md).
+This amendment preserves the earlier accepted trust boundaries and ATLAS-039 closeout;
+it neither changes the execution engine nor establishes full ATLAS-041 live acceptance.

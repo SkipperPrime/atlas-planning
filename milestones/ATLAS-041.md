@@ -200,3 +200,53 @@ switching test expectations reproduce on untouched `1e17704`; actual save/reload
 acceptance is separately evidenced. ADR-0067 remains accepted, ATLAS-039 remains closed, and deferred
 capabilities remain in ADR-0066. Bumper, Slate, Audio and final Movie acceptance retain priority.
 No implementation or planning push is authorized by this checkpoint.
+
+
+## Authoring refinement authorization — 2026-10-17
+
+Lifecycle remains **In Progress**. The user's bounded refinement authorizes direct
+Project Launcher configuration editing, immediate preset editing, assembly-aware Movie
+eligibility, Resources presentation and measured discovery/state-retention fixes.
+[ADR-0067's amendment](../decisions/0067-composable-layout-subtasks.md#amendment--2026-10-17-authoritative-project-authoring-and-movie-eligibility)
+records the authoring/consumption/host-approval distinction;
+[ADR-0066](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md#deferred-addition--2026-10-17-cross-project-resource-libraries)
+keeps cross-Project resource libraries deferred. No new milestone or approval service.
+
+Canonical Aria Human Review now includes the separately authorized
+`layout-preset.c2d80166-2dc6-4ac7-a50f-590792273db5`, Maya + Aria Tutorial Layout,
+with five sub-tasks. Earlier zero-preset inventories above describe their dated
+checkpoints, not the present collection. Preserve this resource and existing Movies;
+write/reload acceptance uses disposable Projects.
+
+The live arrangement, explicit developer-code approval/retest and recording/preview
+blockers above remain open; this authoring checkpoint cannot close ATLAS-041.
+
+### Verified authoring checkpoint
+
+Implementation: `4d3d57c` on `feature/atlas-041-layout-subtasks` (not pushed).
+Evidence: `atlas-041/docs/audits/ATLAS-041-AUTHORITATIVE-AUTHORING.md`, including
+normal/narrow Chrome screenshots and persistence/measurement details.
+
+- Direct public Launcher editing saves a pending Project revision linked to its
+  source approved host revision. Host configuration and existing Movie references
+  stay unchanged. Host-only settings remain explicitly limited; no new approval service.
+- Preset selection opens its editor immediately. Dirty editors have coordinated
+  navigation guards; Properties/Layout Presets selection survives Studio navigation.
+- Movie layout eligibility checks the earlier enabled compatible launch sequence,
+  including deterministically resolved Scenarios. Existing directives update their
+  feedback after reordering, disabling or removing launches; runtime remains final authority.
+- Resource refresh controls follow results. Launcher draft enumeration improved
+  from 50.305 seconds to 21.2 ms by reusing the existing Project identity reader.
+  Movie preset selection measured 2.8 ms after a 3.218-second background fetch;
+  subsequent switching measured 1.7 ms. Full Project startup remains a separate cost.
+- **249 focused tests in 26 suites**, TypeScript checking and production build passed.
+  Disposable Launcher, preset and Movie save/reload/host-restart checks passed with
+  identities and content intact. Movie overrides remained separate from source presets.
+- Canonical **11 Movies**, the five-step Tutorial Layout, all 4,013 non-cache Project
+  files and the approved host configuration were preserved byte-for-byte. No live
+  application/code execution was performed. Native confirmation dismissal could not
+  be asserted from the CLI (it returned acceptance); controlled browser cancellation
+  and focused navigation tests verified retained edits, as documented in the audit.
+
+Lifecycle remains **In Progress** with the same live acceptance blockers. Bumper,
+Slate, Audio and final Movie acceptance remain outside this bounded refinement.

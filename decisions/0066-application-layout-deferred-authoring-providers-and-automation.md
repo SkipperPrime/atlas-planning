@@ -43,3 +43,12 @@ ordered developer-authored operations in existing presets, exact-code testing/ve
 overrides, plus only the Maya Tutorial Layout subset. This is not a public provider SDK, universal
 docking, a new approval service or automatic adapter generation. Remaining capabilities above stay
 deferred; ATLAS-039 closeout and its historical exclusions are unchanged.
+
+## Deferred addition — 2026-10-17, cross-Project resource libraries
+
+Shared Launcher and Layout Preset libraries could reduce repeated authoring across
+Projects. They are excluded from ATLAS-041 because Project-owned definitions already
+satisfy its bounded workflow. They depend on explicit import/reference ownership,
+versioning, compatibility and host approval boundaries. This is a possible future
+enhancement, not a committed milestone or delivery date. Launchers & Layouts has no
+shared-library selector in ATLAS-041; Movies retain only existing supported libraries.

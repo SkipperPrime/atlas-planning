@@ -83,3 +83,47 @@ additional providers, broader docking/workspaces, visual editing, learning/gener
 portability/restoration. Only the bounded developer-code composition and Maya proof are promoted here.
 ATLAS-039 stays Closed. ATLAS-040 stays Performance & Optimization. Bumper, Slate, Audio and broader final
 Movie acceptance stay unnumbered next priorities; this milestone adds none of those features.
+
+## Implementation checkpoint — 2026-10-16
+
+**Lifecycle:** In Progress; not accepted or closed.
+**Implementation:** `1e17704e4cb54a9434c8bcc20a641383a38ec12b` on `feature/atlas-041-layout-subtasks`, local/unpublished.
+**Planning foundation:** `63dbcfd`; accepted 039 history remains untouched.
+**Audit:** Atlas `docs/audits/ATLAS-041-LAYOUT-SUBTASKS.md` at that implementation checkpoint.
+
+A/B/D infrastructure is present: all 18 descriptors; ordered, bounded Project sub-task bodies;
+provider/Python implementation and verification; independent test actions and exact-evidence
+invalidation; sparse Movie property/code/verification overrides and reset; unified Resource Type /
+Library / Search; explicit canonical Launch TaskUse insertion. Geometry-only resources remain valid.
+Seven Maya operation types have implementations; this does not establish all target combinations or
+final native docking acceptance. No default custom-code approval is issued by the stock host.
+
+**Verification:** 417 focused tests across 19 suites passed in a sequential run; TypeScript and
+production build passed. A preceding concurrent run hit the existing 10ms Task-admission test deadline
+before admission; its isolated 27-test suite and the complete sequential rerun passed. The existing
+Vite large-chunk warning remains. Browser acceptance on a disposable Project verified editing/code
+save, Movie override/reset/save/reload, selector switching and explicit Launcher Add, without implicit
+launch/apply. All 4012 canonical non-cache files remained byte-identical; no new canonical resources.
+
+**Live evidence:** The final bounded Maya run verified maximize, visible Outliner/Perspective,
+actual renderer/camera, and Open Aria. Native right docking exists, but relative sizing failed honestly:
+1037px requested, 1812px observed. Earlier receipts measured an inner control and are explicitly
+superseded by contradictory visual evidence. Verification now rejects occluded/wrong renderer and
+inner-only dock-width matches. Cleanup receipt was unconfirmed; subsequent inspection found the owned
+process gone. Source-scene and approved-profile hashes remained unchanged.
+
+**Remaining acceptance:**
+
+1. Establish reliable 27% visible Aria placement and reverify the complete effective workspace,
+   including the Movie camera override. Do not label floating placement as docking.
+2. Obtain existing-policy approval for the exact developer implementation/verification/parameters;
+   demonstrate independent test, edit/approval invalidation, retest, save, full apply and Movie execution.
+   The trusted host injection boundary exists, but no host approval issuer/configuration adapter was
+   added. Saving or selecting code is not authorization; submitted live-snippet approval is pending.
+3. Complete the end-to-end Movie/capture proof. The exploratory Movie reached both ordered layout
+   occurrences but its old verification receipts are superseded; Capture Screen State rejected the
+   modified native title. No custody/geometry/title safeguard was weakened and no recorder redesign
+   was attempted.
+
+These are acceptance blockers, not a claim of milestone completion. The live reports and disposable
+browser screenshot are indexed in the implementation audit. No implementation or planning push was made.

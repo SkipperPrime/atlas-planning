@@ -60,4 +60,3 @@ to an existing Atlas ADR is sufficient and follow the Atlas ADR convention.
 
 ATLAS-039 is governed by [ADR-0065](0065-application-layout-providers-and-project-layout-presets.md)
 and links the separate [deferred-capabilities record](0066-application-layout-deferred-authoring-providers-and-automation.md).
-

@@ -48,7 +48,7 @@ steps, failed step, exact effective definitions/fingerprints and relevant bounde
 application is reported; rollback remains deferred. Only explicitly authored operations may open windows.
 
 Movie Apply Layout Preset occurrences keep the Project preset reference and sparse overrides keyed by
-stable sub-task ID. Properties and implementation code can be overridden/reset independently; the saved
+stable sub-task ID. Properties, implementation code and verification code can be overridden/reset independently; the saved
 preset never mutates. No occurrence-level insertion/reordering. Preflight detects missing/incompatible
 presets, stale overrides and code authority requirements; dispatch rechecks the exact current basis.
 Execution remains at the authored Movie cursor with existing recording boundaries.

@@ -34,46 +34,48 @@ planning/implementation commits, no push. No canonical Project writes or implici
 
 ## B — Public plugin and Maya registration
 
-- [ ] Add `src/application-plugins/api.ts` and `registry.ts`: immutable metadata,
+- [x] Add `src/application-plugins/api.ts` and `registry.ts`: immutable metadata,
   optional versioned capabilities, explicit unsupported errors, trusted registration,
   duplicate/API-version rejection. Registry has no concrete plugin imports.
-- [ ] Add Maya implementation/composition registration; move the existing environment
+- [x] Add Maya implementation/composition registration; move the existing environment
   factory and profile-specific admission behind it. Host startup registers explicitly.
-- [ ] Adapt inventory, authoring and Movie environment resolution to registry metadata.
+- [x] Adapt inventory, authoring and Movie environment resolution to registry metadata.
   Preserve legacy profile adapter/provider aliases only in the Maya implementation.
-- [ ] Add architecture/dependency, Maya/public-registration, mock capability, ownership,
+- [x] Add architecture/dependency, Maya/public-registration, mock capability, ownership,
   unsupported and existing launch regression tests. Run those and TypeScript.
-- [ ] Publish contract and minimal mock registration example with trust limitations.
+- [x] Publish contract and minimal mock registration example with trust limitations.
 
 ## C — Authorized code and registered operations
 
-- [ ] Adapt existing exact-code dispatch to plugin preparation/dispatch capabilities.
+- [x] Adapt existing exact-code dispatch to plugin preparation/dispatch capabilities.
   Keep final host authorization callback, immutable effective context and owned-session checks.
-- [ ] Add `core/registered-layout-operations.ts`, `project/registered-layout-operations.ts`:
+- [x] Add `core/registered-layout-operations.ts`, `project/registered-layout-operations.ts`:
   strict bounded schema, immutable positive revisions, pinned dependencies, Project
   ownership and conflict-safe registration/read/resolve API. Use existing Project store conventions.
-- [ ] Extend sub-task uses with `definitionRef: {id, revision, digest}`. Resolve exact
+- [x] Extend sub-task uses with `definitionRef: {id, revision, digest}`. Resolve exact
   revision before applying sparse overrides; reject stale/missing pins and altered code.
-- [ ] Extend existing host/resource endpoints and editor chooser/controls. No execution
+- [x] Extend existing host/resource endpoints and editor chooser/controls. No execution
   from registration, selection or Save. Existing inline definitions remain valid.
-- [ ] Test schema, revision conflicts, dependency cycles/missing pins, Project isolation,
+- [x] Test schema, revision conflicts, dependency cycles/missing pins, Project isolation,
   generated controls, independent tests, exact-code invalidation and legacy compatibility.
 
 ## D — Portable packages
 
-- [ ] Add versioned definition/preset package validation and dependency closure. Explicit
+- [x] Add versioned definition/preset package validation and dependency closure. Explicit
   destination profile rebinding; no grants, sessions, secrets or plugin packages.
-- [ ] Prevalidate all conflicts, use locked Project writes, retain existing revisions,
+- [x] Prevalidate all conflicts, use locked Project writes, retain existing revisions,
   expose basic JSON import/export in the existing authoring surface.
-- [ ] Test round trips, transitive pins, tampered digest, conflicting revision, missing
+- [x] Test round trips, transitive pins, tampered digest, conflicting revision, missing
   plugin, foreign Project, oversized/invalid JSON and no execution/authorization effects.
 
 ## E — Maya/Aria operations and live proof
 
-- [ ] Research official Maya modelEditor, hardwareRenderingGlobals, workspaceControl
+- [x] Research official Maya modelEditor, hardwareRenderingGlobals, workspaceControl
   semantics and compare harness implementation. Record precise supported properties.
-- [ ] Supply two registerable reference definitions: viewport configuration and side-panel
-  tab docking. Verify actual renderer values, tab ancestry and visible width after settling.
+- [x] Supply two registerable reference definitions: viewport configuration and side-panel
+  tab docking, with code to inspect renderer values, tab ancestry and settled visible allocation.
+- [ ] Execute those definitions in live Maya and verify the visible and native results. No authored
+  relative-width control is exposed for the shared tab group; its supported semantics remain unproven.
 - [ ] In disposable data, explicitly launch approved Maya; prepare exact approval requests
   for code/properties and revised code. Obtain host authorization before dispatch.
 - [ ] Test/revise/reapprove/retest, save/reload and apply full preset with visible and queried
@@ -83,9 +85,9 @@ planning/implementation commits, no push. No canonical Project writes or implici
 
 - [ ] Disposable Movie references saved pinned definitions, property/code overrides execute
   through the same plugin, original resources remain unchanged, evidence binds exact effective values.
-- [ ] Focused plugin/authority/store/UI/import/Movie regressions, TypeScript and build.
-- [ ] Browser acceptance and canonical before/after hashes; retain host profile and scenes.
-- [ ] Implementation audit/commit then planning checkpoint separately. Keep 041 open unless
+- [x] Focused plugin/authority/store/UI/import/Movie regressions, TypeScript and build.
+- [x] Browser acceptance and canonical before/after hashes; retain host profile and scenes.
+- [x] Implementation audit/commit then planning checkpoint separately. Keep 041 open unless
   mandatory live gates pass. Preserve 039 closeout, 040 assignment and remaining Movie priorities.
 
 ## Review focus
@@ -95,3 +97,27 @@ planning/implementation commits, no push. No canonical Project writes or implici
 - A plugin/session/runtime mismatch fails before dispatch even when code text matches a grant.
 - A partial import cannot publish a preset whose dependency closure is incomplete.
 - Geometry/inline legacy data retains its identities and semantics without canonical migration.
+
+## Checkpoint — 2026-10-17
+
+Implementation `00a2942` on `feature/atlas-041-layout-subtasks` is committed locally, not
+pushed. Authority preceded implementation in planning commit `f443761`. Evidence:
+[`ATLAS-041-APPLICATION-PLUGINS.md`](../../atlas-041/docs/audits/ATLAS-041-APPLICATION-PLUGINS.md).
+
+- Public optional plugin capabilities and trusted registration are implemented; Maya
+  uses that public API. A non-Python mock verifies the same authorized dispatch path.
+- Registered immutable definitions, pinned dependencies, generated authoring controls,
+  preset/Movie overrides, and validated package import/export are implemented.
+- 459 tests in 25 suites, TypeScript and production build passed. Browser registration,
+  property/code save, export/import, reload and full host restart passed in disposable
+  data. Three preset identities and five definition revisions remained unchanged.
+- Canonical 11 Movies remained visible in Studio; all 4,013 non-cache Project files
+  and the approved host profile matched preflight hashes. Canonical Tutorial Layout
+  identity and its five sub-tasks were preserved.
+- Eight exact one-run code requests were prepared; explicit execution authorization
+  remains pending. No grant or live Maya execution was fabricated. Research snippets
+  and controlled Movie tests are not live viewport/docking/override proof.
+
+**Lifecycle remains In Progress.** E and the live part of F are open. Existing
+recording/preview blockers remain separately tracked. No marketplace/distribution,
+new DCC, shared library system, recorder redesign, Bumper, Slate or Audio was added.

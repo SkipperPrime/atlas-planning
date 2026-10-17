@@ -256,3 +256,24 @@ Slate, Audio and final Movie acceptance remain outside this bounded refinement.
 The explicit 2026-10-17 kickoff authorizes [ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md) and the bounded [A–F implementation/reuse plan](ATLAS-041-APPLICATION-PLUGIN-PLAN.md). Baseline implementation `4d3d57c`, planning `178ba32`; existing isolated worktree. This extends scope without reopening ATLAS-039 or assigning a new milestone. ATLAS-041 remains In Progress.
 
 Plugin and Project-definition architecture is accepted direction, not implementation or live acceptance evidence. Mandatory code test/revision/reapproval/retest, correct side-panel/viewport proof and Movie override execution must be evidenced. Existing full recording/preview blockers remain tracked separately. No canonical writes, new approval framework, other DCC plugins, marketplace or shared-library selector.
+
+### Application Plugin implementation checkpoint — 2026-10-17
+
+Local implementation **`00a2942`**, not pushed, implements the public Application
+Plugin contract and Maya registration, the shared authorized code path, Project
+registered definition revisions and pinned uses, generated authoring controls, and
+portable definition/preset packages. Planning authority: `f443761` / ADR-0068.
+
+[Implementation evidence](../../atlas-041/docs/audits/ATLAS-041-APPLICATION-PLUGINS.md)
+records 459 passing focused tests in 25 suites, TypeScript/build success, browser
+registration/save/export/import, and disposable reload/host-restart persistence.
+The canonical 11 Movies and five-step Tutorial Layout remain intact; 4,013 Project
+files and the host profile retain their hashes. The [A–F plan](ATLAS-041-APPLICATION-PLUGIN-PLAN.md)
+distinguishes implementation from acceptance.
+
+**In Progress, not closed.** Exact-code approval was requested for eight bounded
+one-run snapshots and remains pending. Live test/revise/reapprove/retest, native
+side-panel and viewport confirmation, full preset application and Movie property/code
+override execution remain unverified. Relative width is not promised for the shared
+tab group. Existing recording/preview blockers remain open. No canonical resources
+were migrated or replaced, and no live or recording success is claimed.

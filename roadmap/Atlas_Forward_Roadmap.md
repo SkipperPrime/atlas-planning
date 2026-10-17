@@ -43,8 +43,10 @@ to prioritize changes; this is not an authorization for a broad architecture red
 
 **Status: In Progress.** Explicitly authorized bounded extension: ordered developer-authored layout
 operations, exact-code authorization/test evidence, Maya + Aria proof, Movie overrides and unified
-resource selection. Local implementation `1e17704` passes focused tests/build; native 27% sizing and
-explicitly approved developer-code live proof remain acceptance blockers. See [milestone](../milestones/ATLAS-041.md) and [ADR-0067](../decisions/0067-composable-layout-subtasks.md).
+resource selection. Local repair checkpoint `0387d8b` verifies Project restart persistence
+and 27% visible native docking. Repeated pane arrangement is intermittent; exact-code live approval/proof
+and successful recording/preview remain outstanding. A demonstrated Maya native-title reporting defect
+has a narrow fix with focused regressions; its live recording confirmation remains blocked. See [milestone](../milestones/ATLAS-041.md) and [ADR-0067](../decisions/0067-composable-layout-subtasks.md).
 ATLAS-039 stays closed; ATLAS-040 keeps its assignment. Bumper, Slate, Audio and final Movie acceptance
 remain next after this bounded extension; no committed dates or new provider work.
 

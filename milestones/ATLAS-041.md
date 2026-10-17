@@ -127,3 +127,76 @@ process gone. Source-scene and approved-profile hashes remained unchanged.
 
 These are acceptance blockers, not a claim of milestone completion. The live reports and disposable
 browser screenshot are indexed in the implementation audit. No implementation or planning push was made.
+
+
+## Acceptance repair checkpoint — 2026-10-16
+
+**Lifecycle:** In Progress; not accepted or closed. This supersedes the current acceptance-gap
+summary above without changing its historical evidence or ADR-0067.
+**Implementation:** `0387d8bfe9278256a5594de337133f7b2c8cbb05` on `feature/atlas-041-layout-subtasks`, local/unpublished.
+**Audit:** Atlas `docs/audits/ATLAS-041-ACCEPTANCE-REPAIR.md`, with compact evidence under
+`docs/audits/atlas-041-repair/` at that checkpoint.
+
+### Project persistence and visibility
+
+The missing-resource reports combined an explicitly selected disposable Project, a stopped 5194
+host (connection refused), and a real registration defect: Create/Open Existing admissions were
+memory-only. Host admission now persists outside Project content, keyed by root and stable ID.
+It does not grant arbitrary browser paths or replace existing resource stores. A small Project
+name/ID/location disclosure makes the active context inspectable.
+
+Canonical Aria Human Review remains `project.3e880aff-982c-456d-a1d5-a42da8ccad67` at its existing
+Documents location. API and Studio verify 11 Movies, 3 Project Tasks, 4 Scenarios, 6 Tutorials,
+0 saved Layout Presets and 0 Launcher drafts. The approved Maya profile remains host-owned.
+All 4012 non-cache `.atlas` files are byte-identical; no canonical resources were recreated.
+
+A disposable Movie, Launcher draft and composed preset survived browser reload, Studio navigation,
+actual host restart without adding the root to environment configuration, and Project switch/return.
+Resource API responses and all 15 Project files matched. Persistence is no longer an acceptance blocker.
+
+### Native layout and recording evidence
+
+The exact Aria tab's native horizontal splitter allocation now measures **1037/3840px (27.0052%)**,
+with 1033px content plus 4px decoration and three settled samples. Outliner and actual Perspective
+renderer/camera verified. Repeated borrowed-wrapper retention and bounded diagnostics have regression
+coverage. Scene file/profile/preset hashes stayed unchanged; Open Aria's existing initialization
+coincided with four additional in-memory nodes, so whole-sequence scene identity is not claimed.
+
+One saved Movie run verified both complete five-step layouts, including the local `front` camera
+override, then failed at Start Recording with identical native/expected geometry and an exact-title
+mismatch. Maya QWindow's title digest matched ScreenCaptureKit; the older QWidget-template stripping
+removed the displayed `*`. The narrow macOS Maya title observation now uses the valid owned QWindow,
+with missing/invalid values rejected. Recorder/PID/geometry/custody safeguards remain unchanged.
+
+The confirmation run then failed earlier: the second Set View Arrangement did not satisfy the
+required `vertical2`/two-visible-pane condition. That intermittent reapply issue remains unresolved;
+bounded observed configuration/count diagnostics were added, with no guessed retry behavior.
+No capture/preview passed. The last disposable owner lock remains retained after an unconfirmed
+cleanup receipt, although later process inspection found the owned PID/group absent.
+
+### Custom code and remaining acceptance
+
+A thin, opt-in host file adapter and explicit operator CLI now expose existing exact-code authority
+for one-run approvals. It binds reviewed code, verification, properties and identities; durable
+exclusive consumption prevents concurrent/restart replay. Default behavior still denies code.
+No browser grant endpoint, new authorization system or unrestricted Python service was introduced.
+
+Five exact live approval requests were prepared. Human approval remains pending; no custom-code
+execution or successful live edit/test/retest claim is made. Controlled policy regressions do not
+substitute for that proof.
+
+**Remaining blockers:**
+
+1. Diagnose and correct the intermittent repeated Outliner/Perspective arrangement using the new
+   bounded state diagnostics; preserve existing custody and stop-on-verification-failure behavior.
+2. Obtain explicit approval for the exact saved developer snippets and demonstrate test, revision,
+   invalidation/reapproval, retest and full apply, including Movie-local code/property overrides.
+3. Confirm native recording after the verified title fix, retain capture and preview it through the
+   intended Movie workflow. Do not claim end-to-end acceptance from earlier partial receipts.
+
+Verification: **655 focused tests across 26 suites passed**, TypeScript checking and production build
+passed; the existing large-chunk warning remains. Full evidence is in the implementation audit. Three pre-existing Studio
+switching test expectations reproduce on untouched `1e17704`; actual save/reload/restart/switch
+acceptance is separately evidenced. ADR-0067 remains accepted, ATLAS-039 remains closed, and deferred
+capabilities remain in ADR-0066. Bumper, Slate, Audio and final Movie acceptance retain priority.
+No implementation or planning push is authorized by this checkpoint.

@@ -31,7 +31,7 @@ acceptance, or closure.
 - Historical coverage: ATLAS-001 through ATLAS-037; see the [historical index](milestones/historical/Atlas_001-037_History.md).
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.
 - Most recently closed product milestone: [ATLAS-039](milestones/ATLAS-039.md), Closed (2026-10-16); verified local implementation `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
-- Current authorized milestone: [ATLAS-041](milestones/ATLAS-041.md), Composable Layout Sub-Tasks; implementation checkpoint `1e17704` is local, live docking and custom-code acceptance remain open.
+- Current authorized milestone: [ATLAS-041](milestones/ATLAS-041.md), Composable Layout Sub-Tasks; local acceptance-repair checkpoint `0387d8b` verifies persistence and native 27% docking; repeated pane arrangement, approved custom-code proof and full recording acceptance remain open.
 - Next priorities: Bumper, Slate, Audio, then final Movie acceptance; identifiers and implementation kickoffs remain unassigned. ATLAS-040 retains Performance & Optimization.
 - Forward work: [Remaining Movie work and future milestones](roadmap/Atlas_Forward_Roadmap.md).
 - Canonical implementation: [Atlas](https://github.com/SkipperPrime/atlas).

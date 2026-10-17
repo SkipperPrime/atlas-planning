@@ -57,3 +57,7 @@ remain next after this bounded extension; no committed dates or new provider wor
 - Broader Knowledge and publication refinements not essential to the initial Aria 2.0 launch.
 
 These directions have no milestone number, dependency, or implementation authorization yet.
+
+### ATLAS-041 authorized Application Plugin extension
+
+[ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md) and [A–F plan](../milestones/ATLAS-041-APPLICATION-PLUGIN-PLAN.md) govern the new bounded plugin/registered-operation/portability work. Current authoring checkpoint is `4d3d57c`; this extension is not yet implemented or live-accepted. Lifecycle remains In Progress. ATLAS-039 stays closed; ATLAS-040 remains Performance & Optimization. Bumper, Slate, Audio and final Movie acceptance stay queued and unnumbered.

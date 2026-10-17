@@ -125,3 +125,7 @@ Cross-Project shared Launcher/Preset libraries remain deferred under
 [ADR-0066](0066-application-layout-deferred-authoring-providers-and-automation.md).
 This amendment preserves the earlier accepted trust boundaries and ATLAS-039 closeout;
 it neither changes the execution engine nor establishes full ATLAS-041 live acceptance.
+
+## Amendment — 2026-10-17, Application Plugins and registered definitions
+
+[ADR-0068](0068-application-plugins-and-portable-registered-layout-operations.md) explicitly extends the original contained-only model with Project-owned registered definitions, pinned immutable revisions and export/import. Inline sub-tasks and geometry presets remain valid. Application integration uses the public plugin contract; code saving/import never grants execution authority. Earlier accepted scope and ATLAS-039 closeout remain historical authority.

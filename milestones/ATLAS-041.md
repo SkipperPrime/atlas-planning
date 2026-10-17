@@ -250,3 +250,9 @@ normal/narrow Chrome screenshots and persistence/measurement details.
 
 Lifecycle remains **In Progress** with the same live acceptance blockers. Bumper,
 Slate, Audio and final Movie acceptance remain outside this bounded refinement.
+
+## Authorized extension — Application Plugins and portable operations
+
+The explicit 2026-10-17 kickoff authorizes [ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md) and the bounded [A–F implementation/reuse plan](ATLAS-041-APPLICATION-PLUGIN-PLAN.md). Baseline implementation `4d3d57c`, planning `178ba32`; existing isolated worktree. This extends scope without reopening ATLAS-039 or assigning a new milestone. ATLAS-041 remains In Progress.
+
+Plugin and Project-definition architecture is accepted direction, not implementation or live acceptance evidence. Mandatory code test/revision/reapproval/retest, correct side-panel/viewport proof and Movie override execution must be evidenced. Existing full recording/preview blockers remain tracked separately. No canonical writes, new approval framework, other DCC plugins, marketplace or shared-library selector.

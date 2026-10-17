@@ -1,0 +1,97 @@
+# ATLAS-041 Application Plugin Extension Implementation Plan
+
+**Goal:** Expose the existing application lifecycle through a public trusted plugin
+contract, and compose pinned Project operations into portable presets and Movies.
+**Spec:** [ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md).
+**Stack:** Existing TypeScript/React, Node host, Python-in-Maya bridge, Vitest.
+**Baseline:** implementation `4d3d57c`, planning `178ba32`; clean existing 041 worktree.
+**Execution:** Implement bounded phases below; focused regressions after each, separate
+planning/implementation commits, no push. No canonical Project writes or implicit execution.
+
+## Verified reuse inventory
+
+| Existing component | Public boundary | Treatment |
+| --- | --- | --- |
+| `runners/application-discovery.ts`, `host/application-inventory.ts` | discovery, compatibility metadata | Keep OS inventory utility; move Maya admission/defaults to plugin, compose registered discovery. |
+| `runners/application-launch-profile.ts` | generic approval integrity plus plugin admission | Keep fingerprint and byte validation; move Maya-specific validation/bootstrap behind plugin. Preserve old profile bytes. |
+| `host/application-operation-provider.ts` | session capabilities and existing operation bindings | Adapt as compatibility surface; optional capabilities, public types, no recorder handles. |
+| `host/application-operation-host.ts` | registered launch/session environment | Replace direct Maya imports/adapter branch with registry resolution. |
+| `runners/aria-maya/application-operations.ts`, process bridge and runtime | first-party Maya capabilities | Keep working transports/commands; register via public API. |
+| `host/task-code-authority.ts`, `layout-code-file-policy.ts` | exact code admission | Extend context to declared mechanism; retain final dispatch, expiry and one-run checks. |
+| `host/layout-subtask-execution.ts` | generic authorized code dispatch | Move Python payload preparation to Maya plugin; retain ordering, deadlines, evidence and fail-stop. |
+| `host/application-layout.ts`, `layout-preset-authoring.ts` | optional layout/session capabilities | Keep capture/apply/test; remove Maya constructor and metadata assumptions. |
+| `core/layout-subtasks.ts`, `project/layout-presets.ts` | inline legacy values plus pinned registered uses | Preserve inline/geometry forms; add strict reference resolution. |
+| `core/launcher-drafts.ts`, Launcher editor | Project plugin reference/configuration | Adapt existing definition, retain pending status and immutable approved source. |
+| `LayoutSubTasksEditor.tsx`, `LayoutPresets.tsx` | generated registered definition controls | Extend existing chooser, property/code panels, tests and Save/Discard. |
+| generic Movie runtime and layout directives | same effective preset path | Keep sequence/recording boundaries; resolve pins before overrides and authority. |
+| Tutorial Harness `bootstrap.py` | Maya-only implementation reference | Reuse API knowledge for renderer and `tabToControl`; no executor/store/recording imports. |
+
+## A — Architecture and planning
+
+- [x] Inspect baselines, authorities, runtime and harness reference.
+- [x] Allocate ADR-0068 after checking both ADR sets; preserve historical ADRs with append-only amendments.
+- [x] Commit ADR, this reuse/implementation plan, indexes and roadmap clarification.
+
+## B — Public plugin and Maya registration
+
+- [ ] Add `src/application-plugins/api.ts` and `registry.ts`: immutable metadata,
+  optional versioned capabilities, explicit unsupported errors, trusted registration,
+  duplicate/API-version rejection. Registry has no concrete plugin imports.
+- [ ] Add Maya implementation/composition registration; move the existing environment
+  factory and profile-specific admission behind it. Host startup registers explicitly.
+- [ ] Adapt inventory, authoring and Movie environment resolution to registry metadata.
+  Preserve legacy profile adapter/provider aliases only in the Maya implementation.
+- [ ] Add architecture/dependency, Maya/public-registration, mock capability, ownership,
+  unsupported and existing launch regression tests. Run those and TypeScript.
+- [ ] Publish contract and minimal mock registration example with trust limitations.
+
+## C — Authorized code and registered operations
+
+- [ ] Adapt existing exact-code dispatch to plugin preparation/dispatch capabilities.
+  Keep final host authorization callback, immutable effective context and owned-session checks.
+- [ ] Add `core/registered-layout-operations.ts`, `project/registered-layout-operations.ts`:
+  strict bounded schema, immutable positive revisions, pinned dependencies, Project
+  ownership and conflict-safe registration/read/resolve API. Use existing Project store conventions.
+- [ ] Extend sub-task uses with `definitionRef: {id, revision, digest}`. Resolve exact
+  revision before applying sparse overrides; reject stale/missing pins and altered code.
+- [ ] Extend existing host/resource endpoints and editor chooser/controls. No execution
+  from registration, selection or Save. Existing inline definitions remain valid.
+- [ ] Test schema, revision conflicts, dependency cycles/missing pins, Project isolation,
+  generated controls, independent tests, exact-code invalidation and legacy compatibility.
+
+## D — Portable packages
+
+- [ ] Add versioned definition/preset package validation and dependency closure. Explicit
+  destination profile rebinding; no grants, sessions, secrets or plugin packages.
+- [ ] Prevalidate all conflicts, use locked Project writes, retain existing revisions,
+  expose basic JSON import/export in the existing authoring surface.
+- [ ] Test round trips, transitive pins, tampered digest, conflicting revision, missing
+  plugin, foreign Project, oversized/invalid JSON and no execution/authorization effects.
+
+## E — Maya/Aria operations and live proof
+
+- [ ] Research official Maya modelEditor, hardwareRenderingGlobals, workspaceControl
+  semantics and compare harness implementation. Record precise supported properties.
+- [ ] Supply two registerable reference definitions: viewport configuration and side-panel
+  tab docking. Verify actual renderer values, tab ancestry and visible width after settling.
+- [ ] In disposable data, explicitly launch approved Maya; prepare exact approval requests
+  for code/properties and revised code. Obtain host authorization before dispatch.
+- [ ] Test/revise/reapprove/retest, save/reload and apply full preset with visible and queried
+  evidence. Report missing authority or unreliable docking as blockers, never simulated success.
+
+## F — Movie, regression and checkpoint
+
+- [ ] Disposable Movie references saved pinned definitions, property/code overrides execute
+  through the same plugin, original resources remain unchanged, evidence binds exact effective values.
+- [ ] Focused plugin/authority/store/UI/import/Movie regressions, TypeScript and build.
+- [ ] Browser acceptance and canonical before/after hashes; retain host profile and scenes.
+- [ ] Implementation audit/commit then planning checkpoint separately. Keep 041 open unless
+  mandatory live gates pass. Preserve 039 closeout, 040 assignment and remaining Movie priorities.
+
+## Review focus
+
+- A Project import cannot load modules, manufacture approval or replace a host profile.
+- A definition revision update cannot alter pinned preset/Movie behavior.
+- A plugin/session/runtime mismatch fails before dispatch even when code text matches a grant.
+- A partial import cannot publish a preset whose dependency closure is incomplete.
+- Geometry/inline legacy data retains its identities and semantics without canonical migration.

@@ -52,3 +52,16 @@ satisfy its bounded workflow. They depend on explicit import/reference ownership
 versioning, compatibility and host approval boundaries. This is a possible future
 enhancement, not a committed milestone or delivery date. Launchers & Layouts has no
 shared-library selector in ATLAS-041; Movies retain only existing supported libraries.
+
+## Bounded promotion — 2026-10-17, Application Plugins
+
+[ADR-0068](0068-application-plugins-and-portable-registered-layout-operations.md) promotes a minimal public Application Plugin API, first-party Maya registration, Project registered operations and explicit resource packages into ATLAS-041. The earlier multiple-provider prerequisite is superseded for this authorized contract, proven with Maya and a controlled mock. Other real applications remain deferred.
+
+| Deferred capability | Value | Exclusion and dependency | Classification |
+| --- | --- | --- | --- |
+| Marketplace, installer and automatic distribution | Discover/deploy integrations | Requires deployment/trust policy beyond trusted in-process registration | Possible future enhancement, no assigned milestone/date |
+| Signing and update management | Verify publishers and safely upgrade integrations | Depends on stable API/version and distribution lifecycle | Possible future enhancement, no commitment |
+| Universal runtime sandbox | Isolate untrusted third-party modules | A separate execution security architecture; this milestone loads only operator-trusted implementations | Exploratory, no milestone |
+| Additional real application plugins | Broaden application coverage | Needs per-application APIs and live acceptance | Future enhancement after concrete demand; no dates |
+
+Cross-Project shared live libraries, universal docking and visual/LLM authoring remain deferred. Export/import is explicit copying, not shared-library infrastructure. Bumper, Slate, Audio and final Movie acceptance remain queued.

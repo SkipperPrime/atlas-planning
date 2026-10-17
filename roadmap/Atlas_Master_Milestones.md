@@ -98,3 +98,7 @@ do not copy or supersede technical decisions. Planning-specific conventions are 
 The [historical registry](../milestones/historical/Atlas_001-037_History.md) is an index, not a
 replacement for implementation audits. The [forward roadmap](Atlas_Forward_Roadmap.md) begins at
 ATLAS-038 and remains subordinate to explicit milestone authorization.
+
+### ATLAS-041 authorized Application Plugin extension
+
+[ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md) and [A–F plan](../milestones/ATLAS-041-APPLICATION-PLUGIN-PLAN.md) govern the new bounded plugin/registered-operation/portability work. Current authoring checkpoint is `4d3d57c`; this extension is not yet implemented or live-accepted. Lifecycle remains In Progress. ATLAS-039 stays closed; ATLAS-040 remains Performance & Optimization. Bumper, Slate, Audio and final Movie acceptance stay queued and unnumbered.

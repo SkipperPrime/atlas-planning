@@ -121,3 +121,14 @@ pushed. Authority preceded implementation in planning commit `f443761`. Evidence
 **Lifecycle remains In Progress.** E and the live part of F are open. Existing
 recording/preview blockers remain separately tracked. No marketplace/distribution,
 new DCC, shared library system, recorder redesign, Bumper, Slate or Audio was added.
+
+### Incremental live evidence — 2026-10-18
+
+The [milestone's live checkpoints](ATLAS-041.md#live-request-1-evidence--2026-10-17)
+now record first embedded-code success, changed-code rejection, separately authorized
+retest success, and Request-4 registered viewport settings acceptance (`23d968b`).
+Request 4 verified exact session/native viewport identity, camera, renderer, lighting,
+textures/shadows and unchanged SSAO; before/after native captures succeeded. This
+advances the viewport part of E only. Correct side-panel tabs, complete/repeated
+preset and live Movie overrides remain pending separate authorization/execution.
+Do not infer whole-phase E/F or ATLAS-041 completion from this partial acceptance.

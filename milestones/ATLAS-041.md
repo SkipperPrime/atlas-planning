@@ -335,3 +335,24 @@ process, and canonical files, host configuration and source definitions stayed u
 Requests 3–8 and repeat requests remain unapproved/unexecuted. Stop after this result
 under the operator's explicit boundary. ATLAS-041 remains **In Progress**; viewport/tab,
 full/repeated preset and Movie live gates remain pending. Neither repository was pushed.
+
+### Request-4 registered viewport acceptance — 2026-10-18
+
+Explicit Request-4-only authorization produced one consumed grant and a successful
+independent Test Sub-Task run of **Configure Maya Viewport revision 1**. Local evidence
+checkpoint `23d968b` records the new Atlas-owned Maya PID 86326, public-plugin/embedded
+Python dispatch, exact code/property/profile/session attribution, and verified native
+viewport identity. Maya read back perspective camera, VP2/smooth shading, default
+lighting, textures/shadows enabled and SSAO unchanged at false.
+
+[Evidence and captures](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#request-4--configure-maya-viewport-2026-10-18)
+show successful before/after native window capture and confirmed owned-process close.
+The empty scene establishes settings and native viewport verification, not visual
+texture/shadow rendering quality. No SSAO toggle or scene save was performed.
+Canonical files, approved profile, source scene, saved preset and registered
+definitions retained their hashes. No application implementation changed.
+
+**Viewport settings gate passed; ATLAS-041 remains In Progress.** Request 3,
+side-panel docking, repeated/complete preset and Movie requests remain unapproved
+and unexecuted. Existing recording acceptance remains separate. Neither repository
+was pushed.

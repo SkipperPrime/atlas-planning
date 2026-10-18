@@ -317,3 +317,21 @@ definitions remain unchanged. The owned session is waiting for explicit request-
 reapproval; revised-code success is not yet claimed. Viewport/tab reference operations,
 full/repeated preset, Movie overrides and recording remain unexecuted in this pass.
 Lifecycle remains **In Progress**. No repository push.
+
+### Request-2 live retest — separately authorized
+
+Local evidence checkpoint `7d03c82` records explicit Request-2-only authorization
+and successful retest through the same owned Maya session and embedded-Python plugin
+capability. Maya read back `modelPanel4.grid = true`; exact code/property/profile
+and session identity matched the authorization receipt. The new one-run approval
+was consumed. This follows the recorded rejection of revised code before reapproval.
+
+[Retest evidence](../../atlas-041/docs/audits/atlas-041-live-plugin/retest.json) also
+records a post-test screenshot limitation: native inventory could not identify exactly
+one owned Maya window. Programmatic state verification passed; no new visual capture,
+full workspace or recording acceptance is claimed. The harness closed the owned Maya
+process, and canonical files, host configuration and source definitions stayed unchanged.
+
+Requests 3–8 and repeat requests remain unapproved/unexecuted. Stop after this result
+under the operator's explicit boundary. ATLAS-041 remains **In Progress**; viewport/tab,
+full/repeated preset and Movie live gates remain pending. Neither repository was pushed.

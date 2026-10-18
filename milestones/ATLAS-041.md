@@ -613,3 +613,35 @@ and passing TypeScript/build. **ATLAS-041 remains In Progress** pending the seco
 complete-layout pass and subsequent Movie integration acceptance. ATLAS-039 closeout,
 ATLAS-040's assignment, and queued Bumper, Slate, Audio and final Movie work are unchanged.
 Neither repository was pushed.
+
+### Request 21 second-pass visual repeatability failure — 2026-10-18
+
+Implementation evidence checkpoint `738f35a` records separately authorized Request 21,
+executed in the same owned Maya session as Request 23 (PID 41212, unchanged instance).
+The runner resumed from its review prompt and reapplied the same five-step disposable
+preset without relaunching Maya, reopening the scene or resetting the workspace.
+Request 21 was consumed once at 17:46:22.840 UTC; both pass approvals are now consumed.
+
+**Complete-layout repeatability is not accepted.** All five second-pass receipts verified
+and the corrected collector retained a second native screenshot. Maya maximization,
+panel/renderer identities, camera, Aria identity, Channel Box shared-tab relationship,
+active visibility and settled dock geometry matched. Nevertheless, visual comparison
+showed an additional visible Outliner region and a narrower Perspective viewport in
+pass two. Matching identities and dock geometry do not establish stable final pane
+arrangement. This does not prove that duplicate panel identities were created.
+
+[Full comparison, screenshots, authorization and cleanup evidence](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#request-21-second-pass-stopped-on-visual-workspace-difference--2026-10-18)
+distinguishes verified operation receipts from failed visible workspace repeatability.
+The final visual gate rejected the second pass; automatic final comparison was not
+reached. Both images captured successfully, so this is not the earlier capture-harness
+failure. The precise application-side cause remains undiagnosed in this bounded pass.
+No repair or retry was attempted. The runner closed its owned session normally, and
+OS inspection confirmed PID 41212 exited. No Movie operation or recording occurred.
+
+All 4,013 canonical baseline hashes, approved profile, source scene, disposable preset
+and registered definitions remained unchanged. This checkpoint adds evidence only;
+architecture, plugin/runtime code, reviewed Python and authorization policy are unchanged.
+**ATLAS-041 remains In Progress**, blocked on complete-layout visual repeatability before
+subsequent Movie integration acceptance. Previously accepted three-operation repeatability
+remains distinct. Existing roadmap assignments and Bumper, Slate, Audio and final Movie
+priorities are unchanged. Neither repository was pushed.

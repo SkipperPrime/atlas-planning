@@ -384,3 +384,33 @@ their hashes. Only evidence documents/captures changed; no application code chan
 and the prior regression/build checkpoint was not repeated. Requests 3 and 6–11
 remain unapproved/unexecuted. **ATLAS-041 stays In Progress** pending the remaining
 live gates. Neither repository was pushed.
+
+### Three-operation complete/repeat attempt — 2026-10-18
+
+The operator authorized six exact one-run requests, ordered 3 → 12 → 13 then
+9 → 10 → 11 in one owned session, with stop-on-failure and no automatic retries.
+Local evidence checkpoint `7824f84` records **successful first application of the
+saved three-operation Maya Plugin Acceptance preset** via `applyLayoutPreset`:
+grid, registered viewport configuration, then native Aria/Channel Box tab placement.
+All three verified with exact session/profile/plugin/code attribution and consumed
+their approvals. Owned Maya PID was 31177.
+
+[Evidence](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#three-operation-completerepeat-attempt--2026-10-18)
+records a subsequent acceptance-harness error: its post-pass `app.layout.inspect()`
+probe requires floating Aria and rejected the successfully docked window. No
+registered operation failed. The run stopped before after-pass capture or activating
+Requests 9/10/11. These three approvals were issued but remain unconsumed; they do
+not authorize resuming a stopped attempt. There was no retry or additional code.
+
+**Repeated application remains unverified.** The next attempt needs a docking-compatible
+evidence path and fresh approval for consumed executions, preserving the existing
+inspector and exact-code safeguards. No cross-pass state or geometry comparison is
+claimed. This gate concerns the three registered operations only; the canonical
+five-step tutorial, including repeated Outliner/Perspective configuration, remains
+a separate acceptance gate. No Movie or recording acceptance occurred.
+
+The owned session closed and its PID exited. All 4,013 canonical files, source
+scene, approved host profile, disposable preset and registered definitions retained
+their hashes. Only evidence documents/capture changed; tests/build were not rerun
+for this documentation-only checkpoint. **ATLAS-041 stays In Progress.** Neither
+repository was pushed.

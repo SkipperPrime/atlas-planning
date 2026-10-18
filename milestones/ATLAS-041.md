@@ -645,3 +645,37 @@ architecture, plugin/runtime code, reviewed Python and authorization policy are 
 subsequent Movie integration acceptance. Previously accepted three-operation repeatability
 remains distinct. Existing roadmap assignments and Bumper, Slate, Audio and final Movie
 priorities are unchanged. Neither repository was pushed.
+
+### Maya view reconciliation repair; live repeatability still pending — 2026-10-18
+
+Implementation checkpoint `346cf89` repairs the Maya plugin's unconditional creation
+of new Outliner/Perspective panels and its selected-panel-only verification. It reuses
+owned controls, reconciles old Outliner containers, and verifies pane allocation,
+visible Outliner count, native parents, renderer geometry, camera and settling.
+No Core, Movie, registered docking, preset definition or authorization change is included.
+
+[Repair, regression coverage, screenshots and stopped live attempt](../../atlas-041/docs/audits/ATLAS-041-WORKSPACE-RECONCILIATION.md)
+distinguish confirmed code defects from the still-unconfirmed native transition that
+exposed the extra Outliner on the earlier second pass. Offline cases cover existing,
+missing, multiple and docked Outliners, another initial arrangement, repetition, and
+rejection of the recorded viewport shrinkage.
+
+The one provider-native diagnostic run used a disposable three-operation preset
+(maximize, arrangement, camera), not the complete tutorial or registered docking preset.
+Launch and scene opening verified independently. Maximize passed; arrangement failed
+before reconciliation during temporary PySide parent-wrapper inspection. The runner
+captured failure evidence, stopped without retry, and closed owned PID 54930. **Pass 1
+failed; pass 2 was not attempted.** A focused borrowed-wrapper regression then failed
+and passed with session-lifetime retention. That final correction is offline-verified
+only; no second live launch occurred. No custom-code grant was issued or consumed.
+
+Validation: 106 focused tests passed; final runtime-only rerun 50/50; TypeScript and
+production build passed. All 4,013 canonical non-cache files retain their hashes with
+no additions/deletions; approved profile, source scene, original disposable preset and
+registered definitions are unchanged. Canonical Outliner configuration was preserved.
+
+**ATLAS-041 remains In Progress.** Next: controlled live reconciliation verification,
+then complete-layout native-tab repeatability with fresh exact-code authorization,
+and subsequently Movie integration. Previous three-operation acceptance is unchanged.
+ATLAS-039 closeout, ATLAS-040 assignment, and queued Bumper, Slate, Audio and final Movie
+acceptance remain unchanged. Neither repository was pushed.

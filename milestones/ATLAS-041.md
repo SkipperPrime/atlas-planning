@@ -277,3 +277,27 @@ side-panel and viewport confirmation, full preset application and Movie property
 override execution remain unverified. Relative width is not promised for the shared
 tab group. Existing recording/preview blockers remain open. No canonical resources
 were migrated or replaced, and no live or recording success is claimed.
+
+### Live plugin approval checkpoint — 2026-10-17
+
+The requested live acceptance pass verified baselines `00a2942` / `83527dc` and
+reviewed all eight prepared exact-code requests against the committed compiler,
+current approved profile and immutable registered definition pins. The existing
+operator CLI requires one-run scope/IDs omitted from that descriptive packet;
+a separate review-only packet supplies those fields and three independently
+identified repeat uses for the repeated-preset gate. No code/context was changed
+and no grant was issued.
+
+[Review evidence](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md), local
+documentation checkpoint **`8eb306b`**, records the exact first-request context and
+code digests, effects, verification, intended owned session, proposed 30-minute
+expiry and supported host tooling. Explicit operator authorization for request 1
+has been requested and remains pending. The existing host policy supports combining
+separately approved entries; no new approval infrastructure is required.
+
+Fresh verification: **318 tests in 11 suites**, TypeScript and production build
+passed. All 4,013 canonical Project files, the approved host profile and the source
+scene remain preserved. No Maya launch, custom-code execution or recording occurred.
+Plugin live identity/dispatch, revision rejection and reapproval/retest, viewport,
+native tab docking, repeated preset and Movie override proofs all remain pending.
+**ATLAS-041 stays In Progress.** Neither repository was pushed.

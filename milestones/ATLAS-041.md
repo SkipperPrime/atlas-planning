@@ -581,3 +581,35 @@ were unchanged across the four provider steps; this is not an exhaustive scene-a
 comparison. Request 22 is consumed and cannot be reused. No Movie or recording ran.
 **ATLAS-041 remains In Progress**, pending complete first-pass evidence and repeatability,
 then separately authorized Movie acceptance. Neither repository was pushed.
+
+### Request 23 complete first-pass workspace and screenshot verified — 2026-10-18
+
+Implementation evidence checkpoint `7774f4c`, executed from `40763e8`, records the
+freshly authorized Request 23 first pass. The public Maya plugin launched owned PID
+41212, opened the tutorial scene, prepared Aria, then explicitly applied the saved
+five-step disposable preset. Launch and layout application remained independent.
+
+All five operations verified: maximized Maya; `viewPanes` with `outlinerPanel3` and
+`modelPanel5`; `persp` camera; visible Aria; native Channel Box shared-tab membership,
+active visibility and three settled samples. The corrected collector completed its
+identity/geometry/custody checks and retained a 3840×1504 ScreenCaptureKit screenshot.
+Assistant visual inspection confirmed the visible Outliner, Perspective viewport and
+Aria side-panel arrangement. Shared allocation remained 1831×1224; internal content
+1812×1220 is a separate measurement, not a 27% width guarantee.
+
+[Receipts, screenshot and pass-one review boundary](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#request-23-complete-tutorial-pass-one-and-screenshot-verified--2026-10-18)
+retain the evidence. Request 23 was consumed once. **Pass one is verified; operator
+review and complete-layout repeatability remain pending.** At this checkpoint the
+same owned session is open and idle at the existing review prompt, which has not
+been released. No second-pass authorization or execution, retry, Movie operation or
+recording occurred. A continuation requires separate explicit operator authorization
+and a fresh session-identity check; session liveness is not assumed indefinitely.
+
+All 4,013 canonical baseline hashes and approved profile, source scene, disposable
+preset and registered definitions remained unchanged. This pass changed evidence
+only; plugin, runtime, harness and authorization policy were not modified. The fresh
+preparation passed 102 focused tests, following `40763e8`'s 256-test offline checks
+and passing TypeScript/build. **ATLAS-041 remains In Progress** pending the second
+complete-layout pass and subsequent Movie integration acceptance. ATLAS-039 closeout,
+ATLAS-040's assignment, and queued Bumper, Slate, Audio and final Movie work are unchanged.
+Neither repository was pushed.

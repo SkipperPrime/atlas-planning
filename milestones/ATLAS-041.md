@@ -774,3 +774,35 @@ hashes remain unchanged with no additions/deletions; production provider and app
 profile are untouched. **ATLAS-041 remains In Progress**, with command proof, production
 integration, complete-layout repeatability and Movie acceptance still pending. Neither
 repository was pushed.
+
+### Native workspace first pass: command receipt passed, visual result rejected — 2026-10-18
+
+Evidence checkpoint `0715f64` resumed the exact authorized snapshot after offline verification
+of explicit `/usr/bin/python3` 3.9.6 selection, subprocess failure propagation and separated
+issuance/launch calls. The existing Node approval CLI issued only the original first request;
+the exact one-run authorization was consumed once in an owned public-plugin Maya session.
+No reviewed code, properties, Project scope, provider or plugin implementation changed.
+
+The command reported quad setup followed by single Perspective, reusing native
+`outlinerPanel1` in `Outliner` and `modelPanel4` in `MainPane`. Camera `persp` and viewport
+settings were unchanged. All three samples reported Outliner 260 × 1,203 and Perspective
+control 3,241 × 1,218, with one visible Outliner. These are command-level observations.
+
+**First-pass acceptance failed at visual review.** Owned ScreenCaptureKit admission
+succeeded, but the screenshot shows a blank Perspective area without visible grid or
+ViewCube and a Maya status-line `Invalid object or value` error. The code receipt alone
+does not establish a working rendered viewport. The cause of this discrepancy is not yet
+established; no extra query, repaint, second capture or retry was performed.
+
+[Command/authorization evidence, screenshot and disposition](../../atlas-041/docs/audits/ATLAS-041-NATIVE-WORKSPACE-FIRST-RESULT.md)
+retain the distinction from the earlier capture-title rejection. The visual checkpoint
+was rejected, owned cleanup completed at the host boundary, and OS inspection confirmed
+PID 27846 absent. Maya logged SIGTERM and a shutdown crash; clean application shutdown is
+not claimed. No second-pass grant or execution occurred, and no session remains idle.
+
+All 4,013 canonical non-cache files retain their hashes with no additions/deletions;
+approved profile and disposable preset/definition pre/post hashes match. Production code
+and canonical resources remain unchanged. **ATLAS-041 stays In Progress.** Resolve the
+command-versus-visible-viewport discrepancy before repeat proof and production integration;
+complete-layout and Movie acceptance remain pending. No roadmap assignment changed, and
+neither repository was pushed.

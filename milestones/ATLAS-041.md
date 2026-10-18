@@ -679,3 +679,34 @@ then complete-layout native-tab repeatability with fresh exact-code authorizatio
 and subsequently Movie integration. Previous three-operation acceptance is unchanged.
 ATLAS-039 closeout, ATLAS-040 assignment, and queued Bumper, Slate, Audio and final Movie
 acceptance remain unchanged. Neither repository was pushed.
+
+### Corrected reconciliation live verification stopped on panel identity — 2026-10-18
+
+Evidence checkpoint `9ca082e` ran the unchanged `346cf89` Maya plugin after 108 fresh
+focused tests and offline Project/Scene Task/TaskUse/profile/plugin preflight checks.
+One public-plugin-owned Maya session (PID 60566) began with a visible Outliner and
+Perspective viewport. Launch, scene open and maximize verified independently.
+
+**Test A failed; Test B was not attempted.** Set View Arrangement reached its structural
+verifier after reconciliation, then rejected `View panel identity changed`. The earlier
+borrowed-wrapper exception did not recur at its original inspection point. The failed
+receipt does not retain the affected role or before/after panel pointers, so neither
+panel reuse nor final pane arrangement can be accepted from this attempt.
+
+[Full verification report, initial screenshot and native diagnostics](../../atlas-041/docs/audits/ATLAS-041-WORKSPACE-RECONCILIATION-VERIFICATION.md)
+separately document the subsequent diagnostic capture rejection: the native main-window
+title changed while PID, native identity and bounds stayed equal. No post-application
+screenshot was admitted. Existing custody checks remained enforced; no retry occurred.
+
+Owned cleanup produced a bridge stopped receipt but no confirmed host cleanup result.
+Maya logged SIGTERM and a shutdown crash; subsequent OS inspection confirmed PID 60566
+was absent. No claim of clean shutdown or two-pass acceptance is made. No speculative
+repair, second launch, custom-code grant/execution, registered docking, Movie or recording
+was performed. All 4,013 canonical non-cache files and protected profile/scene/preset/
+registered-definition hashes remain unchanged. This checkpoint changes evidence only.
+
+**ATLAS-041 remains In Progress.** Resolve the native panel-control identity transition
+without weakening ownership checks, then verify existing-Outliner/repeated arrangement,
+complete-layout native-tab repeatability and subsequent Movie integration. Capture-title
+and shutdown limitations remain recorded separately. Roadmap priorities are unchanged.
+Neither repository was pushed.

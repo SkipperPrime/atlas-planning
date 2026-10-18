@@ -710,3 +710,46 @@ without weakening ownership checks, then verify existing-Outliner/repeated arran
 complete-layout native-tab repeatability and subsequent Movie integration. Capture-title
 and shutdown limitations remain recorded separately. Roadmap priorities are unchanged.
 Neither repository was pushed.
+
+### Supported Maya workspace APIs — 2026-10-18
+
+The [ADR-0068 supported-API amendment](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md#amendment--2026-10-18-supported-application-apis-and-logical-ui-identities)
+records: **Application Plugins must prefer supported application APIs over internal UI
+manipulation. Application-specific implementations should be achievable by independent
+developers using the published Atlas Plugin API and the target application's documented SDK.**
+
+The [command investigation and pending review](../../atlas-041/docs/audits/ATLAS-041-NATIVE-WORKSPACE-API-REVIEW.md)
+compares the two visible results, current pointer-dependent verifier, installed Maya 2025
+workspace/panel scripts, command documentation and historical harness. The earlier
+duplicate-Outliner transition remains unproven; the next attempt specifically failed
+pointer equality without identifying the changed role. No new live attempt was made.
+
+Bounded sequence:
+
+1. Prove a command-only candidate: retain Maya's managed native Outliner dock and expose
+   one existing Perspective main pane. This candidate representation is explicit; it is
+   not silently substituted for two child panes inside `viewPanes`. Use `paneLayout`,
+   native Outliner restore, panel/editor queries and command-level workspace ownership.
+2. Review fresh exact-code snapshots before executing the proof through the public
+   Maya plugin. First pass explicitly exercises quad-to-single reconciliation. Repeat
+   has no setup reset and requires successful first-pass evidence and separate approval.
+   Preserve camera/settings, exactly one visible Outliner, logical containers and settled
+   geometry. Require owned screenshots; reject contradictory visual results.
+3. Only after command-level live proof, integrate the minimal proven reconciliation into
+   Set View Arrangement inside the plugin. Do not introduce Qt reparenting, persistent raw
+   panel pointers, Core exceptions, a new workspace engine, or changes to Movie execution.
+4. Resume complete-layout native-tab repeatability and Movie acceptance with their existing
+   authorization requirements. Aria tab membership, outer-edge docking and shared-group
+   sizing remain separate; the registered docking implementation is unchanged here.
+
+Implementation preparation checkpoint `949b275` created only disposable Project/registered definition/review
+preset. Controlled proof cases cover existing/missing/hidden Outliner, already-correct
+no-op, another initial arrangement, repeat, extra visible Outliner rejection and unstable
+geometry rejection. **129 focused tests passed**, including eight controlled Python cases;
+TypeScript and production build passed. These are not live Maya acceptance. All 4,013
+canonical non-cache resources and protected profile/scene hashes remain unchanged.
+
+No grants, Maya launch or application dispatch occurred. Production is unchanged while
+the fresh exact-code review is pending. Capture-title and shutdown limitations from the
+previous run remain recorded. **ATLAS-041 stays In Progress.** ATLAS-039, ATLAS-040,
+Bumper, Slate, Audio and final Movie priorities remain unchanged. Neither repository is pushed.

@@ -146,3 +146,33 @@ retains marketplace, installers, signing, distribution/updates, sandboxing, addi
 applications, universal docking, shared libraries and generative automation as deferred.
 ATLAS-040 retains Performance & Optimization. Bumper, Slate, Audio and final Movie
 acceptance stay queued and are not absorbed into this extension.
+
+## Amendment — 2026-10-18: supported application APIs and logical UI identities
+
+**Application Plugins must prefer supported application APIs over internal UI
+manipulation. Application-specific implementations should be achievable by independent
+developers using the published Atlas Plugin API and the target application's documented SDK.**
+
+For Maya, use supported workspace, workspace-control, panel, pane-layout and editor
+commands to establish and inspect application state. Reuse appropriate existing controls;
+recognize an already-correct desired arrangement before mutating it. Panel and workspace
+control names are logical application identities subject to Maya's lifecycle. A raw Qt
+pointer must not become a durable panel identity across supported layout commands.
+Do not manually reparent Maya-owned Qt widgets or build a parallel pane manager.
+
+Qt is permitted only for narrowly justified inspection or a capability unavailable
+through supported APIs, with the limitation and lifetime assumptions documented. It is
+not an undocumented fallback when supported layout reconciliation cannot be proven.
+Report the specific limitation and propose a supported alternative instead. Native
+window/process custody and recording admission remain separately enforced; replacing
+panel-pointer assumptions does not weaken session ownership or capture safeguards.
+
+Retain Aria's supported `workspaceControl` docking/tab relationships. Outer-edge docking,
+membership in the Channel Box / Attribute Editor / Tool Settings group, and shared-group
+sizing are distinct postconditions. Do not infer one from another.
+
+The bounded implementation order is command-level proof, visual/native verification on
+repeat, then integration into the existing plugin operation. New proof code uses the
+same exact-code host approval path as developer code; it gains no first-party exemption.
+This amendment refines implementation practice, not the plugin contract or approval
+architecture. It preserves the accepted history, ATLAS-039 closeout and deferred scope.

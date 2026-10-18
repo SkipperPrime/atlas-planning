@@ -486,3 +486,37 @@ canonical file hashes, approved profile and source scene remained unchanged. The
 canonical five-step preset and Movies were not modified. **ATLAS-041 remains In
 Progress**. ADR-0067/0068 and ATLAS-039 closeout are unchanged; Bumper, Slate, Audio
 and final Movie acceptance remain queued. Neither repository was pushed.
+
+### Authorized tutorial attempt stopped before layout — 2026-10-18
+
+Implementation checkpoint `d73ae6e` adds five-step evidence support and records one
+stopped live attempt under the operator's explicit Requests 20/21 authorization.
+The collector validates four provider-native receipts and the registered native-tab
+receipt, retains exact session/code custody, and never assumes docked Aria is floating.
+Post-pass capture/visual review gates the second pass. Prelaunch focused tests,
+TypeScript and build passed before one approved-plugin Maya launch (PID 67901).
+
+Scene opening was rejected **before application dispatch**: the new harness used
+`use.open-scene`, whereas current Scenario validation requires a `task-use.*` ID.
+This is a harness defect, not a Layout Provider, registered-code or recorder failure.
+The attempt stopped immediately; the owned session closed and its PID exited.
+Request 20 was issued but remains unconsumed (expiry `2026-10-18T16:01:35.203Z`).
+Request 21 was never issued. There was no retry or additional code execution.
+
+**Complete-layout pass 1: not started. Pass 2: not activated.** No new panel,
+docking, repeatability, screenshot, Movie or recording acceptance is claimed.
+The earlier accepted three-operation repeatability remains distinct and unchanged.
+
+The ID defect was reproduced and repaired offline. The exact scene-open Task/Scenario
+now validates before launch, and dispatch uses its validated occurrence identity.
+The corrected runner has not been rerun live. Final checks: **115 focused tests / 5
+suites**, TypeScript and production build passed (existing large-chunk warning).
+[Attempt evidence and correction](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#complete-tutorial-attempt-stopped-before-scene-opening--2026-10-18)
+records the exact failure, request state and cleanup. All 4,013 canonical baseline
+hashes, approved profile, source scene and saved disposable layout/definitions remain
+unchanged. No canonical Movies or presets were modified.
+
+**ATLAS-041 remains In Progress.** Further live execution requires explicit continuation
+and a fresh check of exact authorization validity; this stopped attempt must not resume
+automatically. Launch, Open Scene and Apply Layout remain separate authored operations.
+No architecture or milestone assignment changed, and neither repository was pushed.

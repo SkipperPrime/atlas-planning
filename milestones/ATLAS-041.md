@@ -414,3 +414,31 @@ scene, approved host profile, disposable preset and registered definitions retai
 their hashes. Only evidence documents/capture changed; tests/build were not rerun
 for this documentation-only checkpoint. **ATLAS-041 stays In Progress.** Neither
 repository was pushed.
+
+### Corrected two-pass registered-operation acceptance — 2026-10-18
+
+After explicit authorization of Requests 14–19 only, the repaired harness at
+`1013eec` executed the saved disposable three-operation preset twice in one owned
+Maya session. Evidence checkpoint `afeb2f1` records **Pass 1 (14 → 15 → 16) and
+Pass 2 (17 → 18 → 19) both verified**, with pass-one dock-aware evidence/capture
+completed before pass two began. All six one-run approvals were consumed once.
+There was no workspace reset, retry, additional code authorization or second application launch.
+
+[Live evidence and screenshots](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#corrected-two-pass-registered-operation-acceptance--2026-10-18)
+show matching grid, viewport settings, perspective camera, native model-view identity,
+native Aria/Channel Box tab container and page indices, active visibility, settled
+allocation/content geometry, and owned native main-window identity across both passes.
+The shared allocation was 1831 px wide and content 1812 px; no 27% sizing claim is made.
+
+The owned Maya session (PID 51838) closed and its process exited. All 4,013 canonical
+baseline files, approved profile, source scene, disposable preset and registered
+definitions remained unchanged. No implementation change was required during the run;
+the 126 focused tests, TypeScript and production build at `1013eec` remain the regression
+checkpoint. Fresh evidence, ordering, consumption, cleanup and integrity checks passed.
+
+**Repeatability of the three registered operations is accepted. ATLAS-041 remains
+In Progress.** This does not accept the canonical five-step Maya + Aria Tutorial Layout:
+repeated Outliner/Perspective arrangement and its existing workspace configuration
+remain a separate live gate. Movie execution/overrides and recording acceptance are
+also separate; none ran here. Existing canonical Movies/presets were untouched.
+Neither repository was pushed.

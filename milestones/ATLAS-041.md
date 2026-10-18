@@ -520,3 +520,29 @@ unchanged. No canonical Movies or presets were modified.
 and a fresh check of exact authorization validity; this stopped attempt must not resume
 automatically. Launch, Open Scene and Apply Layout remain separate authored operations.
 No architecture or milestone assignment changed, and neither repository was pushed.
+
+### Offline preflight and pass-one approval boundary — 2026-10-18
+
+Checkpoint `b475927` completes offline validation of the actual disposable Project,
+Scene Task, corrected direct TaskUse/Scenario and dependency closure, saved application
+association, ordered five-step preset, pinned registered definition, effective code and
+properties, public plugin/profile/executable preflight, and dock-aware collector gates.
+There is no ScenarioUse in this direct-Scenario harness. The runner reuses the saved
+association, validates the actual Scene Task in environment preflight, and can select a
+fresh approval identity only for an unchanged original execution snapshot.
+
+[Offline results and review scope](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#complete-offline-preflight-and-separate-pass-one-review--2026-10-18)
+record Request 20 as unconsumed/unexpired at 15:43:24 UTC (expiry 16:01:35 UTC), with
+its earlier attempt stopped and owned session closed. It was not reused or extended.
+Fresh Request **22**, for **pass 1 only**, is prepared and unissued. Its code, properties
+and resource/profile/plugin scope exactly match original Request 20. The new review
+manifest SHA-256 is `280f335c69c7cdb10a9019d7254a5b624dc19915a789c6dda6848717653a465e`.
+Request 21 remains unissued: separate operator authorization is required only after
+all first-pass provider, native-tab and screenshot evidence succeeds.
+
+No Maya launch, code execution, grant issuance or live pass occurred in this checkpoint.
+Launch → Open Scene → Prepare Aria → Apply Layout remains explicit; no Movie/recording
+scope is added. **117 focused tests / 5 suites**, TypeScript and production build passed
+(existing large-chunk warning). All 4,013 canonical baseline hashes, approved profile,
+source scene and saved disposable preset remain unchanged. **ATLAS-041 stays In Progress**;
+complete-layout live repeatability and later Movie gates remain unverified. No pushes.

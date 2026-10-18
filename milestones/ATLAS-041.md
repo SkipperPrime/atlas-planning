@@ -442,3 +442,47 @@ repeated Outliner/Perspective arrangement and its existing workspace configurati
 remain a separate live gate. Movie execution/overrides and recording acceptance are
 also separate; none ran here. Existing canonical Movies/presets were untouched.
 Neither repository was pushed.
+
+
+### Complete tutorial approval preparation — 2026-10-18
+
+Implementation evidence checkpoint `22f79bd` distinguishes the saved canonical
+five-step tutorial from the accepted three-operation repeatability proof. The
+canonical final provider operation is outer-right native docking at 27%, not native
+Aria membership in the Channel Box tab group. It remains unchanged.
+
+A disposable Project copy preserves the first four definitions (maximize,
+Outliner/Perspective arrangement, camera, open Aria) and replaces only its final
+operation with the previously verified registered native-tab definition, pinned at
+revision 1. Shared dock allocation does not promise a 27% width. Saved/reloaded
+identity, first-four definitions and compiled docking code/property equality were
+verified offline through the existing store, resolver and public plugin registry.
+
+[Approval preparation and integrity evidence](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#complete-tutorial-preparation-and-approval-boundary--2026-10-18)
+records pending Requests **20 and 21**, one exact docking execution per complete-layout
+pass. Requests 14–19 are consumed and the old host policy rejects the new context.
+No new grants, application launch or Maya code execution occurred. The full-layout
+harness must handle provider receipts plus registered dock-aware evidence; the
+three-operation collector must not be misrepresented as accepting the five steps.
+
+Launch Application and Apply Layout Preset remain separate operations. Scene opening
+and explicit Aria setup precede the authored Apply Layout occurrence; layout verification
+precedes Start Recording. No automatic launch-time layout execution or order change is
+permitted. After complete-layout repeatability, prepare separate approvals for registered
+viewport integration and Movie-local property/code overrides using the same plugin path.
+
+| Acceptance gate | Current evidence |
+| --- | --- |
+| Three registered operations, two passes | Accepted at `afeb2f1` |
+| Complete five-step native-tab workspace, first pass | Prepared; exact-code approval pending |
+| Repeated Outliner/Perspective and complete workspace | Not run; same-session second pass gated on first-pass evidence |
+| Complete workspace plus registered viewport configuration | Pending subsequent exact snapshots and live proof |
+| Movie authored ordering and property/code overrides | Controlled regressions pass; new complete-layout live proof pending |
+| Recording and preview | Not run in this checkpoint |
+
+Fresh focused regressions: **157 tests / 10 suites passed**. No production or harness
+implementation changed, so no new TypeScript/build claim is made. All 4,013 baseline
+canonical file hashes, approved profile and source scene remained unchanged. The
+canonical five-step preset and Movies were not modified. **ATLAS-041 remains In
+Progress**. ADR-0067/0068 and ATLAS-039 closeout are unchanged; Bumper, Slate, Audio
+and final Movie acceptance remain queued. Neither repository was pushed.

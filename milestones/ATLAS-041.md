@@ -753,3 +753,24 @@ No grants, Maya launch or application dispatch occurred. Production is unchanged
 the fresh exact-code review is pending. Capture-title and shutdown limitations from the
 previous run remain recorded. **ATLAS-041 stays In Progress.** ATLAS-039, ATLAS-040,
 Bumper, Slate, Audio and final Movie priorities remain unchanged. Neither repository is pushed.
+
+### Native command proof stopped before grant issuance — 2026-10-18
+
+Implementation evidence `b892977` records a host preparation failure after the operator
+authorized the first command-proof request. Manifest/preset/plugin/profile offline
+preflight passed; 17 focused tests and TypeScript checking passed. The agent's shell
+selected Python 3.6.6 for an issuance wrapper using unsupported `capture_output=True`.
+It failed before invoking the approval CLI. The runner then rejected the missing approval
+file before launch, preserving the existing authorization boundary.
+
+**No grant issued or consumed; no Maya launch, workspace mutation, code dispatch or
+screenshot.** No live acceptance result can be inferred. No retry or second-pass grant
+occurred. The approved exact payload remains unchanged. The supported host interpreter
+is identified, but issuance was not retried under the explicit stop-on-failure instruction.
+
+[Attempt report and evidence](../../atlas-041/docs/audits/ATLAS-041-NATIVE-WORKSPACE-FIRST-ATTEMPT.md)
+retain this distinction from a Maya execution failure. Canonical 4,013 non-cache resource
+hashes remain unchanged with no additions/deletions; production provider and approved
+profile are untouched. **ATLAS-041 remains In Progress**, with command proof, production
+integration, complete-layout repeatability and Movie acceptance still pending. Neither
+repository was pushed.

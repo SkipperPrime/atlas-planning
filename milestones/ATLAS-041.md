@@ -301,3 +301,19 @@ scene remain preserved. No Maya launch, custom-code execution or recording occur
 Plugin live identity/dispatch, revision rejection and reapproval/retest, viewport,
 native tab docking, repeated preset and Movie override proofs all remain pending.
 **ATLAS-041 stays In Progress.** Neither repository was pushed.
+
+### Live request-1 evidence — 2026-10-17
+
+After explicit operator authorization of **request 1 only**, local evidence checkpoint
+`ab638c1` records actual embedded Maya execution through the public plugin and existing
+Test Sub-Task path. The new Atlas-owned Maya process (PID 62540) verified the exact
+reviewed `grid=false` result; owned native before/after captures show the grid disappear.
+The one-run approval was consumed. Revision-2 code was then rejected before dispatch
+without a new approval, with no authorization receipt.
+
+See [live evidence](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#live-request-1--explicit-authorization-received).
+All 4,013 canonical Project files, the approved profile, disposable preset and registered
+definitions remain unchanged. The owned session is waiting for explicit request-2
+reapproval; revised-code success is not yet claimed. Viewport/tab reference operations,
+full/repeated preset, Movie overrides and recording remain unexecuted in this pass.
+Lifecycle remains **In Progress**. No repository push.

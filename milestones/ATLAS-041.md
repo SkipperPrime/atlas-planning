@@ -546,3 +546,38 @@ scope is added. **117 focused tests / 5 suites**, TypeScript and production buil
 (existing large-chunk warning). All 4,013 canonical baseline hashes, approved profile,
 source scene and saved disposable preset remain unchanged. **ATLAS-041 stays In Progress**;
 complete-layout live repeatability and later Movie gates remain unverified. No pushes.
+
+### Request 22 — operations verified; screenshot gate blocked — 2026-10-18
+
+Checkpoint `186f078` records the explicitly authorized first pass under Request 22
+only. The public Maya plugin launched one owned session (PID 72575), opened the scene,
+prepared Aria, and explicitly applied the saved five-step disposable preset. Launch
+and layout execution remained independent.
+
+**All five operation receipts verified:** maximized Maya; native Outliner/Perspective
+arrangement (`outlinerPanel3` / `modelPanel5`); `persp` camera; visible Aria; registered
+native Channel Box tab membership with active Aria and three settled samples. Shared
+allocation was 1831×1224, content 1812×1220; no 27% width claim is made. Request 22 was
+consumed once, bound to the owned session and exact reviewed code/properties.
+
+**Complete pass-one acceptance remains blocked.** Before taking a screenshot, the
+collector incorrectly rejected the provider's hexadecimal native identity as though
+it had to be numeric, reporting “main window not maximized” despite the verified
+maximized receipt. Provider-native IDs are hex strings; registered docking IDs are
+numeric. This is an acceptance-harness defect, not a failed layout operation.
+No screenshot or visual acceptance is claimed. Pass two was not authorized or activated;
+there was no retry. The owned Maya session closed and its process exited.
+
+[Detailed receipts, diagnosis and cleanup](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#request-22-five-operations-verified-evidence-capture-blocked--2026-10-18)
+retain the exact evidence. The bounded collector correction was made offline, with a
+regression based on the actual recorded receipts plus invalid-ID rejection. Controlled
+replay now reaches the capture boundary; it does not substitute for live capture.
+Final verification: **116 focused tests / 4 suites**, TypeScript and production build
+passed (existing large-chunk warning). No provider/Core behavior or reviewed code changed.
+
+All 4,013 canonical baseline hashes, approved profile, source scene, disposable preset
+and registered definitions remain unchanged. Scene structural digests and dirty flag
+were unchanged across the four provider steps; this is not an exhaustive scene-attribute
+comparison. Request 22 is consumed and cannot be reused. No Movie or recording ran.
+**ATLAS-041 remains In Progress**, pending complete first-pass evidence and repeatability,
+then separately authorized Movie acceptance. Neither repository was pushed.

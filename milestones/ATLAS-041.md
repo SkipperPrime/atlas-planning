@@ -356,3 +356,31 @@ definitions retained their hashes. No application implementation changed.
 side-panel docking, repeated/complete preset and Movie requests remain unapproved
 and unexecuted. Existing recording acceptance remains separate. Neither repository
 was pushed.
+
+### Request-5 native side-panel tab acceptance — 2026-10-18
+
+After explicit authorization of Request 5 only, evidence checkpoint `0752bd3`
+records one successful independent Test Sub-Task execution of registered
+**Dock into Maya Side Panel revision 1** through the public Maya plugin and
+embedded Python. The new owned Maya PID 91410 and exact code/properties/profile/
+session are bound in the runtime receipt. The one-run approval was consumed.
+
+[Evidence and captures](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md#request-5--dock-into-maya-side-panel-2026-10-18)
+verify Aria and Channel Box as distinct pages (3 and 0) of the same native tab
+container, both nonfloating, with Aria active and visible. Three settled geometry
+observations agreed. The screenshot shows the native right-side tab arrangement
+and Outliner/Perspective still visible. Their interactive usability and Tool
+Settings membership were not separately tested.
+
+**Native tab placement passed; relative width remains unverified.** Shared group
+width was 1831 px and Aria content width 1812 px in a 3840 px main window. Request 5
+contains no 27% width requirement or mutation; these values are not width-target
+acceptance. There was no fallback to generic edge docking. Repeated application,
+complete preset and Movie execution were not performed.
+
+The owned application closed and its PID exited. All 4,013 canonical files, source
+scene, approved host profile, disposable preset and registered definitions retained
+their hashes. Only evidence documents/captures changed; no application code changed
+and the prior regression/build checkpoint was not repeated. Requests 3 and 6–11
+remain unapproved/unexecuted. **ATLAS-041 stays In Progress** pending the remaining
+live gates. Neither repository was pushed.

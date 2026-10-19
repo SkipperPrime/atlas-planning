@@ -836,3 +836,28 @@ attempt requires offline evidence that captures Maya's actual panel-parent ident
 resolves the mismatch without weakening ownership checks, plus a safe shutdown disposition.
 No repeat, custom code, Aria docking, Movie operation, or recording was run. No roadmap
 assignment changed, and neither repository was pushed.
+
+### Provider-native arrangement attempt after render/capture repair — 2026-10-19
+
+Implementation checkpoint `11ed9cc` ran the existing one-pass provider-native proof against
+the same disposable Project. The manifest was created at `a635d55`, but the runner revalidated
+its resource hashes, the approved Maya 2025 profile, public plugin, scene operation, and
+ScreenCaptureKit availability before launch. Launch and scene opening verified. Set View
+Arrangement then failed its settled-state comparison (`Maya native Perspective workspace did
+not settle`). Failure diagnostics still observed Maya's single Perspective pane, `persp`
+camera, and one visible Outliner, but there is no accepted operation receipt or post-operation
+screenshot. The before-operation screenshot visibly contains the Perspective grid and one
+Outliner; it also already shows `Invalid object or value` before layout application.
+
+The failure capture was rejected because ScreenCaptureKit observed the scene-specific Maya
+title while the current session inspection still supplied `Maya`. PID and expected bounds
+matched; title custody was not bypassed. The owned process was closed and absent afterward.
+Profile, scene, source preset, and registered-operation hashes remained unchanged; canonical
+Project resources were not used. Evidence and the inspected before screenshot are committed
+at [the 11ed9cc live attempt](../../atlas-041/docs/audits/atlas-041-live-plugin/render-title-11ed9cc/README.md).
+
+**ATLAS-041 remains In Progress; single-pass native arrangement is not accepted.** Before
+another live attempt, correct the settled-state comparison and resolve the ScreenCaptureKit
+title discrepancy while preserving native window ID, process ownership, and geometry checks.
+No repeat, custom code, Aria docking, Movie operation, or recording occurred. No roadmap
+assignment changed; implementation and planning repositories remain unpushed.

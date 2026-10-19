@@ -15,7 +15,7 @@ implementation repository; prospective scope and governance live here.
 | ATLAS-038 | Accepted / Closed 2026-10-15; implementation published and verified on Atlas `origin/main` at `64f436f705caae5c65800865e7abd1bb0081ab3c`. |
 | ATLAS-039 | Closed 2026-10-16 under explicit conditional closeout authority; live layout, ordered Movie recording and retained preview passed. Implementation `71153eafa7194e3fd62781552090e2ad9028a1ea` remains local/unpublished. See [acceptance and qualified recorder evidence](../milestones/ATLAS-039.md) and [deferred capabilities](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md). |
 | ATLAS-040 | Provisional; Performance & Optimization remains the established candidate assignment. |
-| ATLAS-041 | In Progress; explicitly authorized [Composable Layout Sub-Tasks](../milestones/ATLAS-041.md), governed by ADR-0067. Local checkpoint `0387d8b`; persistence and 27% native docking verified; repeated pane arrangement, approved code and full recording acceptance remain open. |
+| ATLAS-041 | Closed / Accepted 2026-10-19 for its bounded Application Plugin, registered Layout Sub-Task, developer workflow, and normal Studio Movie integration scope. Implementation `fe6b42822127c42d78fe5ac648bdf4afc2f45128` remains local/unmerged. Maya workspace repeatability, exact shared dock sizing, camera framing, shutdown, and full Movie recording/playback remain qualified follow-ups; see [closeout evidence](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-19). |
 
 ## Verified recent implementation checkpoints
 
@@ -24,7 +24,7 @@ implementation repository; prospective scope and governance live here.
 | ATLAS-036 | `6096d0a786029fcfd7af85d725e8544c3ce4a7bf` | [Movie closeout](https://github.com/SkipperPrime/atlas/blob/main/docs/audits/ATLAS-036-CLOSEOUT.md) |
 | ATLAS-037 | `da47e71f3bac50a61f8c597dfb4358793ed27103` | [Projection closeout](https://github.com/SkipperPrime/atlas/blob/main/docs/audits/ATLAS-037-CLOSEOUT.md) |
 | ATLAS-039 | `71153eafa7194e3fd62781552090e2ad9028a1ea` (local, unpublished) | [Final UX and acceptance](https://github.com/SkipperPrime/atlas/blob/71153eafa7194e3fd62781552090e2ad9028a1ea/docs/audits/ATLAS-039D-ACCEPTANCE.md) |
-| ATLAS-041 | `0387d8bfe9278256a5594de337133f7b2c8cbb05` (local, unpublished) | Acceptance repair; `docs/audits/ATLAS-041-ACCEPTANCE-REPAIR.md` in Atlas. [Verified evidence and blockers](../milestones/ATLAS-041.md#acceptance-repair-checkpoint--2026-10-16); not accepted. |
+| ATLAS-041 | `fe6b42822127c42d78fe5ac648bdf4afc2f45128` (local, unmerged/unpublished) | [Final bounded platform and normal Studio Movie acceptance](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-19); closed with application-specific and full Movie production qualifications. |
 
 The later maintenance checkpoint `d15cce1f7ac7b166f320c8db2bd44d5ea00c946c` consolidates the
 accepted history on implementation `main`; it is not the ATLAS-037 acceptance checkpoint.
@@ -99,6 +99,9 @@ The [historical registry](../milestones/historical/Atlas_001-037_History.md) is 
 replacement for implementation audits. The [forward roadmap](Atlas_Forward_Roadmap.md) begins at
 ATLAS-038 and remains subordinate to explicit milestone authorization.
 
-### ATLAS-041 authorized Application Plugin extension
+### ATLAS-041 Application Plugin extension
 
-[ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md) and [A–F plan](../milestones/ATLAS-041-APPLICATION-PLUGIN-PLAN.md) govern the new bounded plugin/registered-operation/portability work. Local implementation checkpoint is `00a2942`; plugin registration, registered revisions, authoring and portability are implemented and controlled/browser verified (459 tests, TypeScript/build, disposable host restart). Exact-code approval and live Maya viewport/tab/developer-code/Movie proof remain pending; see the [checkpoint evidence](../milestones/ATLAS-041.md#application-plugin-implementation-checkpoint--2026-10-17). Lifecycle remains In Progress. ATLAS-039 stays closed; ATLAS-040 remains Performance & Optimization. Bumper, Slate, Audio and final Movie acceptance stay queued and unnumbered.
+[ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md) and
+the [A–F plan](../milestones/ATLAS-041-APPLICATION-PLUGIN-PLAN.md) governed the bounded plugin,
+registered-operation, and portability work. Its final acceptance and qualified follow-ups are
+recorded in the [ATLAS-041 closeout](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-19).

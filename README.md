@@ -16,6 +16,7 @@ milestones/historical/Atlas_001-037_History.md  Evidence-based historical index
 milestones/ATLAS-PLANNING-001.md    Governance bootstrap record
 milestones/ATLAS-038.md             Movie synthesis milestone
 milestones/ATLAS-039.md             Application layout milestone
+milestones/ATLAS-041.md             Composable Layout Sub-Tasks and Application Plugins
 decisions/README.md                 Planning ADR index and conventions
 templates/milestone.md              Prospective milestone template
 maintenance/2026-10-15-post-038-consolidation.md  Completed repository consolidation and archive evidence
@@ -30,9 +31,9 @@ acceptance, or closure.
 
 - Historical coverage: ATLAS-001 through ATLAS-037; see the [historical index](milestones/historical/Atlas_001-037_History.md).
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.
-- Most recently closed product milestone: [ATLAS-039](milestones/ATLAS-039.md), Closed (2026-10-16); verified local implementation `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
-- Current authorized milestone: [ATLAS-041](milestones/ATLAS-041.md), Composable Layout Sub-Tasks; local Application Plugin checkpoint `00a2942` implements public plugin registration, pinned Project operations and portability, with controlled/browser persistence verification; explicit code approval, live native side-panel/viewport and Movie override proof, repeated pane arrangement and full recording acceptance remain open.
-- Next priorities: Bumper, Slate, Audio, then final Movie acceptance; identifiers and implementation kickoffs remain unassigned. ATLAS-040 retains Performance & Optimization.
+- ATLAS-039 remains Closed (2026-10-16); its verified local implementation is `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
+- Most recently closed product milestone: [ATLAS-041](milestones/ATLAS-041.md), Closed / Accepted 2026-10-19 for the bounded Application Plugin, registered Layout Sub-Task, developer workflow and normal Studio Movie integration scope. Local implementation checkpoint `fe6b42822127c42d78fe5ac648bdf4afc2f45128` is unmerged/unpublished; Maya workspace and full Movie production qualifications remain in its closeout.
+- Next priorities: Bumper and Slate, Audio, then final Movie end-to-end acceptance. Identifiers and delivery dates remain unassigned; ATLAS-040 retains Performance & Optimization under its existing assignment.
 - Forward work: [Remaining Movie work and future milestones](roadmap/Atlas_Forward_Roadmap.md).
 - Canonical implementation: [Atlas](https://github.com/SkipperPrime/atlas).
 - Planning architecture and deferrals: [planning ADR index](decisions/README.md).

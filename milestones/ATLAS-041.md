@@ -1,11 +1,12 @@
-# ATLAS-041 — Composable Layout Sub-Tasks
+# ATLAS-041 — Composable Layout Sub-Tasks & Application Plugin Extensibility
 
-**Status:** In Progress
+**Status:** Closed / Accepted (2026-10-19; bounded platform scope)
 **Authorization:** Explicit user Composable Layout Sub-Tasks planning and implementation kickoff.
-**Architecture:** [ADR-0067](../decisions/0067-composable-layout-subtasks.md), extending ADR-0065.
-**Baseline:** Atlas `71153ea`; planning `848e1f6`, both clean and unchanged after fetch.
+**Architecture:** [ADR-0067](../decisions/0067-composable-layout-subtasks.md), [ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md), and ADR-0065.
+**Baseline:** Atlas `71153ea`; planning foundation `848e1f6`.
 **Implementation branch/worktree:** `feature/atlas-041-layout-subtasks`, sibling `atlas-041`.
-**Acceptance disposition:** Not yet accepted; defined live proof is mandatory before completion.
+**Final implementation checkpoint:** Atlas `fe6b42822127c42d78fe5ac648bdf4afc2f45128` (local, unmerged/unpublished).
+**Acceptance disposition:** Accepted and closed for the bounded Application Plugin, registered Layout Sub-Task, developer workflow, and normal Movie-runtime integration scope. Application-specific workspace and full Movie production qualifications remain deferred below.
 **Dependencies:** Existing 039 presets, owned Maya/Aria provider, host Python authority and Movie directive.
 **Boundary:** No canonical data mutation, implicit execution, new provider/Task/Scenario engine or host approval service.
 
@@ -903,3 +904,97 @@ viewport target for the camera override, a new exact-code review and fresh one-r
 this failed execution must not be retried or treated as reusable authorization. Bumper,
 Slate, Audio and final Movie acceptance remain the next roadmap priorities; no assignment
 or delivery date changed. Neither repository was pushed.
+
+### Final milestone closeout — 2026-10-19
+
+**Lifecycle: Closed / Accepted for the bounded ATLAS-041 platform scope.** This closeout
+supersedes earlier dated statements that ATLAS-041 remained In Progress. Those entries remain
+historical accounts of their then-current blockers; they are not rewritten as successful runs.
+The user explicitly authorized formal closeout without additional live Maya acceptance.
+
+**Implementation:** Atlas checkpoint `fe6b42822127c42d78fe5ac648bdf4afc2f45128` on
+`feature/atlas-041-layout-subtasks`, verified locally and clean. The branch remains local,
+unmerged and unpublished; this closeout does not integrate, push, or remove the implementation
+worktree. ATLAS-039 remains Closed and ATLAS-040 retains its Performance & Optimization assignment.
+Supporting implementation evidence includes the [Application Plugin audit](../../atlas-041/docs/audits/ATLAS-041-APPLICATION-PLUGINS.md),
+[live plugin review](../../atlas-041/docs/audits/ATLAS-041-LIVE-PLUGIN-REVIEW.md),
+[authoritative authoring audit](../../atlas-041/docs/audits/ATLAS-041-AUTHORITATIVE-AUTHORING.md),
+and the retained final Studio execution/capture identifiers recorded below.
+
+#### Accepted platform capabilities
+
+- The public Application Plugin registry discovers capability-based integrations. The Maya
+  first-party reference registers through the same API available to independent plugin developers.
+  Atlas Core owns generic persistence, orchestration, exact-code authority, evidence, and Movie
+  sequencing; application discovery, launch/bootstrap, sessions, code transport, inspection,
+  layout behavior, and verification remain plugin capabilities. No privileged Maya path was added
+  to Core.
+- Project-owned registered Layout Sub-Task definitions have stable identities and immutable
+  revisions, typed properties, implementation/verification code, generated property controls,
+  pinned Layout Preset uses, and explicit dependency-aware export/import. Existing geometry-only
+  presets remain compatible. Imported or saved executable code does not receive host approval.
+- Custom Code and registered operations share exact-snapshot authorization and owned-session
+  dispatch. Live Maya evidence verifies embedded Python state changes, a changed code snapshot
+  requiring a new one-run approval, and successful retest. Configure Maya Viewport and native Aria
+  Channel Box tab docking were executed and verified through the public plugin. The three-operation
+  registered preset was applied twice in one session. The persistent authoring workflow changed
+  Set View Camera from `persp` to `top`, restored `persp`, and verified all three tests on the same
+  PID/session and viewport before explicit close.
+- Movie occurrences retain sparse property/code overrides and references to pinned Project
+  definitions. Launch Application and Apply Layout Preset remain independent operations. The
+  ordinary Studio Movie runtime reached and verified each operation only at its authored position.
+
+#### Final normal Studio Movie evidence
+
+The decisive run used disposable Project
+`project.layout-code-review.1a012799-6af7-46a2-9016-eeb40e0e32e4`, Movie
+`movie.4f4d7924-8ad1-4d40-8c5a-ce233f940609`, revision
+`movie-revision.75303b8f-df17-42ac-ae87-f99d2a249248`, and preset
+`layout-preset.af7a47e7-4d56-4c9e-a5b2-93d0a73078a3`. It executed through the normal Studio
+Movie runtime as **Launch Maya → Open Scene → Open Aria → Apply Layout Preset → Select Object →
+Capture Screen State**. All six occurrence receipts verified; no recording was started.
+
+The Movie-local grid implementation set `modelPanel4.grid` to `false`. Configure Maya Viewport
+revision 2 changed the same target panel from `persp` to `front`. The Dock into Maya Side Panel
+operation verified Aria in the native Channel Box tab group. Exact one-run approvals were consumed
+for only those three effective operations, and receipts retain code/property fingerprints, pinned
+definition revisions, plugin identity, and the owned execution session. The Movie occurrence
+overrides did not modify the saved Project Layout Preset or registered definitions. The owned
+Maya session was closed after execution; active approval entries were cleared.
+
+Retained capture `capture.de445a82-9202-4d2e-8914-10423c4d44b3` is 3840 × 1504, SHA-256
+`db761a536edd803bbeb5b033dc629f09190a9f1326a986d45865f911d04dd571`. It visibly shows Aria,
+the Outliner, a front-camera viewport, and no visible grid. The selected object is not framed in
+the image; model framing or visual tutorial composition is not claimed. No Movie recording or
+playback occurred in this ATLAS-041 acceptance. All acceptance writes and retained execution data
+were confined to the disposable Project; canonical Aria Human Review resources and Movies were
+not modified.
+
+#### Deferred application-specific and Movie production follow-ups
+
+| Follow-up | Intended value | Closeout boundary and dependency | Disposition / candidate |
+|---|---|---|---|
+| Reliable repeated Outliner/Perspective workspace reconstruction and native saved-layout selection | Make full Maya workspace presets visibly repeatable from differing starting workspaces. | Several full-preset receipts passed, but a two-pass comparison showed a changed visible pane arrangement; it depends on supported Maya workspace/panel reconciliation and stronger visible-state evidence. | Application-specific follow-up; unnumbered candidate, no date. It does not reopen the accepted plugin contract. |
+| Precise sizing of shared Maya dock/tab groups | Reproduce intended relative Aria allocation while preserving native tab membership. | Native Channel Box tab membership is accepted; exact shared-group sizing is distinct and not accepted by the final Movie proof. Depends on Maya workspace-control allocation semantics. | Application-specific follow-up; unnumbered candidate, no date. |
+| Viewport camera framing and composition | Keep the selected object visibly framed after camera overrides. | The final capture verified `front` and grid-off, but the selected object was not framed. Depends on provider-supported camera/viewport framing controls and visual verification. | Application-specific follow-up; unnumbered candidate, no date. |
+| Graceful Maya native shutdown | Avoid Maya shutdown irregularities after Atlas closes an owned session. | Atlas session cleanup and process exit were observed, while some earlier Maya logs recorded shutdown crashes. Depends on Maya/plugin lifecycle behavior; do not weaken session custody. | Application-specific follow-up; unnumbered candidate, no date. |
+| Full Movie recording/playback and timing correlation | Verify a complete recorded Movie and its retained preview/timing evidence. | The ATLAS-041 Movie run ended with Capture Screen State and intentionally did not record. Depends on the existing Movie capture pipeline and timing evidence; no recorder redesign is implied. | Queued final Movie acceptance, after Bumper/Slate and Audio; no new milestone identifier or date assigned. |
+| Native capture edge-case validation | Maintain reliable owned-window capture across legitimate Maya title/state transitions. | Capture succeeded in this run; historical title/custody edge cases remain recorded. Depends on native window identity/title observation and existing admission safeguards. | Follow-up within final Movie acceptance as evidence warrants; no new milestone/date. |
+
+These qualifications do not negate the accepted public plugin, developer-authoring, registered
+operation, or Movie dispatch capabilities. The application remains responsible for application-
+specific behavior through the published API; Atlas Core remains application-independent. Project
+Launchers, registered definitions, and Layout Presets are reusable Project resources; Movies
+reference them and retain occurrence-local overrides. Project import/export never transfers host
+execution approval. Launch and layout application remain explicitly separate.
+
+#### Roadmap after ATLAS-041
+
+Proceed in the established order: **Bumper and Slate; Audio; final Movie end-to-end acceptance**.
+ATLAS-040 remains assigned Performance & Optimization under the existing roadmap and is not
+renumbered or replaced. These priorities receive no new delivery dates or identifiers in this
+closeout. Broader providers, plugin marketplace/distribution, shared cross-Project libraries,
+universal workspace automation, and other capabilities remain deferred in
+[ADR-0066](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md).
+This planning-only closeout did not change Atlas implementation code, execute Maya, or write any
+canonical Project resource.

@@ -1,9 +1,8 @@
 # Atlas Forward Roadmap
 
 This roadmap starts after ATLAS-037. Statuses describe planning readiness, not implementation
-authorization. ATLAS-039 is narrowly scoped to the Maya + Aria layout round trip. It must not delay
-or absorb the remaining Movie priorities: Bumper, Slate, Audio, and final end-to-end Movie
-acceptance. ATLAS-040 retains its existing Performance & Optimization candidate assignment.
+authorization. The remaining Movie production order is Bumper and Slate, Audio, then final
+end-to-end Movie acceptance. ATLAS-040 retains its existing Performance & Optimization assignment.
 
 ## ATLAS-038 — Movie Synthesis & Tutorial Companion Movies
 
@@ -39,16 +38,24 @@ claim all Movie timing/presentation work passed. See the [039 closeout](../miles
 synthesis context preparation, and Projection responsiveness. Use measured production workloads
 to prioritize changes; this is not an authorization for a broad architecture redesign.
 
-## ATLAS-041 — Composable Layout Sub-Tasks
+## ATLAS-041 — Composable Layout Sub-Tasks & Application Plugin Extensibility
 
-**Status: In Progress.** Explicitly authorized bounded extension: ordered developer-authored layout
-operations, exact-code authorization/test evidence, Maya + Aria proof, Movie overrides and unified
-resource selection. Local repair checkpoint `0387d8b` verifies Project restart persistence
-and 27% visible native docking. Repeated pane arrangement is intermittent; exact-code live approval/proof
-and successful recording/preview remain outstanding. A demonstrated Maya native-title reporting defect
-has a narrow fix with focused regressions; its live recording confirmation remains blocked. See [milestone](../milestones/ATLAS-041.md) and [ADR-0067](../decisions/0067-composable-layout-subtasks.md).
-ATLAS-039 stays closed; ATLAS-040 keeps its assignment. Bumper, Slate, Audio and final Movie acceptance
-remain next after this bounded extension; no committed dates or new provider work.
+**Status: Closed / Accepted (2026-10-19) for the bounded platform scope.** The public Application
+Plugin API, Maya reference integration, Project-registered immutable Layout Sub-Task definitions,
+typed authoring, exact-code execution authority, portability, persistent developer test workflow,
+and normal Studio Movie execution with occurrence-local code/property overrides are accepted.
+Implementation checkpoint `fe6b42822127c42d78fe5ac648bdf4afc2f45128` remains local/unmerged.
+The final Movie run verified Launch → Open Scene → Open Aria → Apply Layout Preset → Select Object
+→ Capture Screen State. It retained a 3840 × 1504 capture but did not frame the selected object;
+no Movie recording/playback occurred. Maya workspace repeatability, precise shared dock sizing,
+camera framing, and native shutdown qualifications remain separate application-specific follow-ups.
+See the [closeout](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-19),
+[ADR-0067](../decisions/0067-composable-layout-subtasks.md), and
+[ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md).
+
+Proceed with **Bumper and Slate, then Audio, then final Movie end-to-end acceptance**. Do not
+allocate new milestone identifiers or delivery dates in this closeout. ATLAS-040 keeps its
+Performance & Optimization assignment.
 
 ## Future directions — unnumbered
 
@@ -58,6 +65,8 @@ remain next after this bounded extension; no committed dates or new provider wor
 
 These directions have no milestone number, dependency, or implementation authorization yet.
 
-### ATLAS-041 authorized Application Plugin extension
+### ATLAS-041 Application Plugin extension
 
-[ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md) and [A–F plan](../milestones/ATLAS-041-APPLICATION-PLUGIN-PLAN.md) govern the new bounded plugin/registered-operation/portability work. Local implementation checkpoint is `00a2942`; plugin registration, registered revisions, authoring and portability are implemented and controlled/browser verified (459 tests, TypeScript/build, disposable host restart). Exact-code approval and live Maya viewport/tab/developer-code/Movie proof remain pending; see the [checkpoint evidence](../milestones/ATLAS-041.md#application-plugin-implementation-checkpoint--2026-10-17). Lifecycle remains In Progress. ATLAS-039 stays closed; ATLAS-040 remains Performance & Optimization. Bumper, Slate, Audio and final Movie acceptance stay queued and unnumbered.
+The bounded plugin and registered-operation work is closed as described above. Remaining application-
+specific behavior is explicitly qualified in the closeout; it does not reopen the public plugin
+contract or alter ATLAS-039 closure.

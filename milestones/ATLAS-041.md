@@ -861,3 +861,45 @@ another live attempt, correct the settled-state comparison and resolve the Scree
 title discrepancy while preserving native window ID, process ownership, and geometry checks.
 No repeat, custom code, Aria docking, Movie operation, or recording occurred. No roadmap
 assignment changed; implementation and planning repositories remain unpushed.
+
+### Normal Studio Movie integration attempt stopped at viewport targeting — 2026-10-19
+
+Using implementation checkpoint `42f3113`, a disposable Project and the normal Studio
+Movie execution API, preflight resolved the saved Movie and all six occurrences in order:
+Launch Maya, Open File, Open Aria Window, Apply Layout Preset, Select Object, Capture Screen
+State. The exact-code approval manifest was `d2db150c40c5a496f7bc34e45f6d079e05ff56b8b979c37c1e60ad8ac09348e6`.
+Three one-run approvals were issued for that single execution, expiring at
+`2026-10-19T20:01:59.326Z` and dynamically bound by host authority to the resulting owned
+Maya session and each occurrence.
+
+The Movie execution was `movie-execution.21ea7cb5-5407-4aa0-be01-3749f9a91f76` in Project
+`project.layout-code-review.1a012799-6af7-46a2-9016-eeb40e0e32e4`. Launch, scene opening and
+opening Aria all verified in their authored order. The Movie-local `Perspective Grid Proof`
+code then ran in the Atlas-owned Maya session (`sessionInstanceId`
+`f81d3c27-cf9d-427e-8ba0-1d066fbe2289`) and verified `modelPanel4.grid == false`; its receipt
+retains the effective code/property digests and authorization receipt. The Project preset
+still specifies grid enabled. The next registered `Configure Maya Viewport` occurrence,
+with Movie-local camera `front`, failed before reporting a viewport change:
+`Select an explicit viewport: visible perspective target is missing or ambiguous`. Its
+authorization was consumed at dispatch; no safe screenshot of the resulting state exists.
+
+The evidence localizes the failure to operation targeting: the implementation selects a
+visible model panel by comparing its *current camera* to the requested camera before it
+sets that camera. With the requested override `front`, it found no unique already-front
+panel. The Movie stopped at Apply Layout Preset as required. The docking operation, Select
+Object, Capture Screen State, Movie recording and preview were not reached. The unused
+one-run docking approval was revoked; the grid and viewport consumption markers remain.
+Atlas marked its owned session stopped and the Maya PID exited; Maya's shutdown log contains
+a SIGTERM/auto-loader cleanup stack, so clean native shutdown is not claimed.
+
+This is partial Movie integration evidence: explicit sequencing, normal-runtime registered
+dispatch, and the Movie-local code override passed; Movie-local camera application,
+successful preset completion, native docking within this Movie, subsequent Task execution,
+and capture remain unaccepted. The saved Project preset and registered definitions remain
+unchanged; all writes and execution records are in the disposable Project, not canonical
+Aria Human Review. No implementation or canonical Movie changed. **ATLAS-041 remains In
+Progress.** A future authorized attempt requires a bounded correction or supported explicit
+viewport target for the camera override, a new exact-code review and fresh one-run grants;
+this failed execution must not be retried or treated as reusable authorization. Bumper,
+Slate, Audio and final Movie acceptance remain the next roadmap priorities; no assignment
+or delivery date changed. Neither repository was pushed.

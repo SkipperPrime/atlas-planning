@@ -1,7 +1,7 @@
 # Atlas Forward Roadmap
 
 This roadmap starts after ATLAS-037. Statuses describe planning readiness, not implementation
-authorization. The remaining Movie production order is Bumper and Slate, Audio, then final
+authorization. The remaining Movie production priorities are Bumper, Slate, Audio, then final
 end-to-end Movie acceptance. ATLAS-040 retains its existing Performance & Optimization assignment.
 
 ## ATLAS-038 — Movie Synthesis & Tutorial Companion Movies
@@ -20,9 +20,9 @@ See [ATLAS-039](../milestones/ATLAS-039.md),
 [ADR-0065](../decisions/0065-application-layout-providers-and-project-layout-presets.md), and the
 discoverable [deferred capabilities register](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md).
 
-Continue with **Bumper, Slate, Audio, then final end-to-end Movie acceptance**. Their milestone identifiers remain
-unassigned until a later planning decision; do not assign them ATLAS-040, which remains Performance
-& Optimization.
+ATLAS-042 implements **Bumper Library & Movie Integration** below. Slate remains separate,
+unnumbered follow-up work, followed by Audio and final Movie end-to-end acceptance. Do not assign
+Slate or Audio ATLAS-040, which remains Performance & Optimization.
 
 The earlier [proposed recording-consistency scope](https://github.com/SkipperPrime/atlas-planning/blob/acecf77cd4cb9bbd54658117e67e0c411bdbed6c/roadmap/Atlas_Forward_Roadmap.md) is retained in history. Its broader provider/editor/restoration proposals are deferred under ADR-0066; the accepted ADR-0065 governs current scope and explicit application semantics. Broader Aria 2.0 content-production refinements remain deferred, unnumbered candidate work.
 
@@ -70,3 +70,15 @@ These directions have no milestone number, dependency, or implementation authori
 The bounded plugin and registered-operation work is closed as described above. Remaining application-
 specific behavior is explicitly qualified in the closeout; it does not reopen the public plugin
 contract or alter ATLAS-039 closure.
+
+## ATLAS-042 — Bumper Library & Movie Integration
+
+**Status: Authorized / In Progress.** Import reusable opening videos into the existing Atlas
+user-scope and Project-owned media boundaries, then reference one optional Bumper from a Movie.
+Add, replace, remove, cut, and dissolve are presentation operations; they do not add an Ordered
+Assembly item or rerun Movie execution. Existing Movie-local timestamps remain unchanged; the
+composition applies the `B - D` offset once at final presentation. See [ATLAS-042](../milestones/ATLAS-042.md)
+and [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
+
+Slate remains separate, unnumbered work after this milestone. Audio and final end-to-end Movie
+acceptance follow in the existing roadmap order. ATLAS-040 remains Performance & Optimization.

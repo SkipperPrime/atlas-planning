@@ -1,10 +1,10 @@
 # ATLAS-042 — Bumper Library & Movie Integration
 
-**Status:** Authorized / In Progress  
+**Status:** Authorized / In Progress — implementation and acceptance checkpoint recorded; formal closeout remains pending
 **Authorization:** Explicit user ATLAS Bumper Library & Movie Integration implementation kickoff, 2026-10-19.  
 **Owner/reviewer:** User and Codex  
-**Implementation branch:** `feature/atlas-042-bumpers` (planned isolated worktree)  
-**Implementation checkpoint:** Not established  
+**Implementation branch:** `feature/atlas-042-bumpers`
+**Implementation checkpoint:** `20c575bb01e5bbf83d9388ebbe59116f2a662402`
 **Planning baseline:** `35f2d20c4f053e259d0b217877b7dee2e1935041`  
 **Dependencies:** Existing Atlas media custody and inspection, Movie revisions, preview, renderer, and export. ATLAS-040 remains Performance & Optimization.  
 **Blockers:** None identified at kickoff; real Preview/Export acceptance is required before closeout.
@@ -56,13 +56,13 @@ test, TypeScript and build evidence. Close only after real Preview and Export ar
 
 | Criterion | Required evidence | Status |
 |---|---|---|
-| Atlas and Project Bumper resources persist independently | Import/reload tests, cross-Project scope test, source-file independence | Not started |
-| Movie Bumper is optional and non-executable | Add/replace/remove authoring and explicit no-execution regression | Not started |
-| Referenced assets cannot be deleted silently | Dependency-aware refusal test and actionable UI | Not started |
-| Cut and dissolve are valid and deterministic | Duration validation and frame-level boundary tests | Not started |
-| Preview and export share composition timing | Media integration tests plus inspected Preview and exported frames | Not started |
-| Movie-local overlays remain unchanged | Byte-identical timing through add/dissolve/replace/remove and no drift in rendered output | Not started |
-| Existing Movies without a Bumper remain compatible | Existing Movie regression and preview/export test | Not started |
+| Atlas and Project Bumper resources persist independently | Import/reload, cross-Project scope, source-file independence tests; Studio showed both library scopes | Verified |
+| Movie Bumper is optional and non-executable | Studio add/replace/remove and no-execution regression | Verified |
+| Referenced assets cannot be deleted silently | Dependency-aware refusal test and actionable UI | Verified |
+| Cut and dissolve are valid and deterministic | Duration validation and frame-level boundary tests; Studio preview played cut and dissolve | Verified |
+| Preview and export share composition timing | Studio preview plus rendered frame inspection and FFprobe duration checks | Verified |
+| Movie-local overlays remain unchanged | Byte-identical timing through add/dissolve/replace/remove; rendered timing regression | Verified |
+| Existing Movies without a Bumper remain compatible | No-Bumper rendering and existing Movie regressions | Verified |
 
 ## Canonical decisions and evidence
 
@@ -74,15 +74,15 @@ test, TypeScript and build evidence. Close only after real Preview and Export ar
 
 ## Verification and disposition
 
-- Implementation completed: No.
-- Tests documented: Not started.
-- Freshly verified: Planning only; implementation verification is pending.
-- Live validated: Not started. Required validation uses retained Movie footage and disposable data, without application execution.
-- Human accepted / other disposition: Implementation scope explicitly authorized; closeout acceptance pending.
+- Implementation completed: Yes for the bounded ATLAS-042 scope at `20c575bb01e5bbf83d9388ebbe59116f2a662402` on `feature/atlas-042-bumpers`.
+- Tests documented: `vitest run tests/*movie*.test.ts tests/*movie*.test.tsx tests/*bumper*.test.ts tests/*bumper*.test.tsx --reporter=dot` — 59 files and 1,144 tests passed; `npm run check` passed; `npm run build` passed; `git diff --check` passed. The build reports the existing large application chunk warning.
+- Freshly verified: Yes against the implementation checkpoint above.
+- Live validated: Yes, in disposable Project `project.atlas042-bumper-acceptance` through Studio Movies. Atlas Bumper `bumper.ac749e7a-ae3a-41b4-8b31-cae0d4e36074` (0.8 s) and Project Bumper `bumper.1a782963-ef70-441e-921d-3662c5b292fc` (0.5 s) were browsed and attached. The 250 ms dissolve was previewed and exported; replacement rendered the Project asset; removal restored a no-Bumper render. FFprobe reported 2.533333 s, 2.233333 s, and 2.000000 s respectively after frame rounding. Extracted output frames showed the Bumper, blended boundary, and Movie footage. All five saved revisions retained the exact original layer anchor `{segmentId: "segment.acceptance", offsetMs: 500, durationMs: 500}`. Both library assets remained present after Movie removal. No application was launched or Movie execution rerun.
+- Human accepted / other disposition: Implementation scope was explicitly authorized. Formal milestone closeout remains pending; this checkpoint records implementation and behavioral acceptance evidence without changing lifecycle to Closed.
 - Deferred work: Slate, Audio, multi/closing Bumpers, editing/synthesis, advanced transitions, and final Movie production acceptance remain separate roadmap work.
 
 ## Closeout
 
-Record implementation checkpoint, test/build results, real Preview and Export inspection, and
-planning checkpoint. Do not close until boundary frames and overlay timing are verified in both
-Preview and Export. Do not push without explicit authorization.
+Planning checkpoint after acceptance evidence: to be recorded in the closeout commit. Real Preview
+and Export were inspected at this implementation checkpoint. Formal closeout should cite human
+disposition and the durable test/render evidence; do not push without explicit authorization.

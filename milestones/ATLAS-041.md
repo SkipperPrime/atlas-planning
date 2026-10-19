@@ -806,3 +806,33 @@ and canonical resources remain unchanged. **ATLAS-041 stays In Progress.** Resol
 command-versus-visible-viewport discrepancy before repeat proof and production integration;
 complete-layout and Movie acceptance remain pending. No roadmap assignment changed, and
 neither repository was pushed.
+
+### Maya-native arrangement proof stopped at panel-parent verification — 2026-10-19
+
+Implementation checkpoint `a635d55` ran one authorized, provider-native live proof using
+the approved Maya 2025 — Aria Review profile and disposable Project
+`project.9eeb801a-bf62-4dca-9369-b63bf820dfaa`. Profile, scene, preset, registered
+operation, public plugin and ownership preflight passed. The launch and tutorial scene
+open verified. Set Window State verified maximization. Set View Arrangement stopped
+because Maya's queried Perspective panel parent did not equal the main pane identity.
+The receipt did not retain the actual parent value or the native-layout pre-check result,
+so this run cannot establish whether `SinglePerspectiveViewLayout` was invoked. Set View
+Camera was not reached. The before-arrangement screenshot already showed Maya's red
+`Error: line 1: Invalid object or value:` status message after scene opening, before the
+arrangement operation. The run therefore does not attribute that status message to the
+layout operation; stdout/stderr did not contain its text.
+
+The before and after screenshots show a rendered grid, `persp` label, and one visible
+Outliner, but the required native parent relationship was not verified. This is a failed
+operation verification, not single-pass acceptance. The original disposable profile, scene, preset
+and registered-operation file hashes were unchanged; the canonical Project was not used.
+Atlas stopped the session and the Maya PID is absent, but shutdown was not cleanly
+confirmed: stderr contains SIGTERM and an auto-loader/TbaseApp cleanup stack trace.
+Evidence and screenshot: [implementation audit](../../atlas-041/docs/audits/ATLAS-041-MAYA-VIEWPORT-DIAGNOSIS.md#live-proof-attempt--stopped-on-panel-parent-verification)
+and [captured artifacts](../../atlas-041/docs/audits/atlas-041-live-plugin/native-arrangement-a635d55/).
+
+**ATLAS-041 remains In Progress; no native workspace acceptance is recorded.** A future
+attempt requires offline evidence that captures Maya's actual panel-parent identity and
+resolves the mismatch without weakening ownership checks, plus a safe shutdown disposition.
+No repeat, custom code, Aria docking, Movie operation, or recording was run. No roadmap
+assignment changed, and neither repository was pushed.

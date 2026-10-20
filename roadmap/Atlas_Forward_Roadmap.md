@@ -1,8 +1,9 @@
 # Atlas Forward Roadmap
 
 This roadmap starts after ATLAS-037. Statuses describe planning readiness, not implementation
-authorization. The remaining Movie production priorities are Bumper, Slate, Audio, then final
-end-to-end Movie acceptance. ATLAS-040 retains its existing Performance & Optimization assignment.
+authorization. ATLAS-042 Bumper work is accepted; remaining Movie production priorities are Slate,
+Audio, then final end-to-end Movie acceptance. ATLAS-040 retains its existing Performance &
+Optimization assignment.
 
 ## ATLAS-038 — Movie Synthesis & Tutorial Companion Movies
 
@@ -20,9 +21,15 @@ See [ATLAS-039](../milestones/ATLAS-039.md),
 [ADR-0065](../decisions/0065-application-layout-providers-and-project-layout-presets.md), and the
 discoverable [deferred capabilities register](../decisions/0066-application-layout-deferred-authoring-providers-and-automation.md).
 
-ATLAS-042 implements **Bumper Library & Movie Integration** below. Slate remains separate,
-unnumbered follow-up work, followed by Audio and final Movie end-to-end acceptance. Do not assign
-Slate or Audio ATLAS-040, which remains Performance & Optimization.
+ATLAS-042 **Bumper Library & Movie Integration** is Closed / Accepted (2026-10-20) for reusable
+Atlas- and Project-scoped managed Bumpers, Movie attachment and transitions, and real ExoTools
+playback through the main Movie presentation. The user confirmed that playback transitioned into
+Movie footage and reached the end without looping or stalling. The closeout does not claim final
+Movie end-to-end recording acceptance. See [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20)
+and [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
+
+Slate remains separate, unnumbered follow-up work, followed by Audio and final Movie end-to-end
+acceptance. Do not assign Slate or Audio ATLAS-040, which remains Performance & Optimization.
 
 The earlier [proposed recording-consistency scope](https://github.com/SkipperPrime/atlas-planning/blob/acecf77cd4cb9bbd54658117e67e0c411bdbed6c/roadmap/Atlas_Forward_Roadmap.md) is retained in history. Its broader provider/editor/restoration proposals are deferred under ADR-0066; the accepted ADR-0065 governs current scope and explicit application semantics. Broader Aria 2.0 content-production refinements remain deferred, unnumbered candidate work.
 
@@ -73,12 +80,14 @@ contract or alter ATLAS-039 closure.
 
 ## ATLAS-042 — Bumper Library & Movie Integration
 
-**Status: Authorized / In Progress.** Import reusable opening videos into the existing Atlas
-user-scope and Project-owned media boundaries, then reference one optional Bumper from a Movie.
-Add, replace, remove, cut, and dissolve are presentation operations; they do not add an Ordered
-Assembly item or rerun Movie execution. Existing Movie-local timestamps remain unchanged; the
-composition applies the `B - D` offset once at final presentation. See [ATLAS-042](../milestones/ATLAS-042.md)
-and [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
+**Status: Closed / Accepted (2026-10-20).** Import reusable opening videos into the existing
+Atlas user-scope and Project-owned media boundaries, then reference one optional Bumper from a
+Movie. Add, replace, remove, cut, and dissolve are presentation operations; they do not add an
+Ordered Assembly item or rerun Movie execution. Existing Movie-local timestamps remain unchanged;
+the composition applies the `B - D` offset once at final presentation. The real ExoTools Bumper was
+visually accepted in the main Movie playback. Final Movie end-to-end acceptance remains deferred.
+See [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20) and
+[ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
 
 Slate remains separate, unnumbered work after this milestone. Audio and final end-to-end Movie
 acceptance follow in the existing roadmap order. ATLAS-040 remains Performance & Optimization.

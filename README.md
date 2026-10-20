@@ -32,8 +32,7 @@ acceptance, or closure.
 - Historical coverage: ATLAS-001 through ATLAS-037; see the [historical index](milestones/historical/Atlas_001-037_History.md).
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.
 - ATLAS-039 remains Closed (2026-10-16); its verified local implementation is `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
-- Most recently closed product milestone: [ATLAS-041](milestones/ATLAS-041.md), Closed / Accepted 2026-10-19 for the bounded Application Plugin, registered Layout Sub-Task, developer workflow and normal Studio Movie integration scope. Local implementation checkpoint `fe6b42822127c42d78fe5ac648bdf4afc2f45128` is unmerged/unpublished; Maya workspace and full Movie production qualifications remain in its closeout.
-- Next priorities: Bumper and Slate, Audio, then final Movie end-to-end acceptance. Identifiers and delivery dates remain unassigned; ATLAS-040 retains Performance & Optimization under its existing assignment.
+- Most recently closed product milestone: [ATLAS-042](milestones/ATLAS-042.md), Closed / Accepted 2026-10-20 for the bounded Bumper Library & Movie Integration scope, including user-confirmed real ExoTools playback. Its implementation checkpoint is `3b5db6feab1b107d036d7972cc01689e955380db`; Slate, Audio, and final Movie end-to-end acceptance remain deferred.
 - Forward work: [Remaining Movie work and future milestones](roadmap/Atlas_Forward_Roadmap.md).
 - Canonical implementation: [Atlas](https://github.com/SkipperPrime/atlas).
 - Planning architecture and deferrals: [planning ADR index](decisions/README.md).

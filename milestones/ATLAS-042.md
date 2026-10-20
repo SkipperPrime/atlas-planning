@@ -1,13 +1,13 @@
 # ATLAS-042 — Bumper Library & Movie Integration
 
-**Status:** Authorized / In Progress — implementation and acceptance checkpoint recorded; formal closeout remains pending
+**Status:** Closed / Accepted — 2026-10-20
 **Authorization:** Explicit user ATLAS Bumper Library & Movie Integration implementation kickoff, 2026-10-19.  
 **Owner/reviewer:** User and Codex  
 **Implementation branch:** `feature/atlas-042-bumpers`
-**Implementation checkpoint:** `20c575bb01e5bbf83d9388ebbe59116f2a662402`
+**Final implementation checkpoint:** `3b5db6feab1b107d036d7972cc01689e955380db`
 **Planning baseline:** `35f2d20c4f053e259d0b217877b7dee2e1935041`  
 **Dependencies:** Existing Atlas media custody and inspection, Movie revisions, preview, renderer, and export. ATLAS-040 remains Performance & Optimization.  
-**Blockers:** None identified at kickoff; real Preview/Export acceptance is required before closeout.
+**Blockers:** None for the bounded Bumper Library & Movie Integration scope. Slate, Audio, and final Movie end-to-end acceptance remain separate roadmap work.
 
 ## Objective
 
@@ -74,11 +74,11 @@ test, TypeScript and build evidence. Close only after real Preview and Export ar
 
 ## Verification and disposition
 
-- Implementation completed: Yes for the bounded ATLAS-042 scope at `20c575bb01e5bbf83d9388ebbe59116f2a662402` on `feature/atlas-042-bumpers`.
+- Implementation completed: Yes for the bounded ATLAS-042 scope. Initial implementation checkpoint `20c575bb01e5bbf83d9388ebbe59116f2a662402`; final playback correction at `3b5db6feab1b107d036d7972cc01689e955380db` on `feature/atlas-042-bumpers`.
 - Tests documented: `vitest run tests/*movie*.test.ts tests/*movie*.test.tsx tests/*bumper*.test.ts tests/*bumper*.test.tsx --reporter=dot` — 59 files and 1,144 tests passed; `npm run check` passed; `npm run build` passed; `git diff --check` passed. The build reports the existing large application chunk warning.
 - Freshly verified: Yes against the implementation checkpoint above.
 - Live validated: Yes, in disposable Project `project.atlas042-bumper-acceptance` through Studio Movies. Atlas Bumper `bumper.ac749e7a-ae3a-41b4-8b31-cae0d4e36074` (0.8 s) and Project Bumper `bumper.1a782963-ef70-441e-921d-3662c5b292fc` (0.5 s) were browsed and attached. The 250 ms dissolve was previewed and exported; replacement rendered the Project asset; removal restored a no-Bumper render. FFprobe reported 2.533333 s, 2.233333 s, and 2.000000 s respectively after frame rounding. Extracted output frames showed the Bumper, blended boundary, and Movie footage. All five saved revisions retained the exact original layer anchor `{segmentId: "segment.acceptance", offsetMs: 500, durationMs: 500}`. Both library assets remained present after Movie removal. No application was launched or Movie execution rerun.
-- Human accepted / other disposition: Implementation scope was explicitly authorized. Formal milestone closeout remains pending; this checkpoint records implementation and behavioral acceptance evidence without changing lifecycle to Closed.
+- Human accepted / other disposition: The user visually accepted the real ExoTools Bumper playing through the main Movie presentation on 2026-10-20; formal closeout is recorded below.
 - Deferred work: Slate, Audio, multi/closing Bumpers, editing/synthesis, advanced transitions, and final Movie production acceptance remain separate roadmap work.
 
 ### Real-world import failure investigation — 2026-10-20
@@ -97,11 +97,57 @@ As a comparable real-media check, `exospline_presentation.mp4` (H.264/AAC MP4, 2
 metadata. After Studio reload, the asset appeared in the Project Bumper chooser. It was then
 removed from the disposable library; its pre-existing `Project Intro` asset remained. This API
 upload did not exercise the browser's local-file chooser, preview, or a rendered export for that
-long asset. The exact reported MP4 and its UI import attempt remain necessary to complete this
-specific acceptance. No implementation change was justified by the evidence gathered.
+long asset. The exact reported MP4 and its original UI submission were unavailable during that
+investigation, so the initial import failure could not be reproduced. The later user-confirmed
+playback below establishes that the named asset was subsequently available in the Movie
+presentation workflow. No import-specific implementation change was justified by the earlier
+diagnostic evidence.
 
-## Closeout
+### Real-media playback acceptance — 2026-10-20
 
-Planning checkpoint after acceptance evidence: to be recorded in the closeout commit. Real Preview
-and Export were inspected at this implementation checkpoint. Formal closeout should cite human
-disposition and the durable test/render evidence; do not push without explicit authorization.
+The user subsequently confirmed visually that the real `ExotoolsLogoAnimation_AltPass_v04.mp4`
+plays in the main Movie presentation: the Bumper begins playback, transitions into Movie footage,
+and reaches the end without looping or stalling. This accepts the corrected real-media playback
+behavior at implementation checkpoint `3b5db6feab1b107d036d7972cc01689e955380db`. The user
+confirmation is distinct from the earlier comparable-media tests and closes the real-playback
+acceptance gap. The earlier browser import attempt's exact request and original failure cause remain
+inconclusive; the later successful playback confirms that the named real asset was available to
+the Movie presentation workflow.
+
+## Final milestone closeout — 2026-10-20
+
+**Lifecycle:** Closed / Accepted for the bounded ATLAS-042 scope.
+
+**Implementation branch and checkpoint:** `feature/atlas-042-bumpers`,
+`3b5db6feab1b107d036d7972cc01689e955380db` (`3b5db6f`). The implementation worktree was verified
+at this commit. No implementation code or Project content was changed during this planning
+closeout.
+
+**Accepted functionality:** Atlas-level and Project-level Bumper libraries; imported video stored
+as managed media; Add, Replace, and Remove Movie attachment behavior; reference-safe library
+deletion; cut and configurable dissolve; aspect-preserving 16:9 preview; continuous Bumper-to-Movie
+playback, scrubbing, replay, and Preview/Export composition parity; Movie-local overlay timestamp
+preservation; and preservation of the source Movie and its retained recording. The Movie continues
+to reference the reusable Bumper resource; Bumper composition does not add an execution occurrence
+or rerun Movie Tasks/Scenarios.
+
+**Human acceptance:** The user visually confirmed the real ExoTools MP4 playing through the main
+Movie presentation, transitioning to Movie footage and reaching the end without a playback loop or
+stall. This is the real-media playback acceptance referenced above. The original Movie-local
+overlay timing and source Movie were preserved by the accepted implementation evidence.
+
+**Verification limits:** Focused Movie/Bumper/render verification and the TypeScript/build checks
+recorded at the implementation checkpoint passed. The broader implementation test run was not
+clean: it reported failures and worker memory exhaustion; this closeout does not claim a full-suite
+pass. An unrelated Tasks/Scenarios instructional-library discovery warning was observed and is not
+a Bumper regression. The earlier real-import diagnostic could not attribute the initial UI attempt
+to a specific failure cause, although the user's subsequent real-media playback confirmation
+closes the Bumper playback acceptance gate.
+
+**Deferred work:** Slate, Audio, and final Movie end-to-end acceptance remain separate priorities.
+This closeout does not claim full Movie recording/playback acceptance. ATLAS-040 remains assigned to
+Performance & Optimization. Further Bumper work should be reopened only if evidence demonstrates a
+Bumper regression.
+
+**Planning closeout checkpoint:** Recorded in the planning commit that closes this milestone; see
+the repository history for its exact SHA.

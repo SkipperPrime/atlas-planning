@@ -81,6 +81,25 @@ test, TypeScript and build evidence. Close only after real Preview and Export ar
 - Human accepted / other disposition: Implementation scope was explicitly authorized. Formal milestone closeout remains pending; this checkpoint records implementation and behavioral acceptance evidence without changing lifecycle to Closed.
 - Deferred work: Slate, Audio, multi/closing Bumpers, editing/synthesis, advanced transitions, and final Movie production acceptance remain separate roadmap work.
 
+### Real-world import failure investigation — 2026-10-20
+
+The reported `ExotoolsLogoAnimation_AltPass_v04.mp4` was not present in the Atlas worktrees or
+the inspected Downloads directory, so its stream properties and exact Studio submission could not
+be inspected. The locally running Studio Vite process on port 5180 was launched from the
+ATLAS-041 worktree at `fe6b428`; the prior ATLAS-042 port 5201 was not listening. This is a
+runtime mismatch that can explain a failed/unresponsive request, but the browser origin from the
+reported attempt was not retained and the specific failure cannot be conclusively attributed.
+
+As a comparable real-media check, `exospline_presentation.mp4` (H.264/AAC MP4, 239,943,338 bytes,
+1918×1080, 30 fps, 853 s, square pixels) was uploaded to the disposable ATLAS-042 host on port
+5202. The existing binary endpoint returned HTTP 201 in 1.505 s with managed digest
+`sha256-47f1e8491fa0b10d4a85f5003b8a02f719ce7a0b4f02423da85090001717d9da` and the expected
+metadata. After Studio reload, the asset appeared in the Project Bumper chooser. It was then
+removed from the disposable library; its pre-existing `Project Intro` asset remained. This API
+upload did not exercise the browser's local-file chooser, preview, or a rendered export for that
+long asset. The exact reported MP4 and its UI import attempt remain necessary to complete this
+specific acceptance. No implementation change was justified by the evidence gathered.
+
 ## Closeout
 
 Planning checkpoint after acceptance evidence: to be recorded in the closeout commit. Real Preview

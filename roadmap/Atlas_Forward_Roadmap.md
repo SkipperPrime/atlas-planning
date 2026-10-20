@@ -1,9 +1,9 @@
 # Atlas Forward Roadmap
 
 This roadmap starts after ATLAS-037. Statuses describe planning readiness, not implementation
-authorization. ATLAS-042 Bumper work is accepted; remaining Movie production priorities are Slate,
-Audio, then final end-to-end Movie acceptance. ATLAS-040 retains its existing Performance &
-Optimization assignment.
+authorization. ATLAS-042 Bumper work is accepted and ATLAS-043 Slate composition is underway;
+remaining Movie production priorities after Slate are Audio, then final end-to-end Movie acceptance.
+ATLAS-040 retains its existing Performance & Optimization assignment.
 
 ## ATLAS-038 — Movie Synthesis & Tutorial Companion Movies
 
@@ -28,8 +28,18 @@ Movie footage and reached the end without looping or stalling. The closeout does
 Movie end-to-end recording acceptance. See [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20)
 and [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
 
-Slate remains separate, unnumbered follow-up work, followed by Audio and final Movie end-to-end
-acceptance. Do not assign Slate or Audio ATLAS-040, which remains Performance & Optimization.
+ATLAS-043 delivers the bounded Slate composition scope below. Audio and final Movie end-to-end
+acceptance remain separate follow-up work. Do not assign either to ATLAS-040, which remains
+Performance & Optimization.
+
+## ATLAS-043 — Movie Slate Composition
+
+**Status: Authorized / In Progress.** Add one configurable Slate presentation component with a
+reusable image or solid-color background, optional editable text, duration, and shared transitions.
+Order Slates before, between, and after recorded Movie segments and Bumpers without changing
+executable assembly or captured evidence. Preserve the legacy Movie default, existing one-Bumper
+limit, and shared Preview/Export timing. See [ATLAS-043](../milestones/ATLAS-043.md) and
+[ADR-0070](../decisions/0070-ordered-movie-presentation-components-and-slates.md).
 
 The earlier [proposed recording-consistency scope](https://github.com/SkipperPrime/atlas-planning/blob/acecf77cd4cb9bbd54658117e67e0c411bdbed6c/roadmap/Atlas_Forward_Roadmap.md) is retained in history. Its broader provider/editor/restoration proposals are deferred under ADR-0066; the accepted ADR-0065 governs current scope and explicit application semantics. Broader Aria 2.0 content-production refinements remain deferred, unnumbered candidate work.
 
@@ -60,9 +70,9 @@ See the [closeout](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-
 [ADR-0067](../decisions/0067-composable-layout-subtasks.md), and
 [ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md).
 
-Proceed with **Bumper and Slate, then Audio, then final Movie end-to-end acceptance**. Do not
-allocate new milestone identifiers or delivery dates in this closeout. ATLAS-040 keeps its
-Performance & Optimization assignment.
+Proceed with **Movie Slate Composition (ATLAS-043), then Audio, then final Movie end-to-end
+acceptance**. Do not allocate new milestone identifiers or delivery dates in ATLAS-043 planning.
+ATLAS-040 keeps its Performance & Optimization assignment.
 
 ## Future directions — unnumbered
 
@@ -89,5 +99,5 @@ visually accepted in the main Movie playback. Final Movie end-to-end acceptance 
 See [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20) and
 [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
 
-Slate remains separate, unnumbered work after this milestone. Audio and final end-to-end Movie
-acceptance follow in the existing roadmap order. ATLAS-040 remains Performance & Optimization.
+ATLAS-043 owns Slate composition. Audio and final end-to-end Movie acceptance follow in the
+existing roadmap order. ATLAS-040 remains Performance & Optimization.

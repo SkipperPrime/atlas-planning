@@ -17,6 +17,7 @@ implementation repository; prospective scope and governance live here.
 | ATLAS-040 | Provisional; Performance & Optimization remains the established candidate assignment. |
 | ATLAS-041 | Closed / Accepted 2026-10-19 for its bounded Application Plugin, registered Layout Sub-Task, developer workflow, and normal Studio Movie integration scope. Implementation `fe6b42822127c42d78fe5ac648bdf4afc2f45128` remains local/unmerged. Maya workspace repeatability, exact shared dock sizing, camera framing, shutdown, and full Movie recording/playback remain qualified follow-ups; see [closeout evidence](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-19). |
 | ATLAS-042 | Closed / Accepted 2026-10-20 — reusable Atlas and Project Bumper assets and Movie presentation composition; real ExoTools Bumper playback was visually accepted. Slate, Audio, and final Movie end-to-end acceptance remain deferred; see [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20) and [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md). |
+| ATLAS-043 | Authorized / In Progress — Movie Slate Composition; see [ATLAS-043](../milestones/ATLAS-043.md) and [ADR-0070](../decisions/0070-ordered-movie-presentation-components-and-slates.md). |
 
 ## Verified recent implementation checkpoints
 

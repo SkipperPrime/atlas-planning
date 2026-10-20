@@ -33,6 +33,7 @@ acceptance, or closure.
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.
 - ATLAS-039 remains Closed (2026-10-16); its verified local implementation is `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
 - Most recently closed product milestone: [ATLAS-042](milestones/ATLAS-042.md), Closed / Accepted 2026-10-20 for the bounded Bumper Library & Movie Integration scope, including user-confirmed real ExoTools playback. Its implementation checkpoint is `3b5db6feab1b107d036d7972cc01689e955380db`; Slate, Audio, and final Movie end-to-end acceptance remain deferred.
+- Current authorized milestone: [ATLAS-043](milestones/ATLAS-043.md), Movie Slate Composition. One Slate type uses an ordered Movie presentation sequence separate from execution; see [ADR-0070](decisions/0070-ordered-movie-presentation-components-and-slates.md).
 - Forward work: [Remaining Movie work and future milestones](roadmap/Atlas_Forward_Roadmap.md).
 - Canonical implementation: [Atlas](https://github.com/SkipperPrime/atlas).
 - Planning architecture and deferrals: [planning ADR index](decisions/README.md).

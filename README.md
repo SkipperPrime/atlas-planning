@@ -12,11 +12,14 @@ acceptance artifacts.
 roadmap/Atlas_Master_Milestones.md   Canonical milestone registry and lifecycle rules
 roadmap/Atlas_Forward_Roadmap.md     Prospective work after ATLAS-037
 decisions/                           Planning architecture decisions and deferred capabilities
+hq/                                   Atlas HQ planning and governance charter
+initiatives/Atlas_Hosted_Platform.md   Deferred hosting, collaboration, local execution, and synthesis program
 milestones/historical/Atlas_001-037_History.md  Evidence-based historical index
 milestones/ATLAS-PLANNING-001.md    Governance bootstrap record
 milestones/ATLAS-038.md             Movie synthesis milestone
 milestones/ATLAS-039.md             Application layout milestone
 milestones/ATLAS-041.md             Composable Layout Sub-Tasks and Application Plugins
+milestones/ATLAS-044.md             Local Aria harvest and content production validation (proposed)
 decisions/README.md                 Planning ADR index and conventions
 templates/milestone.md              Prospective milestone template
 maintenance/2026-10-15-post-038-consolidation.md  Completed repository consolidation and archive evidence
@@ -33,7 +36,9 @@ acceptance, or closure.
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.
 - ATLAS-039 remains Closed (2026-10-16); its verified local implementation is `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
 - Most recently closed product milestone: [ATLAS-043](milestones/ATLAS-043.md), Closed / Accepted with qualifications on 2026-10-21 at implementation checkpoint `44ac9d18ea86aa0acd25fa4e13a9b50d03750c69`. Human acceptance covers the Slate authoring workflow and final Movie Studio layout; mixed Slate-plus-recorded-footage acceptance remains unverified.
-- Next work is not yet assigned or authorized as a numbered milestone. The roadmap reconciliation recommends a bounded real-Aria content-production validation after repository/runtime housekeeping; Audio and final Movie end-to-end acceptance remain distinct planned work.
+- [ATLAS-044](milestones/ATLAS-044.md) is the next proposed local product milestone: real Aria harvest and content-production validation. Its planning record does not authorize implementation or harvesting. The verified post-043 development candidate and unresolved regression triage are explicit readiness work. Audio and final Movie end-to-end acceptance remain distinct planned work.
+- The future [Atlas Hosted Platform](initiatives/Atlas_Hosted_Platform.md) is Deferred. Its architectural direction is recorded, but no deployment, model, hosting purchase, or implementation is selected or authorized.
+- [Atlas HQ](hq/Atlas_HQ_Charter.md) defines the strategic planning workspace and its relationship to this repository, implementation work, and milestone conversations.
 - Forward work: [Remaining Movie work and future milestones](roadmap/Atlas_Forward_Roadmap.md).
 - Canonical implementation: [Atlas](https://github.com/SkipperPrime/atlas).
 - Planning architecture and deferrals: [planning ADR index](decisions/README.md).

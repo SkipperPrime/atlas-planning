@@ -3,8 +3,10 @@
 This roadmap starts after ATLAS-037. Statuses describe planning readiness, not implementation
 authorization. ATLAS-042 Bumper work is accepted and ATLAS-043 Slate composition is closed with
 qualified human acceptance; mixed Slate-plus-recorded-footage acceptance remains unverified.
-Audio and final end-to-end Movie acceptance remain separate planned work. ATLAS-040 retains its
-existing Performance & Optimization assignment.
+Immediate priority returns to local Aria harvesting and end-to-end content production through
+proposed ATLAS-044. The future [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platform.md)
+is deferred and is not a prerequisite. Audio and final end-to-end Movie acceptance remain separate
+planned work. ATLAS-040 retains its existing Performance & Optimization assignment.
 
 ## ATLAS-038 — Movie Synthesis & Tutorial Companion Movies
 
@@ -42,7 +44,7 @@ normal-browser Task/Scenario insertion, and mixed Preview/Export parity were not
 because the disposable acceptance host lacked its trusted instructional-library settings root.
 The closure is qualified and does not claim those gates passed. See [ATLAS-043 closeout](../milestones/ATLAS-043.md#qualified-milestone-closeout--2026-10-21) and [ADR-0070](../decisions/0070-ordered-movie-presentation-components-and-slates.md).
 
-The earlier [proposed recording-consistency scope](https://github.com/SkipperPrime/atlas-planning/blob/acecf77cd4cb9bbd54658117e67e0c411bdbed6c/roadmap/Atlas_Forward_Roadmap.md) is retained in history. Its broader provider/editor/restoration proposals are deferred under ADR-0066; the accepted ADR-0065 governs current scope and explicit application semantics. Broader Aria 2.0 content-production refinements remain deferred, unnumbered candidate work.
+The earlier [proposed recording-consistency scope](https://github.com/SkipperPrime/atlas-planning/blob/acecf77cd4cb9bbd54658117e67e0c411bdbed6c/roadmap/Atlas_Forward_Roadmap.md) is retained in history. Its broader provider/editor/restoration proposals are deferred under ADR-0066; the accepted ADR-0065 governs current scope and explicit application semantics. Aria content production is restored as bounded ATLAS-044 work; broader Aria 2.0 refinements outside that validation remain deferred.
 
 The historical native Start Recording rejection did not recur in D; its root cause remains unknown.
 Rejection-only diagnostics now preserve the actual failed matching condition without relaxing custody.
@@ -65,26 +67,26 @@ future work:
 | Final Movie end-to-end acceptance | Planned/queued, unnumbered and unassigned | Includes recording/playback and final evidence; must preserve known ATLAS-039/041 timing and capture qualifications. |
 | Public Application Plugin API | Accepted in ATLAS-041 | The developer-facing application extension contract is established. Plugin marketplace/distribution, signing/update management, and additional real application plugins remain deferred and unassigned under ADR-0066. |
 | `@atlas` integration | No current roadmap or milestone assignment found | Unassigned; no dependency on the proposed Aria validation was found. |
-| Atlas-native LLM research/integration | Unnumbered future direction, unassigned | The roadmap records provider experience as a future direction; historical LLM experiments and ATLAS-038 Movie synthesis do not establish a current integration commitment or prerequisite. |
-| Aria harvest, semantic ingestion, end-to-end content production | No current owning milestone | ATLAS-012 is a historical semantic-ingestion allocation without a single accepted checkpoint in the historical index. ATLAS-016 closed Knowledge-model integration while explicitly deferring a fresh Aria harvest. ATLAS-040 owns performance, not product harvest/content acceptance. |
+| Atlas runtime LLM synthesis | Accepted strategic direction under ADR-0075; implementation deferred in Atlas Hosted Platform | Open-weight model families and inference runtimes are candidates only; exact license, hardware feasibility, model, and server remain unselected. It is not a prerequisite for ATLAS-044. |
+| Aria harvest, semantic ingestion, end-to-end content production | ATLAS-044 Proposed as next local product priority | ATLAS-012 is historical semantic-ingestion work without a single accepted checkpoint; ATLAS-016 deferred a fresh Aria harvest. ATLAS-044 makes the immediate local harvest and content-production path explicit without depending on hosted collaboration or self-hosted inference. |
+| Atlas Hosted Platform | Deferred strategic program; no implementation milestone allocations | Hosting portability, multi-user Projects, local agents, safe harvest promotion, and self-hosted synthesis are captured in ADR-0071–0075 and the initiative record. No hosting or model is selected. |
 
-### Recommended next execution sequence (proposal, not implementation authorization)
+### Immediate local Aria delivery path
 
-1. Preserve the qualified ATLAS-043 closeout.
-2. Run the bounded repository, worktree, runtime, planning, and test-baseline housekeeping inventory; make no destructive changes during the audit.
-3. Resolve only the concrete environment/configuration blockers needed for a real Aria harvest, beginning with the missing trusted instructional-library settings root and validating the existing pipeline's inputs and custody.
-4. Harvest Aria through the existing Atlas application-knowledge pipeline.
-5. Generate and review Knowledge, Reference, Tasks, Scenarios, Tutorials, and Movies from that real harvest, preserving provenance and acceptance boundaries.
-6. Validate preview, final rendering, and Projection against the real Aria content; fix observed defects incrementally within their owning scopes.
-7. Keep Audio as a separate planned Movie milestone before final Movie end-to-end acceptance, consistent with the existing sequence. Neither is complete or assigned a new identifier here.
-8. Schedule ATLAS-040 optimization from measured bottlenecks in the real workload rather than as a speculative prerequisite.
-9. Defer `@atlas` and Atlas-native LLM work unless actual roadmap evidence establishes a prerequisite or a concrete product requirement.
+1. Use the isolated post-043 integration candidate as the starting point after focused triage of its unresolved persistence/discovery test failures and confirmation of the local runtime. Do not treat the current full-suite result as green.
+2. Resolve only concrete harvest blockers, including the missing trusted instructional-library settings root, and verify source/application/plugin versions, Project identity, media custody, and pipeline inputs.
+3. Run an authorized local Aria harvest into a versioned candidate through the existing Atlas application-knowledge pipeline.
+4. Generate and review Knowledge and Reference, then Tasks and Scenarios, Tutorials, and Movies from the harvested source. Preserve provenance and use the current Codex-backed local synthesis workflow as a deliberate transition until the hosted open-weight service exists.
+5. Review, correct, and accept generated content through existing candidate/revision workflows; project accepted content into Atlas Projection.
+6. Validate preview, final rendering, and Projection with real Aria content. Repair defects discovered in production incrementally and in their owning scopes.
+7. Keep Audio and final Movie end-to-end acceptance as distinct planned Movie work; do not declare them complete through ATLAS-044.
+8. Schedule ATLAS-040 Performance & Optimization against measured bottlenecks from the real workload, not as a prerequisite.
+9. Defer `@atlas` and Atlas-native LLM implementation unless a demonstrated dependency emerges.
 
-The roadmap has no existing milestone that owns both a fresh Aria harvest and validation of the
-end-to-end Knowledge-to-Movie production pipeline. A new, bounded Aria content-production validation
-milestone is warranted after the housekeeping and pipeline preflight establish its exact scope. It
-should receive the next available identifier only after a fresh registry check; no identifier,
-delivery date, or implementation authorization is assigned by this reconciliation.
+ATLAS-044 is the bounded owner for this local delivery path. Its record keeps implementation
+authorization separate from planning and identifies baseline/test triage and harvest readiness as
+preconditions. No delivery date is assigned. The hosted platform and its workstreams remain deferred
+until explicitly activated; they are deliberately not inserted into ATLAS-044 dependencies.
 
 ## ATLAS-040 — Performance & Optimization
 
@@ -107,17 +109,22 @@ See the [closeout](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-
 [ADR-0067](../decisions/0067-composable-layout-subtasks.md), and
 [ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md).
 
-Proceed with **Movie Slate Composition (ATLAS-043), then Audio, then final Movie end-to-end
-acceptance**. Do not allocate new milestone identifiers or delivery dates in ATLAS-043 planning.
-ATLAS-040 keeps its Performance & Optimization assignment.
+Proceed with **ATLAS-044 local Aria content production**, then continue Audio and final Movie
+end-to-end acceptance as distinct Movie priorities. ATLAS-040 keeps its Performance & Optimization
+assignment; hosted-platform implementation remains deferred.
 
-## Future directions — unnumbered
+## Deferred initiatives and future directions
+
+- [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platform.md): centrally hosted authoring and
+  shared Projects, local execution agents, versioned harvest promotion, and controlled open-weight
+  runtime synthesis. Deferred; workstreams have no sequential milestone allocations yet.
 
 - Atlas setup, design, and implementation workflow.
-- Atlas-native LLM integration and provider experience.
+- Atlas-native LLM integration beyond the strategic self-hosted direction in ADR-0075.
+- `@atlas` integration; no current dependency or assignment.
 - Broader Knowledge and publication refinements not essential to the initial Aria 2.0 launch.
 
-These directions have no milestone number, dependency, or implementation authorization yet.
+These additional directions have no milestone number, dependency, or implementation authorization.
 
 ### ATLAS-041 Application Plugin extension
 
@@ -136,5 +143,6 @@ visually accepted in the main Movie playback. Final Movie end-to-end acceptance 
 See [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20) and
 [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
 
-ATLAS-043 owns Slate composition. Audio and final end-to-end Movie acceptance follow in the
-existing roadmap order. ATLAS-040 remains Performance & Optimization.
+ATLAS-043 owns Slate composition. ATLAS-044 restores local Aria content production as the immediate
+priority. Audio and final end-to-end Movie acceptance remain distinct follow-up work. ATLAS-040
+remains Performance & Optimization.

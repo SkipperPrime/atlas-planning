@@ -17,7 +17,7 @@ implementation repository; prospective scope and governance live here.
 | ATLAS-040 | Provisional; Performance & Optimization remains the established candidate assignment. |
 | ATLAS-041 | Closed / Accepted 2026-10-19 for its bounded Application Plugin, registered Layout Sub-Task, developer workflow, and normal Studio Movie integration scope. Implementation `fe6b42822127c42d78fe5ac648bdf4afc2f45128` remains local/unmerged. Maya workspace repeatability, exact shared dock sizing, camera framing, shutdown, and full Movie recording/playback remain qualified follow-ups; see [closeout evidence](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-19). |
 | ATLAS-042 | Closed / Accepted 2026-10-20 — reusable Atlas and Project Bumper assets and Movie presentation composition; real ExoTools Bumper playback was visually accepted. Slate, Audio, and final Movie end-to-end acceptance remain deferred; see [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20) and [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md). |
-| ATLAS-043 | Authorized / In Progress — Movie Slate Composition; see [ATLAS-043](../milestones/ATLAS-043.md) and [ADR-0070](../decisions/0070-ordered-movie-presentation-components-and-slates.md). |
+| ATLAS-043 | Closed / Accepted (qualified scope) 2026-10-21 — human-accepted Movie Studio Slate authoring/layout; mixed Slate-plus-recorded-footage human acceptance and trusted Task/Scenario discovery remain unverified. See [closeout](../milestones/ATLAS-043.md#qualified-milestone-closeout--2026-10-21) and [ADR-0070](../decisions/0070-ordered-movie-presentation-components-and-slates.md). |
 
 ## Verified recent implementation checkpoints
 
@@ -27,6 +27,7 @@ implementation repository; prospective scope and governance live here.
 | ATLAS-037 | `da47e71f3bac50a61f8c597dfb4358793ed27103` | [Projection closeout](https://github.com/SkipperPrime/atlas/blob/main/docs/audits/ATLAS-037-CLOSEOUT.md) |
 | ATLAS-039 | `71153eafa7194e3fd62781552090e2ad9028a1ea` (local, unpublished) | [Final UX and acceptance](https://github.com/SkipperPrime/atlas/blob/71153eafa7194e3fd62781552090e2ad9028a1ea/docs/audits/ATLAS-039D-ACCEPTANCE.md) |
 | ATLAS-041 | `fe6b42822127c42d78fe5ac648bdf4afc2f45128` (local, unmerged/unpublished) | [Final bounded platform and normal Studio Movie acceptance](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-19); closed with application-specific and full Movie production qualifications. |
+| ATLAS-043 | `44ac9d18ea86aa0acd25fa4e13a9b50d03750c69` (local, unmerged) | [Qualified human-accepted Slate authoring/layout closeout](../milestones/ATLAS-043.md#qualified-milestone-closeout--2026-10-21); mixed recorded-footage browser acceptance remains unverified. |
 
 The later maintenance checkpoint `d15cce1f7ac7b166f320c8db2bd44d5ea00c946c` consolidates the
 accepted history on implementation `main`; it is not the ATLAS-037 acceptance checkpoint.

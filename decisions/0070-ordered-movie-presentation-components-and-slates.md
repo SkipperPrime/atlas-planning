@@ -100,3 +100,16 @@ executable assembly and captured evidence remain unchanged. Existing Movies reso
 legacy default sequence. Preview and export use a common timing/transition interpretation.
 Implementation details must extend the existing Movie media and renderer boundaries and preserve
 ATLAS-042's accepted Bumper semantics.
+
+## Amendment — 2026-10-21: accepted Movie Studio workspace layout
+
+Human review accepted the final Movie Studio layout at implementation checkpoint
+`44ac9d18ea86aa0acd25fa4e13a9b50d03750c69`. The Available Components/Resources palette occupies
+the full-height left pane; Ordered Movie Assembly sits above the Movie Preview and interactive
+Timeline in the center pane; and the Properties Inspector occupies the full-height right pane. The
+preview is sized from its available width and authored aspect ratio, may grow the page vertically,
+and is not height-constrained to fit the browser. Resource Type, Library, and Search controls are
+stacked at full width within the collapsible Resources section. This amendment records the accepted
+Studio presentation and does not change component ownership, Movie data, sequence, or timing
+semantics. Mixed Slate-plus-recorded-footage human acceptance remains unverified; see the
+[ATLAS-043 closeout](../milestones/ATLAS-043.md#qualified-milestone-closeout--2026-10-21).

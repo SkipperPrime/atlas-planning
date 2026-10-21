@@ -90,6 +90,47 @@ Render representative deterministic media and inspect frames at Slate beginnings
 boundaries. Browser acceptance must cover authoring and save/reopen. No application Tasks,
 Scenarios, or Movie execution should rerun for presentation-only edits.
 
+## Movie Studio workspace and selection integration
+
+**Approved correction, 2026-10-21:** Keep Movie authoring in the established three-column Studio
+surface. Available Components and the Resource Library occupy the upper-left rail; Ordered Movie
+Assembly occupies the upper center; the Properties Inspector remains full-height at right; Preview
+and the interactive presentation/overlay Timeline span the lower-left area. Do not add a separate
+top-level presentation editor or place Movie Assembly beneath the component palette.
+
+The Assembly, Timeline, canvas, and Inspector use one canonical selection keyed by stable component
+and overlay IDs. Selection is bidirectional and independent of playback and seeking. The visual
+Assembly projects executable segments/uses and presentation components together while preserving
+their separate owners. Slate text overlays have independently selectable timeline lanes across the
+parent Slate interval. Selecting from a surface must update the others, reveal nested overlays when
+needed, and safely clear stale identities after removal.
+
+Implementation acceptance: browser-tested in the disposable **ATLAS-043 UI Acceptance 2** Project
+(`project=atlas043.ui2`) at `http://127.0.0.1:5203/?project=atlas043.ui2#/studio/movies`. The saved
+Shape Network Movie `movie.21848414-8b46-469f-87ca-973b7c6d65d7` reloaded with its Slate, two text
+overlays, duration, and transition. Assembly, canvas, and timeline text-overlay selection
+synchronized without changing the playhead. Presentation-only Preview remained available. Human
+visual acceptance remains pending. The Task/Scenario library in this host reported that its
+trusted-host settings root was not configured, so Task/Scenario insertion and a Slate-plus-recorded-
+footage browser demonstration remain unverified in this environment.
+
+The browser evidence shows the Slate selected in the Assembly and Preview with both overlay lanes in
+the Timeline; a second capture shows **Shape Network** selected simultaneously in the
+Assembly, Timeline, and canvas, with its editable text/style/normalized-position fields in the
+Inspector. A disposable Slate was added, selected, and removed without leaving the Movie dirty.
+The viewport was also checked at 1280×900 and 1818×1095. Evidence is retained in
+`ATLAS-043-UI-Acceptance/evidence/atlas043-unified-movie-studio-layout.png`,
+`atlas043-assembly-timeline-selection.png`, and `atlas043-responsive-1280x900.png`.
+
+The saved Movie was rendered through Studio after reload. The retained artifact
+`movie-artifact.1cc4e746-4654-4cd2-8934-f6ec9c705212` is H.264, 1920×1080, 30 fps, and 10 seconds;
+its 0.5-second frame shows the reusable image and both authored overlays. The Movie revision and
+Slate identities remained unchanged. Frame evidence is
+`ATLAS-043-UI-Acceptance/evidence/atlas043-shape-network-render-frame-0.5s.png`. This proves
+presentation-only export, but the available Movie has no recorded footage, so mixed Slate/footage
+Studio selection and preview/export comparison remain blocked by the missing trusted-host
+Task/Scenario settings root above.
+
 ## Deferred work
 
 Animated entrances/exits, keyframed typography, vector tools, Slate marketplaces/templates,
@@ -119,6 +160,12 @@ end-to-end acceptance remain later priorities.
   image with independently positioned text; it is retained at
   `ATLAS-043-UI-Acceptance/evidence/shape-network-studio-slate.png`. No canonical Project resource
   or Movie was edited.
+- Unified Movie Studio workspace and canonical stable-ID selection were exercised in the same
+  disposable Project on 2026-10-21. See the workspace and selection captures listed above. Studio
+  rendered the reloaded presentation-only Shape Network Movie as the retained 10-second 1920×1080
+  artifact and an exported frame was inspected. The available host had no trusted-host instructional
+  library settings root, preventing a browser demonstration with recorded footage; no Task/Scenario
+  resources were changed.
 - Render acceptance used generated, disposable video/image fixtures through the existing saved
   Movie publication path. A 10-second Slate dissolving over the first second of 2-second footage
   resolves to an 11-second presentation; the end-to-end saved Movie fixture adds a later 1-second
@@ -130,6 +177,35 @@ end-to-end acceptance remain later priorities.
 The milestone remains **In Progress**. Human acceptance of an existing Movie's combined Studio
 preview against its final export, plus the complete AC01–AC08 matrix in the normal Movie workflow,
 has not been claimed. No planning closeout is recorded.
+
+### Unified-workspace integration correction — 2026-10-21
+
+Review and live Studio checks found and corrected three integration edge cases before visual
+acceptance: executable segment add/remove/duplicate now updates explicit presentation references
+atomically; Movie-local annotation lanes use the recorded segment's resolved presentation offset
+without changing their source-local anchors; and selecting a Slate text overlay opens its inspector
+editor. Legacy source-segment selection now uses stable segment identity. Presentation ruler seeks
+preserve composed time across Slates and dissolve overlaps, while annotation edit gestures move the
+preview to the owning segment's composed position without changing source-local anchors. The empty-selection
+inspector remains visible, and Assembly labels executable duration as source time rather than total
+presentation duration.
+
+The corrected disposable Studio view was checked at 1818×1095 and 1024×900. The second screenshot
+shows Shape Network selected in the Assembly, presentation Timeline, and canvas, with its editable
+text, font, alignment, color, and position controls visible in the Inspector. A temporary Slate
+could be added and removed without saving or leaving the Movie dirty. Current captures are retained
+at `ATLAS-043-UI-Acceptance/evidence/atlas043-unified-movie-studio-layout.png`,
+`atlas043-assembly-timeline-selection.png`, and `atlas043-responsive-1024x900.png`.
+
+Final focused verification for this correction passed 111 tests across the Movie assembly,
+presentation sequence, editor, preview, timeline, and ordered-presentation suites. TypeScript
+checking and the production Vite build passed. Implementation checkpoint: `b502c8c`.
+
+The Task/Scenario resource request still reports that the running development host lacks an
+explicit trusted-host instructional-library settings root. Therefore the browser acceptance Movie
+remains presentation-only; executable Task/Scenario insertion and a mixed Slate-plus-recorded-footage
+Studio review have not been demonstrated in that host. This environment limitation remains a visual
+acceptance blocker and was not bypassed by copying resources into the disposable Project.
 
 - Implementation completed: Partial; shared ordered preview/render and authoring paths implemented.
 - Tests/build: 234 focused tests pass; TypeScript and production build pass.

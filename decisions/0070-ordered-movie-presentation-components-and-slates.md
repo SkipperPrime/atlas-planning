@@ -64,6 +64,21 @@ component list/canvas/inspector, and save/reopen support. A background-mode swit
 identity, overlays, duration, transition, and sequence position. Composition-only edits do not
 rerun application Tasks, Scenarios, or Movie execution.
 
+The authoring surface is one Movie Studio workspace: available execution and presentation
+components at upper left, one ordered Movie Assembly at upper center, a persistent full-height
+Properties Inspector at right, and the full-Movie Preview with its interactive presentation and
+overlay Timeline below the authoring panes. Assembly, Timeline, Preview canvas, and Inspector share
+one stable-identity selection. Selecting an item updates its other authoring views without seeking
+or restarting playback; explicit timeline seeking remains a separate interaction. The assembly is a
+visual projection of execution and presentation ownership and does not create another sequencing
+authority. Slate text overlays occupy their Slate interval on independent selectable timeline lanes.
+Movie-local annotation anchors remain source-time data, while their timeline intervals are placed at
+the corresponding recorded-footage spans in composed presentation time. Legacy segment selection
+identities derive from stable segment IDs rather than sequence positions. Seeking the presentation
+ruler preserves the requested composed time, including Slate/Bumper-only intervals and dissolve
+overlaps. Editing an annotation still writes its source-local anchor, while moving the preview
+playhead to that annotation resolves through the owning segment's composed start.
+
 ## Acceptance
 
 ATLAS-043 defines eight acceptance scenarios in its milestone record: Shape Network image+text;

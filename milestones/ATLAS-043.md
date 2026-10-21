@@ -99,8 +99,42 @@ end-to-end acceptance remain later priorities.
 
 ## Verification and disposition
 
-- Implementation completed: Pending.
-- Tests/build: Pending.
-- Live/browser validation: Pending.
-- Human acceptance: Pending.
+### Current implementation checkpoint — 2026-10-20
+
+- Implementation remains on isolated `feature/atlas-043-movie-slates`, based on the accepted
+  ATLAS-042 implementation checkpoint `3b5db6feab1b107d036d7972cc01689e955380db`; Atlas `main`
+  and the canonical Aria Human Review Project were not modified.
+- Planning baseline: `e7d98cc41b7056e96cc58a958302984c54c8aed5`.
+- Implementation checkpoints: model/order/media `43e3637` and `57aa80d`; Studio authoring
+  `08b86dc`; import/overlay usability correction `c55059c`; shared preview/render integration
+  `d190cfd`.
+- Focused verification: 234 tests passed across 15 Movie, media, renderer, persistence, and Studio
+  test files; TypeScript checking and production build passed. Vite reports the existing large
+  application chunk advisory.
+- Browser authoring used disposable Project `project.atlas043.ui2` at
+  `/Users/tim/Dev/Atlas/ATLAS-043-UI-Acceptance`. A generated 1920×1080 image was imported through
+  the Slate UI, managed by the Project media store, and remained selectable after browser reload.
+  A disposable Movie was saved/reopened with the Shape Network title, subtitle, 10-second duration,
+  1-second dissolve, and the same managed image reference. The Studio canvas screenshot showed the
+  image with independently positioned text; it is retained at
+  `ATLAS-043-UI-Acceptance/evidence/shape-network-studio-slate.png`. No canonical Project resource
+  or Movie was edited.
+- Render acceptance used generated, disposable video/image fixtures through the existing saved
+  Movie publication path. A 10-second Slate dissolving over the first second of 2-second footage
+  resolves to an 11-second presentation; the end-to-end saved Movie fixture adds a later 1-second
+  reuse Slate and measures 12 seconds total. Inspected frames cover the Slate, dissolve, footage,
+  Movie-local overlay timing, and later Slate. A second Slate reuses the same image with independent
+  fit/text properties and does not alter image bytes. Solid-color+text, image-only, Slate-to-Slate
+  dissolve, and flexible Slate/footage/Bumper order have focused render coverage.
+
+The milestone remains **In Progress**. Human acceptance of an existing Movie's combined Studio
+preview against its final export, plus the complete AC01–AC08 matrix in the normal Movie workflow,
+has not been claimed. No planning closeout is recorded.
+
+- Implementation completed: Partial; shared ordered preview/render and authoring paths implemented.
+- Tests/build: 234 focused tests pass; TypeScript and production build pass.
+- Live/browser validation: Disposable Studio import, authoring, save/reload, and visual canvas checked;
+  automated saved-Movie render and frame inspection passed.
+- Build advisory: Vite emitted the >500 kB application-chunk advisory; build completed successfully.
+- Human acceptance: Pending complete preview/export parity review.
 - Closeout checkpoint: Pending.

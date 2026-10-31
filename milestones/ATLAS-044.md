@@ -1,15 +1,58 @@
 # ATLAS-044 — Local Aria Harvest and Content Production Validation
 
-**Status:** Proposed — immediate local product priority; implementation not authorized
-**Authorization:** Planning/documentation only in this record
-**Owner/reviewer:** Not assigned
-**Implementation branch:** Not established
-**Implementation checkpoint:** Not established
+**Status:** In Progress — active product and architectural discovery; not closed
+**Authorization:** User-directed isolated experiments; this update records direction only and authorizes no new execution or production operation
+**Owner/reviewer:** User-led experimental review and acceptance
+**Implementation branch:** `main`; isolated bake-off artifacts outside the implementation checkout
+**Implementation checkpoint:** Observed baseline `c2b0cb39bce02d40a87fa8d44e275972dbbfa009`; uncommitted implementation work and experimental artifacts are not an accepted recursive architecture
 **Planning baseline:** Atlas planning `ac42a8b` before this record
-**Dependencies:** Current local Atlas application-knowledge pipeline; ATLAS-036, ATLAS-039, ATLAS-041, ATLAS-043; post-043 integrated baseline selection
-**Blockers:** Resolve trusted instructional-library settings-root configuration; triage the integrated candidate's unresolved persistence/discovery tests; verify harvest source, versions, inputs, and media custody before live harvest.
+**Dependencies:** Existing application-knowledge pipeline and evidence custody; [ADR-0076](../decisions/0076-recursive-semantic-graph-architecture-and-level-invariant-synthesis-contract.md) for the next experiment
+**Open question:** Can automatically constructed recursive graphs expose meaningful cross-domain knowledge and decompose into their source-grounded structures?
 
-## Objective
+## Architectural discovery — 2026-10-31
+
+ATLAS-044 remains active. Its original local Aria product validation led to an isolated architectural
+bake-off; neither that exploration nor this accepted direction closes the milestone.
+
+| Experiment | Established finding | Qualification |
+|---|---|---|
+| Candidate A | Conservative deterministic domain compilation and inspectable provenance | Insufficient domain connectivity; not general application understanding |
+| Candidate B | Substantially richer deterministic semantic harvesting and operational evidence | A useful factual foundation, not proof of complete application semantics |
+| Candidate C (initial) | Typed LLM-assisted semantic proposals, persistent graph inspection, and broader context retrieval | Not the required recursive graph-of-subgraphs architecture; interpretive links remain qualified proposals |
+| Knowledge comparisons | Semantic annotations did not consistently improve writing quality when original source evidence was equalized | Retrieval improvements were observable; single-run articles do not establish a general quality advantage or human acceptance |
+| Architectural discovery | Reusable understanding requires recursively compositional higher-order semantic graphs using one common graph model | Direction accepted in ADR-0076; successful recursive aggregation remains unproven |
+
+The next ATLAS-044 experiment should demonstrate that abstraction in an isolated environment: select
+an arbitrary, previously unexamined subject under a neutral objective; automatically build supported
+higher-order relationships and recursively encapsulated subgraphs; inspect cross-domain links; and
+decompose them back to complete lower-order structures and original evidence. Use the same graph
+schema at every level, without application-specific expectations. Graph usefulness and navigability
+must be observed, not inferred from record counts or generated prose.
+
+[ATLAS-045 — Recursive Semantic Graph Engine](ATLAS-045.md) reserves the successor implementation
+scope. It remains Proposed until successful ATLAS-044 experimentation and explicit user acceptance.
+This updates the next-experiment direction without rewriting prior experiment reports or accepting
+Candidate C as the implementation.
+
+Local experimental evidence is retained at
+[`experiments/atlas-044-bakeoff-20261029/C-COMPARISON.md`](../../experiments/atlas-044-bakeoff-20261029/C-COMPARISON.md),
+with the [offline graph viewer](../../experiments/atlas-044-bakeoff-20261029/viewer.html) and
+[verification receipt](../../experiments/atlas-044-bakeoff-20261029/verification-c.json).
+These are local artifacts outside the planning repository, not published implementation checkpoints.
+B/C evidence includes explicitly qualified experimental current-source snapshots as well as accepted
+harvest evidence; the experiment does not silently promote those snapshots into Harvest 2.
+Existing Projects, accepted evidence, candidates, worktrees, stashes, and experimental baselines
+remain preserved. No new provider execution or implementation is part of this planning update.
+
+## Original delivery plan — 2026-10-21 historical scope
+
+The original scope, readiness assumptions, proposed phases, and unassessed acceptance checklist below
+are retained as the initial product plan. Their "Not started" and authorization statements describe
+that planning snapshot, not the subsequently authorized experiments above. They do not assert that
+completed harvesting or Knowledge experiments never occurred, or that wider content-production
+acceptance has now been established.
+
+### Original objective
 
 Use the current local Atlas development environment to harvest real Aria application knowledge and
 produce reviewable, provenance-backed Knowledge, References, Tasks, Scenarios, Tutorials, and Movies,
@@ -17,7 +60,7 @@ then validate their preview, rendering, and Projection path. This restores Aria 
 the immediate product priority without waiting for hosted collaboration or a self-hosted inference
 service.
 
-## Scope and boundaries
+### Original scope and boundaries
 
 - Establish a reproducible post-043 local development baseline and resolve only blockers that prevent
   safe harvest and content generation. The current integration candidate is
@@ -45,7 +88,7 @@ distribution system, self-hosted LLM inference, new application-plugin architect
 performance optimization. It does not absorb ATLAS-040. It does not declare Audio or final Movie
 end-to-end acceptance complete; those remain distinct Movie work.
 
-## Proposed phases
+### Original proposed phases
 
 **044A — Baseline and harvest readiness:** Select the local implementation baseline; triage blocking
 test/configuration failures; verify runtime, trusted settings root, source, Project, and custody.
@@ -63,7 +106,7 @@ replacement.
 **044E — Product-path validation:** Validate editing, preview, rendering, and Projection using the
 real accepted Aria content; record defects and evidence-based follow-ups.
 
-## Acceptance criteria
+### Original acceptance checklist (not reconciled as a product closeout)
 
 | Criterion | Required evidence | Status |
 |---|---|---|
@@ -78,7 +121,7 @@ real accepted Aria content; record defects and evidence-based follow-ups.
 | Production path validated | Browser/Studio preview, rendered output and Projection checked with actual Aria content | Not started |
 | Existing accepted content preserved | Before/after resource identity/revision and custody comparison; no destructive overwrite | Not started |
 
-## Canonical decisions and evidence
+### Original decisions and evidence
 
 - Governing architecture: Atlas technical ADRs governing the current knowledge harvest, candidate
   lifecycle, and Projection; Application Plugin foundation in planning ADR-0068; Movie composition
@@ -90,7 +133,7 @@ real accepted Aria content; record defects and evidence-based follow-ups.
   and has unresolved broad-suite/test-baseline findings. This reference is an input to readiness,
   not an implementation authorization or a claim that tests are green.
 
-## Verification and disposition
+### Original verification and disposition
 
 - Implementation completed: No.
 - Tests documented: Readiness phase must distinguish focused passing suites from existing, stale,
@@ -101,7 +144,7 @@ real accepted Aria content; record defects and evidence-based follow-ups.
 - Deferred: Hosted collaboration, self-hosted inference, Audio, final Movie end-to-end acceptance,
   and unrelated product redesign.
 
-## Authorization boundary
+### Original authorization boundary
 
 This proposal prioritizes and specifies future local Aria work only. It does not authorize harvest,
 application execution, Project mutation, source checkout modification, hosting, publication, or

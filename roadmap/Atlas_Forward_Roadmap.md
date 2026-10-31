@@ -3,10 +3,32 @@
 This roadmap starts after ATLAS-037. Statuses describe planning readiness, not implementation
 authorization. ATLAS-042 Bumper work is accepted and ATLAS-043 Slate composition is closed with
 qualified human acceptance; mixed Slate-plus-recorded-footage acceptance remains unverified.
-Immediate priority returns to local Aria harvesting and end-to-end content production through
-proposed ATLAS-044. The future [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platform.md)
+ATLAS-044 remains active for product validation and architectural discovery. Its next experiment is
+recursive semantic graph composition; ATLAS-045 reserves the successor implementation scope after
+successful experimentation and user acceptance. The future [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platform.md)
 is deferred and is not a prerequisite. Audio and final end-to-end Movie acceptance remain separate
 planned work. ATLAS-040 retains its existing Performance & Optimization assignment.
+
+## ATLAS-044 discovery → ATLAS-045 Recursive Semantic Graph Engine
+
+**Current direction — 2026-10-31:** [ATLAS-044](../milestones/ATLAS-044.md) is In Progress and remains
+the home for rapid isolated experimentation. A demonstrated conservative but insufficiently connected
+domains; B provided richer deterministic semantic and operational evidence; initial C added typed
+semantic proposals but did not implement recursive graphs of subgraphs. With original evidence
+equalized, C's annotations did not consistently improve writing quality.
+
+[ADR-0076](../decisions/0076-recursive-semantic-graph-architecture-and-level-invariant-synthesis-contract.md)
+accepts one recursively compositional typed graph schema and a level-invariant synthesis ingestion
+contract. The next ATLAS-044 experiment must automatically expose meaningful cross-domain
+relationships for an arbitrary subject and allow decomposition through complete constituent graphs
+to original evidence. Application-specific rules and prescribed domain categories are excluded.
+The accepted direction does not accept Candidate C or declare recursive aggregation proven.
+
+[ATLAS-045 — Recursive Semantic Graph Engine](../milestones/ATLAS-045.md) is **Proposed**. Its scope
+covers persistent recursive graphs, cross-level identity and provenance, visualization, contextual
+compilation, shared Knowledge/Tutorial/Movie ingestion, and evidence-safe compaction evaluation.
+Full implementation begins only after successful ATLAS-044 experimentation and explicit user
+acceptance. No production operation, implementation start, or delivery date is authorized here.
 
 ## ATLAS-038 — Movie Synthesis & Tutorial Companion Movies
 
@@ -52,10 +74,11 @@ The successful capture has unresolved `display-callback-order` interaction-clock
 that qualified evidence into final Movie acceptance; do not treat it as a Layout Provider defect or
 claim all Movie timing/presentation work passed. See the [039 closeout](../milestones/ATLAS-039.md).
 
-## Roadmap reconciliation — 2026-10-21
+## Historical roadmap reconciliation — 2026-10-21
 
-The following status summary preserves current assignments and distinguishes them from unallocated
-future work:
+The following snapshot preserves the initial assignments and delivery plan. ATLAS-044's Proposed
+status and readiness assumptions here are historical; the current discovery/successor sequence is
+recorded above. Other milestone assignments and deferred work remain unchanged.
 
 | Work | Authoritative status | Assignment and evidence |
 |---|---|---|
@@ -71,7 +94,7 @@ future work:
 | Aria harvest, semantic ingestion, end-to-end content production | ATLAS-044 Proposed as next local product priority | ATLAS-012 is historical semantic-ingestion work without a single accepted checkpoint; ATLAS-016 deferred a fresh Aria harvest. ATLAS-044 makes the immediate local harvest and content-production path explicit without depending on hosted collaboration or self-hosted inference. |
 | Atlas Hosted Platform | Deferred strategic program; no implementation milestone allocations | Hosting portability, multi-user Projects, local agents, safe harvest promotion, and self-hosted synthesis are captured in ADR-0071–0075 and the initiative record. No hosting or model is selected. |
 
-### Immediate local Aria delivery path
+### Original local Aria delivery path (historical plan)
 
 1. Use the isolated post-043 integration candidate as the starting point after focused triage of its unresolved persistence/discovery test failures and confirmation of the local runtime. Do not treat the current full-suite result as green.
 2. Resolve only concrete harvest blockers, including the missing trusted instructional-library settings root, and verify source/application/plugin versions, Project identity, media custody, and pipeline inputs.
@@ -109,9 +132,10 @@ See the [closeout](../milestones/ATLAS-041.md#final-milestone-closeout--2026-10-
 [ADR-0067](../decisions/0067-composable-layout-subtasks.md), and
 [ADR-0068](../decisions/0068-application-plugins-and-portable-registered-layout-operations.md).
 
-Proceed with **ATLAS-044 local Aria content production**, then continue Audio and final Movie
-end-to-end acceptance as distinct Movie priorities. ATLAS-040 keeps its Performance & Optimization
-assignment; hosted-platform implementation remains deferred.
+Continue **ATLAS-044 architectural discovery** before activating the proposed ATLAS-045 engine.
+The broader Aria content-production objective remains; Audio and final Movie end-to-end acceptance
+are distinct Movie priorities. ATLAS-040 keeps its Performance & Optimization assignment;
+hosted-platform implementation remains deferred.
 
 ## Deferred initiatives and future directions
 
@@ -143,6 +167,6 @@ visually accepted in the main Movie playback. Final Movie end-to-end acceptance 
 See [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20) and
 [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
 
-ATLAS-043 owns Slate composition. ATLAS-044 restores local Aria content production as the immediate
-priority. Audio and final end-to-end Movie acceptance remain distinct follow-up work. ATLAS-040
-remains Performance & Optimization.
+ATLAS-043 owns Slate composition. ATLAS-044 remains active for product validation and architectural
+discovery, with ATLAS-045 proposed as its recursive graph implementation successor. Audio and final
+end-to-end Movie acceptance remain distinct follow-up work. ATLAS-040 remains Performance & Optimization.

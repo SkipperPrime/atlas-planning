@@ -1,13 +1,37 @@
 # ATLAS-044 — Local Aria Harvest and Content Production Validation
 
 **Status:** In Progress — active product and architectural discovery; not closed
-**Authorization:** User-directed isolated experiments; this update records direction only and authorizes no new execution or production operation
+**Authorization:** Prior user-directed experiments and bounded Knowledge production; this 2026-11-10 reconciliation is planning only and authorizes no new implementation, execution or production operation
 **Owner/reviewer:** User-led experimental review and acceptance
 **Implementation branch:** `main`; isolated bake-off artifacts outside the implementation checkout
 **Implementation checkpoint:** Observed baseline `c2b0cb39bce02d40a87fa8d44e275972dbbfa009`; uncommitted implementation work and experimental artifacts are not an accepted recursive architecture
 **Planning baseline:** Atlas planning `ac42a8b` before this record
-**Dependencies:** Existing application-knowledge pipeline and evidence custody; [ADR-0076](../decisions/0076-recursive-semantic-graph-architecture-and-level-invariant-synthesis-contract.md) for the next experiment
-**Open question:** Can automatically constructed recursive graphs expose meaningful cross-domain knowledge and decompose into their source-grounded structures?
+**Dependencies:** Existing application-knowledge pipeline and evidence custody; ADR-0076 governs the historical recursive-graph experiment direction, not the current source-indexed article path
+**Research question retained:** Can automatically constructed recursive graphs expose meaningful cross-domain knowledge and decompose into their source-grounded structures?
+
+## Knowledge Production reconciliation — 2026-11-10
+
+The user's subsequent production instructions changed the immediate delivery path from experimental
+synthesis to editorially directed, source-grounded Knowledge authoring. The 2026-11-10 read-only
+inspection found 29 production specifications and five active candidates across four Aria article
+identities (001, 003, 012, 028; two generations of 001). Article 003 has four stable sections and an
+editorial overlay. Existing native generation uses compact pinned evidence and one composition pass,
+with exact receipts and explicit proposal Save/branch/discard. These are implementation-worktree
+observations, not a new accepted checkpoint, fresh runtime test, or ATLAS-044 closeout.
+
+There is no separately numbered Knowledge Production milestone in this planning registry. Preserve
+ATLAS-044's existing lifecycle and historical experiment evidence; do not relabel ATLAS-045 or claim
+that recursive graph architecture was implemented or accepted. Its proposed scope remains separate.
+
+The user accepted the Native Media Container inspection direction and authorized documentation only.
+[ADR-0077](../decisions/0077-native-media-containers-and-object-centric-visual-production.md) records
+that decision; [ATLAS-046](ATLAS-046.md) proposes the bounded implementation milestone before further
+parallel catalog production. It requires no recursive graph compilation. Existing specification-local
+editorial demonstrations are visual requirements, not assumed canonical executable Tasks. All current
+articles, receipts, specifications, harvest/source evidence and archives remain protected.
+
+The October direction below is preserved as dated history. This reconciliation does not authorize
+additional article generation, re-harvesting, application execution, publication, or candidate migration.
 
 ## Architectural discovery — 2026-10-31
 

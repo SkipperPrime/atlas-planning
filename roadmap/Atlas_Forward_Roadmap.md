@@ -3,15 +3,45 @@
 This roadmap starts after ATLAS-037. Statuses describe planning readiness, not implementation
 authorization. ATLAS-042 Bumper work is accepted and ATLAS-043 Slate composition is closed with
 qualified human acceptance; mixed Slate-plus-recorded-footage acceptance remains unverified.
-ATLAS-044 remains active for product validation and architectural discovery. Its next experiment is
-recursive semantic graph composition; ATLAS-045 reserves the successor implementation scope after
-successful experimentation and user acceptance. The future [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platform.md)
-is deferred and is not a prerequisite. Audio and final end-to-end Movie acceptance remain separate
-planned work. ATLAS-040 retains its existing Performance & Optimization assignment.
+ATLAS-044 remains active for product validation and architectural discovery; its current local
+Knowledge production path is reconciled below. ATLAS-045 retains its proposed recursive-graph scope
+and experimental prerequisites. ATLAS-046 implements Native Media Containers independently of that
+research. The future [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platform.md) is deferred and
+is not a prerequisite. Audio and final end-to-end Movie acceptance remain separate planned work.
+ATLAS-040 retains its existing Performance & Optimization assignment.
 
-## ATLAS-044 discovery → ATLAS-045 Recursive Semantic Graph Engine
+## Current Knowledge production direction — 2026-11-10
 
-**Current direction — 2026-10-31:** [ATLAS-044](../milestones/ATLAS-044.md) is In Progress and remains
+The [ATLAS-044 reconciliation](../milestones/ATLAS-044.md#knowledge-production-reconciliation--2026-11-10)
+records the shift from synthesis experiments to editorially directed, source-indexed article
+production. Inspection found 29 Aria specifications and five active candidates across four articles,
+with native editing, regeneration proposals and immutable provenance. These observations do not
+establish a new implementation checkpoint or milestone closeout.
+
+[ADR-0077](../decisions/0077-native-media-containers-and-object-centric-visual-production.md) accepts
+passive content-local Media Containers referencing canonical production objects and approved exact
+outputs. [ATLAS-046 — Native Media Containers](../milestones/ATLAS-046.md) is **In Progress**, separately authorized on 2026-11-10:
+
+1. Shared passive block and editor/renderer integration.
+2. Canonical producer references, exact outputs and placement approval.
+3. Single-pass generation and conservative regeneration preservation.
+4. Studio inspector, existing production navigation and passive preview.
+5. Knowledge/Tutorial approved-output projection and dependency discovery.
+
+Stages 1–3 establish the structural authoring foundation before further separately authorized Aria
+production; media-bearing publication requires output approval and projection completion. All five
+stages remain required for the milestone's stated completion. The authoring checkpoint and bounded
+Movie-output projection slice are implemented; browser/live acceptance and dependency discovery
+remain outstanding. Article generation, application execution and publication remain unauthorized. ATLAS-045 remains
+Proposed; recursive graph compilation is not a prerequisite or extra synthesis stage for ATLAS-046.
+
+## Historical discovery direction — ATLAS-044 → ATLAS-045
+
+The following 2026-10-31 direction and experiment qualifications are retained as history. They do
+not override the current bounded Knowledge production path above or change ATLAS-045's status.
+
+
+**Recorded direction — 2026-10-31:** [ATLAS-044](../milestones/ATLAS-044.md) is In Progress and remains
 the home for rapid isolated experimentation. A demonstrated conservative but insufficiently connected
 domains; B provided richer deterministic semantic and operational evidence; initial C added typed
 semantic proposals but did not implement recursive graphs of subgraphs. With original evidence
@@ -167,6 +197,6 @@ visually accepted in the main Movie playback. Final Movie end-to-end acceptance 
 See [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--2026-10-20) and
 [ADR-0069](../decisions/0069-reusable-bumper-assets-and-movie-presentation-composition.md).
 
-ATLAS-043 owns Slate composition. ATLAS-044 remains active for product validation and architectural
-discovery, with ATLAS-045 proposed as its recursive graph implementation successor. Audio and final
+ATLAS-043 owns Slate composition. ATLAS-044 remains active, ATLAS-045 retains its proposed research
+scope, and ATLAS-046 is the separately authorized Native Media Container milestone. Audio and final
 end-to-end Movie acceptance remain distinct follow-up work. ATLAS-040 remains Performance & Optimization.

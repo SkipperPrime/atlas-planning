@@ -20,7 +20,8 @@ milestones/ATLAS-038.md             Movie synthesis milestone
 milestones/ATLAS-039.md             Application layout milestone
 milestones/ATLAS-041.md             Composable Layout Sub-Tasks and Application Plugins
 milestones/ATLAS-044.md             Active product validation and architectural discovery
-milestones/ATLAS-045.md             Recursive Semantic Graph Engine (proposed successor)
+milestones/ATLAS-045.md             Recursive Semantic Graph Engine (proposed research successor)
+milestones/ATLAS-046.md             Native Media Containers (In Progress; authoring checkpoint implemented)
 decisions/README.md                 Planning ADR index and conventions
 templates/milestone.md              Prospective milestone template
 maintenance/2026-10-15-post-038-consolidation.md  Completed repository consolidation and archive evidence
@@ -37,8 +38,9 @@ acceptance, or closure.
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.
 - ATLAS-039 remains Closed (2026-10-16); its verified local implementation is `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
 - Most recently closed product milestone: [ATLAS-043](milestones/ATLAS-043.md), Closed / Accepted with qualifications on 2026-10-21 at implementation checkpoint `44ac9d18ea86aa0acd25fa4e13a9b50d03750c69`. Human acceptance covers the Slate authoring workflow and final Movie Studio layout; mixed Slate-plus-recorded-footage acceptance remains unverified.
-- [ATLAS-044](milestones/ATLAS-044.md) remains In Progress for product validation and architectural discovery. The A/B/initial C bake-off informs [ADR-0076](decisions/0076-recursive-semantic-graph-architecture-and-level-invariant-synthesis-contract.md); the next isolated experiment must demonstrate recursive semantic graphs and source-grounded decomposition. Candidate C is not accepted as that architecture.
-- [ATLAS-045 — Recursive Semantic Graph Engine](milestones/ATLAS-045.md) is the proposed successor. Full implementation depends on successful ATLAS-044 experimentation and explicit user acceptance. Audio and final Movie end-to-end acceptance remain distinct planned work.
+- [ATLAS-044](milestones/ATLAS-044.md#knowledge-production-reconciliation--2026-11-10) remains In Progress, without a new closeout claim. The current local Knowledge path is editorially directed, source-indexed production: 29 specifications and four generated article identities were observed during the Media Container inspection. The October graph experiments remain historical evidence; Candidate C is not accepted as a recursive architecture.
+- [ATLAS-045 — Recursive Semantic Graph Engine](milestones/ATLAS-045.md) remains Proposed with its existing experimental dependencies; it is not a prerequisite for the source-indexed Media Container milestone. Audio and final Movie end-to-end acceptance remain distinct planned work.
+- [ADR-0077](decisions/0077-native-media-containers-and-object-centric-visual-production.md) records accepted Native Media Container architecture. [ATLAS-046](milestones/ATLAS-046.md#implementation-checkpoint--2026-11-10) is In Progress under separate implementation authorization. The authoring checkpoint and retained Movie output/projection slice are implemented and tested; browser/live acceptance and dependency discovery remain outstanding.
 - The future [Atlas Hosted Platform](initiatives/Atlas_Hosted_Platform.md) is Deferred. Its architectural direction is recorded, but no deployment, model, hosting purchase, or implementation is selected or authorized.
 - [Atlas HQ](hq/Atlas_HQ_Charter.md) defines the strategic planning workspace and its relationship to this repository, implementation work, and milestone conversations.
 - Forward work: [Remaining Movie work and future milestones](roadmap/Atlas_Forward_Roadmap.md).

@@ -11,10 +11,11 @@ record approved direction and boundaries; they do not copy implementation detail
 Atlas technical ADRs. Milestone records link to both applicable planning decisions and technical
 evidence.
 
-The implementation ADR set currently runs from ADR-0001 through ADR-0064. Planning ADRs continue
-the shared identifier sequence, with their planning-only location and authority stated in each
-record. The Atlas ADR index remains authoritative for implementation ADRs; this index is
-authoritative for planning ADRs. The historical registry provides milestone-level cross-links.
+The historical implementation ADR set runs from ADR-0001 through ADR-0064; planning ADRs
+0065–0077 continue the shared identifier sequence. ADR-0078 is a subsequent technical contract
+in the implementation repository. Each record retains its location and authority; identifiers
+must not be reused across repositories. The Atlas ADR index remains authoritative for technical
+ADRs, and this index for planning ADRs. The historical registry provides milestone-level cross-links.
 
 ## Planning governance conventions
 
@@ -75,3 +76,15 @@ ATLAS-042 is governed by [ADR-0069](0069-reusable-bumper-assets-and-movie-presen
 ATLAS-043 is governed by [ADR-0070](0070-ordered-movie-presentation-components-and-slates.md) and the [Movie Slate Composition milestone](../milestones/ATLAS-043.md); it extends the reusable media and Movie presentation boundary established by ATLAS-042 and ADR-0069.
 
 The deferred [Atlas Hosted Platform initiative](../initiatives/Atlas_Hosted_Platform.md) is governed by ADR-0071 through ADR-0075. These strategic records establish direction and constraints, not deployment or implementation authorization. The immediate local Aria production path is planned separately in [ATLAS-044](../milestones/ATLAS-044.md).
+
+## Atlas Link v0 — accepted technical contract, 2026-11-13
+
+[ADR-0078 — Atlas Link v0 Source Annotations and Harvest Binding](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md)
+is authoritative in Atlas's technical ADR system. It records explicit, repeated `@atlas` IDs,
+`label`/`icon` extraction by bounded adapters, active-harvest resolution and preservation of reviewed
+and published values. It narrowly supersedes the annotation deferral in ADR-0027 and historical
+`atlas href` terminology/refresh scope in ADR-0031. It preserves ADR-0074 and ADR-0077; no second
+annotation contract is defined here. Implementation awaits a separate milestone and authorization.
+
+The initial Aria cases are TUT-000, TUT-001 and the established TUT-008 (Creating Split Maps).
+See the [forward roadmap reconciliation](../roadmap/Atlas_Forward_Roadmap.md#atlas-link-v0-contract-reconciliation--2026-11-13).

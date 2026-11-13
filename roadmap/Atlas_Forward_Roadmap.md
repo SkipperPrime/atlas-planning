@@ -119,7 +119,7 @@ recorded above. Other milestone assignments and deferred work remain unchanged.
 | Audio | Planned, unnumbered and unassigned | Distinct Movie capability; not implemented or accepted by ATLAS-042/043. Existing roadmap order places Audio before final Movie end-to-end acceptance. |
 | Final Movie end-to-end acceptance | Planned/queued, unnumbered and unassigned | Includes recording/playback and final evidence; must preserve known ATLAS-039/041 timing and capture qualifications. |
 | Public Application Plugin API | Accepted in ATLAS-041 | The developer-facing application extension contract is established. Plugin marketplace/distribution, signing/update management, and additional real application plugins remain deferred and unassigned under ADR-0066. |
-| `@atlas` integration | No current roadmap or milestone assignment found | Unassigned; no dependency on the proposed Aria validation was found. |
+| Atlas Link v0 (`@atlas`) | Technical contract accepted 2026-11-13 in [ADR-0078](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md); implementation not started | Selected Aria labels/icons and TUT-000/TUT-001/TUT-008 acceptance cases are defined. Implementation remains separately authorized and has no milestone number assigned here. |
 | Atlas runtime LLM synthesis | Accepted strategic direction under ADR-0075; implementation deferred in Atlas Hosted Platform | Open-weight model families and inference runtimes are candidates only; exact license, hardware feasibility, model, and server remain unselected. It is not a prerequisite for ATLAS-044. |
 | Aria harvest, semantic ingestion, end-to-end content production | ATLAS-044 Proposed as next local product priority | ATLAS-012 is historical semantic-ingestion work without a single accepted checkpoint; ATLAS-016 deferred a fresh Aria harvest. ATLAS-044 makes the immediate local harvest and content-production path explicit without depending on hosted collaboration or self-hosted inference. |
 | Atlas Hosted Platform | Deferred strategic program; no implementation milestone allocations | Hosting portability, multi-user Projects, local agents, safe harvest promotion, and self-hosted synthesis are captured in ADR-0071–0075 and the initiative record. No hosting or model is selected. |
@@ -175,7 +175,7 @@ hosted-platform implementation remains deferred.
 
 - Atlas setup, design, and implementation workflow.
 - Atlas-native LLM integration beyond the strategic self-hosted direction in ADR-0075.
-- `@atlas` integration; no current dependency or assignment.
+- Atlas Link v0 implementation: [ADR-0078](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md) now defines the accepted annotation/harvest-binding contract; a separate implementation milestone remains unassigned.
 - Broader Knowledge and publication refinements not essential to the initial Aria 2.0 launch.
 
 These additional directions have no milestone number, dependency, or implementation authorization.
@@ -200,3 +200,13 @@ See [ATLAS-042 closeout](../milestones/ATLAS-042.md#final-milestone-closeout--20
 ATLAS-043 owns Slate composition. ATLAS-044 remains active, ATLAS-045 retains its proposed research
 scope, and ATLAS-046 is the separately authorized Native Media Container milestone. Audio and final
 end-to-end Movie acceptance remain distinct follow-up work. ATLAS-040 remains Performance & Optimization.
+
+## Atlas Link v0 contract reconciliation — 2026-11-13
+
+The original local delivery path's `@atlas` deferral remains a historical planning record.
+Accepted technical [ADR-0078](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md)
+now supplies the bounded contract for deterministic `label` and `icon` reuse in existing Knowledge
+and Tutorials. Its initial source scope is Aria's main window and Split Maps View/shared controls;
+acceptance uses TUT-000, TUT-001 and TUT-008. TUT-008 is the existing Split Maps identity, not a new
+TUT-002. No harvesting, tutorial generation, implementation branch or milestone allocation is
+authorized by this documentation checkpoint. Broader semantic expressions remain excluded.

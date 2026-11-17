@@ -77,14 +77,25 @@ ATLAS-043 is governed by [ADR-0070](0070-ordered-movie-presentation-components-a
 
 The deferred [Atlas Hosted Platform initiative](../initiatives/Atlas_Hosted_Platform.md) is governed by ADR-0071 through ADR-0075. These strategic records establish direction and constraints, not deployment or implementation authorization. The immediate local Aria production path is planned separately in [ATLAS-044](../milestones/ATLAS-044.md).
 
-## Atlas Link v0 — accepted technical contract, 2026-11-13
+## Atlas Link v0 — original technical contract, 2026-11-13
 
 [ADR-0078 — Atlas Link v0 Source Annotations and Harvest Binding](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md)
 is authoritative in Atlas's technical ADR system. It records explicit, repeated `@atlas` IDs,
 `label`/`icon` extraction by bounded adapters, active-harvest resolution and preservation of reviewed
 and published values. It narrowly supersedes the annotation deferral in ADR-0027 and historical
 `atlas href` terminology/refresh scope in ADR-0031. It preserves ADR-0074 and ADR-0077; no second
-annotation contract is defined here. Implementation awaits a separate milestone and authorization.
+annotation contract is defined here. At that historical checkpoint implementation awaited separate
+authorization; the accepted closeout below supersedes that status.
 
 The initial Aria cases are TUT-000, TUT-001 and the established TUT-008 (Creating Split Maps).
 See the [forward roadmap reconciliation](../roadmap/Atlas_Forward_Roadmap.md#atlas-link-v0-contract-reconciliation--2026-11-13).
+
+## Atlas Link v0 — accepted implementation amendment, 2026-11-17
+
+[ATLAS-047](../milestones/ATLAS-047.md) is Closed / Accepted. The dated amendment to technical
+[ADR-0078](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md)
+records extensible ID/property pairs, explicit literal-string values, bounded Python/TypeScript/C++
+context extraction, property precedence, secondary evidence and first-class Link inspection.
+The technical contract remains in Atlas; no duplicate ADR is created in this repository. The
+milestone records the local documentation checkpoint, authoritative acceptance receipt and
+nonblocking follow-ups. Historical ADR-0027/0031 reconciliation and ADR-0074/0077 authority remain intact.

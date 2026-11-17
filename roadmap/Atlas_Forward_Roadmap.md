@@ -119,7 +119,7 @@ recorded above. Other milestone assignments and deferred work remain unchanged.
 | Audio | Planned, unnumbered and unassigned | Distinct Movie capability; not implemented or accepted by ATLAS-042/043. Existing roadmap order places Audio before final Movie end-to-end acceptance. |
 | Final Movie end-to-end acceptance | Planned/queued, unnumbered and unassigned | Includes recording/playback and final evidence; must preserve known ATLAS-039/041 timing and capture qualifications. |
 | Public Application Plugin API | Accepted in ATLAS-041 | The developer-facing application extension contract is established. Plugin marketplace/distribution, signing/update management, and additional real application plugins remain deferred and unassigned under ADR-0066. |
-| Atlas Link v0 (`@atlas`) | Technical contract accepted 2026-11-13 in [ADR-0078](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md); implementation not started | Selected Aria labels/icons and TUT-000/TUT-001/TUT-008 acceptance cases are defined. Implementation remains separately authorized and has no milestone number assigned here. |
+| Atlas Link v0 (`@atlas`) | [ATLAS-047](../milestones/ATLAS-047.md) Closed / Accepted 2026-11-17; accepted ADR-0078 implementation amendment | Authoritative TUT-000 acceptance complete. TUT-001/TUT-008 binding acceptance follows their production; further adapter patterns, clearer resolution/review status and cold-load latency remain nonblocking follow-ups. |
 | Atlas runtime LLM synthesis | Accepted strategic direction under ADR-0075; implementation deferred in Atlas Hosted Platform | Open-weight model families and inference runtimes are candidates only; exact license, hardware feasibility, model, and server remain unselected. It is not a prerequisite for ATLAS-044. |
 | Aria harvest, semantic ingestion, end-to-end content production | ATLAS-044 Proposed as next local product priority | ATLAS-012 is historical semantic-ingestion work without a single accepted checkpoint; ATLAS-016 deferred a fresh Aria harvest. ATLAS-044 makes the immediate local harvest and content-production path explicit without depending on hosted collaboration or self-hosted inference. |
 | Atlas Hosted Platform | Deferred strategic program; no implementation milestone allocations | Hosting portability, multi-user Projects, local agents, safe harvest promotion, and self-hosted synthesis are captured in ADR-0071–0075 and the initiative record. No hosting or model is selected. |
@@ -175,7 +175,7 @@ hosted-platform implementation remains deferred.
 
 - Atlas setup, design, and implementation workflow.
 - Atlas-native LLM integration beyond the strategic self-hosted direction in ADR-0075.
-- Atlas Link v0 implementation: [ADR-0078](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md) now defines the accepted annotation/harvest-binding contract; a separate implementation milestone remains unassigned.
+- Atlas Link v0 follow-ups: [ATLAS-047](../milestones/ATLAS-047.md) is Closed / Accepted under amended [ADR-0078](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0078-atlas-link-v0-source-annotations-and-harvest-binding.md). Remaining Tutorial production acceptance, adapter coverage and UI/performance considerations are listed in its nonblocking follow-ups.
 - Broader Knowledge and publication refinements not essential to the initial Aria 2.0 launch.
 
 These additional directions have no milestone number, dependency, or implementation authorization.
@@ -210,3 +210,16 @@ and Tutorials. Its initial source scope is Aria's main window and Split Maps Vie
 acceptance uses TUT-000, TUT-001 and TUT-008. TUT-008 is the existing Split Maps identity, not a new
 TUT-002. No harvesting, tutorial generation, implementation branch or milestone allocation is
 authorized by this documentation checkpoint. Broader semantic expressions remain excluded.
+
+## Atlas Link v0 Phase 1 authorization — 2026-11-15
+
+[ATLAS-047](../milestones/ATLAS-047.md) registers the user-authorized isolated preparation phase. The 2026-11-13 reconciliation above remains the historical documentation-only checkpoint. Phase 1 stops with an annotation proposal; source application, extraction, harvest and content binding require the subsequent confirmation/authorization.
+
+## Atlas Link v0 accepted closeout — 2026-11-17
+
+[ATLAS-047](../milestones/ATLAS-047.md) is Closed / Accepted at `5da83e3d0ff4ce553a6b55d592a7ec9c3feb97a9`.
+The 2026-11-13 documentation checkpoint and 2026-11-15 Phase 1 gate above remain historical.
+Subsequent explicit authorization delivered cross-language extraction, extensible explicit properties,
+shared resolution and authoritative TUT-000 acceptance: harvest 4, 21/21 resolved, 456 focused tests
+and production build passed. TUT-001/TUT-008 acceptance is deferred to their production, not a closure
+blocker. No additional development, merge or push follows automatically from closeout.

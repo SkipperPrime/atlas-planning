@@ -70,7 +70,7 @@ acceptance criteria.
 
 **Status: Closed (2026-10-16).** The Maya + Aria provider, Project-owned presets, reusable
 authoring, explicit application and ordered Movie overrides are implemented. D verified all 14
-Movie steps, native recording and retained playback. Implementation `71153eafa7194e3fd62781552090e2ad9028a1ea` is local/unpublished;
+Movie steps, native recording and retained playback. Implementation `71153eafa7194e3fd62781552090e2ad9028a1ea` is in published Atlas main;
 closure follows the user's conditional 039D authority.
 See [ATLAS-039](../milestones/ATLAS-039.md),
 [ADR-0065](../decisions/0065-application-layout-providers-and-project-layout-presets.md), and the
@@ -147,13 +147,15 @@ until explicitly activated; they are deliberately not inserted into ATLAS-044 de
 synthesis context preparation, and Projection responsiveness. Use measured production workloads
 to prioritize changes; this is not an authorization for a broad architecture redesign.
 
+On 2026-11-27, the cold Aria Knowledge library took several minutes to enable editing during baseline verification. Record this workload for ATLAS-040 prioritization. The production build also repeated the existing Vite warning for minified chunks over 500 kB. Its effect on library loading is unknown. The [ATLAS-046 build checkpoint](../milestones/ATLAS-046.md) records the earlier advisory.
+
 ## ATLAS-041 — Composable Layout Sub-Tasks & Application Plugin Extensibility
 
 **Status: Closed / Accepted (2026-10-19) for the bounded platform scope.** The public Application
 Plugin API, Maya reference integration, Project-registered immutable Layout Sub-Task definitions,
 typed authoring, exact-code execution authority, portability, persistent developer test workflow,
 and normal Studio Movie execution with occurrence-local code/property overrides are accepted.
-Implementation checkpoint `fe6b42822127c42d78fe5ac648bdf4afc2f45128` remains local/unmerged.
+Implementation checkpoint `fe6b42822127c42d78fe5ac648bdf4afc2f45128` is in published Atlas main.
 The final Movie run verified Launch → Open Scene → Open Aria → Apply Layout Preset → Select Object
 → Capture Screen State. It retained a 3840 × 1504 capture but did not frame the selected object;
 no Movie recording/playback occurred. Maya workspace repeatability, precise shared dock sizing,

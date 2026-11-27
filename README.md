@@ -35,11 +35,13 @@ acceptance, or closure.
 
 ## Current baseline
 
+The [2026-11-27 reconciliation](maintenance/2026-11-27-baseline-reconciliation.md) identifies the published Atlas baseline and recovery records for historical Knowledge work.
+
 - Most recently closed product milestone: [ATLAS-047](milestones/ATLAS-047.md), Closed / Accepted 2026-11-17. Final implementation `5da83e3d0ff4ce553a6b55d592a7ec9c3feb97a9`; 456 focused tests/build passed, authoritative harvest 4 resolved 21/21 properties, and TUT-000 browser acceptance passed. ADR-0078 remains a technical ADR in Atlas with a dated implementation amendment. Tutorial production acceptance and UI/performance follow-ups remain nonblocking.
 
 - Historical coverage: ATLAS-001 through ATLAS-037; see the [historical index](milestones/historical/Atlas_001-037_History.md).
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.
-- ATLAS-039 remains Closed (2026-10-16); its verified local implementation is `71153eafa7194e3fd62781552090e2ad9028a1ea`, not yet pushed or merged.
+- ATLAS-039 remains Closed (2026-10-16); its verified checkpoint `71153eafa7194e3fd62781552090e2ad9028a1ea` is in published Atlas main.
 - Earlier closed product milestone: [ATLAS-043](milestones/ATLAS-043.md), Closed / Accepted with qualifications on 2026-10-21 at implementation checkpoint `44ac9d18ea86aa0acd25fa4e13a9b50d03750c69`. Human acceptance covers the Slate authoring workflow and final Movie Studio layout; mixed Slate-plus-recorded-footage acceptance remains unverified.
 - [ATLAS-044](milestones/ATLAS-044.md#knowledge-production-reconciliation--2026-11-10) remains In Progress, without a new closeout claim. The current local Knowledge path is editorially directed, source-indexed production: 29 specifications and four generated article identities were observed during the Media Container inspection. The October graph experiments remain historical evidence; Candidate C is not accepted as a recursive architecture.
 - [ATLAS-045 — Recursive Semantic Graph Engine](milestones/ATLAS-045.md) remains Proposed with its existing experimental dependencies; it is not a prerequisite for the source-indexed Media Container milestone. Audio and final Movie end-to-end acceptance remain distinct planned work.

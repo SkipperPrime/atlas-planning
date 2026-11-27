@@ -12,7 +12,7 @@ Atlas technical ADRs. Milestone records link to both applicable planning decisio
 evidence.
 
 The historical implementation ADR set runs from ADR-0001 through ADR-0064; planning ADRs
-0065–0077 continue the shared identifier sequence. ADR-0078 is a subsequent technical contract
+0065–0077 continue the shared identifier sequence. ADRs 0078 and 0079 are subsequent technical contracts
 in the implementation repository. Each record retains its location and authority; identifiers
 must not be reused across repositories. The Atlas ADR index remains authoritative for technical
 ADRs, and this index for planning ADRs. The historical registry provides milestone-level cross-links.

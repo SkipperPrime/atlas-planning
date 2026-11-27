@@ -37,7 +37,9 @@ acceptance, or closure.
 
 The [2026-11-27 reconciliation](maintenance/2026-11-27-baseline-reconciliation.md) identifies the published Atlas baseline and recovery records for historical Knowledge work.
 
-- Most recently closed product milestone: [ATLAS-047](milestones/ATLAS-047.md), Closed / Accepted 2026-11-17. Final implementation `5da83e3d0ff4ce553a6b55d592a7ec9c3feb97a9`; 456 focused tests/build passed, authoritative harvest 4 resolved 21/21 properties, and TUT-000 browser acceptance passed. ADR-0078 remains a technical ADR in Atlas with a dated implementation amendment. Tutorial production acceptance and UI/performance follow-ups remain nonblocking.
+- [API-001](milestones/API-001.md) is Closed / Accepted. The independent Resource Authoring API and Project-hosted consumer Library are verified on published Atlas main. [API-002](milestones/API-002.md) remains deferred.
+
+- Most recently closed ATLAS-numbered product milestone: [ATLAS-047](milestones/ATLAS-047.md), Closed / Accepted 2026-11-17. Final implementation `5da83e3d0ff4ce553a6b55d592a7ec9c3feb97a9`; 456 focused tests/build passed, authoritative harvest 4 resolved 21/21 properties, and TUT-000 browser acceptance passed. ADR-0078 remains a technical ADR in Atlas with a dated implementation amendment. Tutorial production acceptance and UI/performance follow-ups remain nonblocking.
 
 - Historical coverage: ATLAS-001 through ATLAS-037; see the [historical index](milestones/historical/Atlas_001-037_History.md).
 - Governance bootstrap: [ATLAS-PLANNING-001](milestones/ATLAS-PLANNING-001.md), Accepted / Closed.

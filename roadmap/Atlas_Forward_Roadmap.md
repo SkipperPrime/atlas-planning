@@ -10,6 +10,12 @@ research. The future [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platfor
 is not a prerequisite. Audio and final end-to-end Movie acceptance remain separate planned work.
 ATLAS-040 retains its existing Performance & Optimization assignment.
 
+## Resource authoring
+
+The [Task & Scenario Property and Widget Authoring Suite](../milestones/task-scenario-property-widget-authoring.md) is Closed / Accepted. Its Studio workflow builds on [API-001](../milestones/API-001.md).
+
+The next milestone is [API-002 — GUI Resource Authoring & Production Validation](../milestones/API-002.md). The author supplies one production specification at a time. Codex authors and configures each resource in Studio and verifies the saved result. [API-003 — Resource Versioning, Distribution & Update Propagation](../milestones/API-003.md) retains its deferred scope.
+
 ## Current Knowledge production direction — 2026-11-10
 
 The [ATLAS-044 reconciliation](../milestones/ATLAS-044.md#knowledge-production-reconciliation--2026-11-10)

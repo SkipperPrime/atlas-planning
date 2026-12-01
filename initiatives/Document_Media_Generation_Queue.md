@@ -11,3 +11,5 @@ Authors want to organize and run media generation for a Knowledge Article or Tut
 **2026-12-01 disposition** API-002 published independent generation and prepared provider reuse. API-003 Slice 1 introduces read-only discovery. Durable submission and document controls follow in Slices 2 and 3.
 
 The Slice 2 candidate adds caller-independent single-image execution through Studio and the local Atlas Developer API. Ordered document selections and controls remain in Slice 3.
+
+**Slice 3 candidate.** The accepted single-image execution owner now dispatches a saved document selection in order. Tutorial and Article authors can inspect and control the same durable request as a standalone caller. The milestone records the isolated acceptance evidence and remaining worker, Movie and production gates.

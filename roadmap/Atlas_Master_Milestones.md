@@ -24,7 +24,7 @@ implementation repository; prospective scope and governance live here.
 | ATLAS-047 | Closed / Accepted (2026-11-17) — [Atlas Link v0](../milestones/ATLAS-047.md). Final implementation `5da83e3d0ff4ce553a6b55d592a7ec9c3feb97a9`; ADR-0078 amended for extensible explicit/extracted properties. 456 focused tests/build passed; authoritative Aria harvest 4 resolved 21/21 properties and TUT-000 browser acceptance passed. TUT-001/TUT-008 production acceptance and bounded follow-ups remain nonblocking. |
 | [API-001](../milestones/API-001.md) | Closed / Accepted (2026-11-27). Independent Resource Libraries and native programmatic authoring. Published implementation `c10def2ba14c86cf3309c653cc2b44221a012c2b`. |
 | [Task & Scenario Property and Widget Authoring Suite](../milestones/task-scenario-property-widget-authoring.md) | Closed / Accepted (2026-11-30). Studio definition editing, consumer preview and production Aria Tasks. |
-| [API-002](../milestones/API-002.md) | Proposed, registered as the next milestone. GUI Resource Authoring & Production Validation starts with the first author-supplied specification. |
+| [API-002](../milestones/API-002.md) | Closed / Accepted (2026-12-01). Studio Session authoring, scoped execution review and independent TUT-000 captures on a shared prepared environment passed in attended and unattended modes. |
 | [API-003](../milestones/API-003.md) | Deferred. Resource Versioning, Distribution & Update Propagation. |
 
 The [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platform.md) is a deferred strategic program governed by ADR-0071–0075. It has no numbered implementation milestones, dates, hosting selection, or authorization. It is not a prerequisite for ATLAS-044.

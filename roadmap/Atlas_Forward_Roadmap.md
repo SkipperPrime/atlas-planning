@@ -14,7 +14,7 @@ ATLAS-040 retains its existing Performance & Optimization assignment.
 
 The [Task & Scenario Property and Widget Authoring Suite](../milestones/task-scenario-property-widget-authoring.md) is Closed / Accepted. Its Studio workflow builds on [API-001](../milestones/API-001.md).
 
-The next milestone is [API-002 — GUI Resource Authoring & Production Validation](../milestones/API-002.md). The author supplies one production specification at a time. Codex authors and configures each resource in Studio and verifies the saved result. [API-003 — Resource Versioning, Distribution & Update Propagation](../milestones/API-003.md) retains its deferred scope.
+[API-002 — GUI Resource Authoring & Production Validation](../milestones/API-002.md) closed with human acceptance on 2026-12-01. Studio-authored Session Definitions, contextual occurrence configuration and scoped execution review supported independent TUT-000 captures in attended and unattended runs. [API-003 — Resource Versioning, Distribution & Update Propagation](../milestones/API-003.md) retains its deferred scope.
 
 ## Current Knowledge production direction — 2026-11-10
 

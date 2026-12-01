@@ -9,3 +9,5 @@ Authors want to organize and run media generation for a Knowledge Article or Tut
 **2026-11-30 disposition** The author approved inserting [API-003 — Media Generation API & Execution Queue](../milestones/API-003.md). That milestone owns the architecture proposal and future acceptance of this initiative.
 
 **2026-12-01 disposition** API-002 published independent generation and prepared provider reuse. API-003 Slice 1 introduces read-only discovery. Durable submission and document controls follow in Slices 2 and 3.
+
+The Slice 2 candidate adds caller-independent single-image execution through Studio and the local Atlas Developer API. Ordered document selections and controls remain in Slice 3.

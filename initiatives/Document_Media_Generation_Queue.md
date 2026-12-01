@@ -1,0 +1,11 @@
+# Document-level Media Generation Queue
+
+**Original status** Deferred pending discussion and explicit approval by the human author.
+
+Authors want to organize and run media generation for a Knowledge Article or Tutorial at document scope. The authoring workflow and execution requirements will be defined separately. The original initiative assumed individual Media Container generation and regeneration.
+
+[API-002 — GUI Resource Authoring & Production Validation](../milestones/API-002.md)
+
+**2026-11-30 disposition** The author approved inserting [API-003 — Media Generation API & Execution Queue](../milestones/API-003.md). That milestone owns the architecture proposal and future acceptance of this initiative.
+
+**2026-12-01 disposition** API-002 published independent generation and prepared provider reuse. API-003 Slice 1 introduces read-only discovery. Durable submission and document controls follow in Slices 2 and 3.

@@ -32,3 +32,5 @@ The restore-verified pairs are under `acceptance/api-002-prepared-sessions/{occu
 5. Submit from a standalone developer program, consume from an independently launched authorized worker and inspect from another client. Compare configured order, readiness, execution attribution and results with Studio. A local independent worker satisfies this external boundary. Keep disposal, authorization and worker-local paths within their own host contexts.
 
 The publication baseline already supplies the configured resources and independent per-placement execution proof. Final acceptance requires actual request-to-operation-to-native-output evidence from the queue itself.
+
+The dedicated-worker correction binds both placements to the new production-worker profile and changes the full-window occurrence from fresh to reuse-or-prepare. Current execution status and preservation evidence are in the [Slice 6 worker record](API-003.md#dedicated-production-worker--2026-12-01).

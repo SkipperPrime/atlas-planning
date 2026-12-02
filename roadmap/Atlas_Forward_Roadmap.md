@@ -14,7 +14,7 @@ ATLAS-040 retains its existing Performance & Optimization assignment.
 
 The [Task & Scenario Property and Widget Authoring Suite](../milestones/task-scenario-property-widget-authoring.md) is Closed / Accepted. Its Studio workflow builds on [API-001](../milestones/API-001.md).
 
-[API-002 — GUI Resource Authoring & Production Validation](../milestones/API-002.md) closed with human acceptance on 2026-12-01. Studio-authored Session Definitions, contextual occurrence configuration and scoped execution review supported independent TUT-000 captures in attended and unattended runs. [API-003 — Media Generation API & Execution Queue](../milestones/API-003.md) begins with read-only saved-placement discovery for local developer programs and Studio. [API-004 — Resource Versioning, Distribution & Update Propagation](../milestones/API-004.md) retains its deferred scope.
+[API-002 — GUI Resource Authoring & Production Validation](../milestones/API-002.md) closed with human acceptance on 2026-12-01. Studio-authored Session Definitions, contextual occurrence configuration and scoped execution review supported independent TUT-000 captures in attended and unattended runs. [API-003 — Media Generation API & Execution Queue](../milestones/API-003.md) closed with human acceptance on 2026-12-02, including the Developer API, independent worker, still and Movie queue and production TUT-000 results. [API-004 — Resource Versioning, Distribution & Update Propagation](../milestones/API-004.md) retains its deferred scope.
 
 ## Current Knowledge production direction — 2026-11-10
 

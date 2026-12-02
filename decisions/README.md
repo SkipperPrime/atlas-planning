@@ -13,7 +13,7 @@ evidence.
 
 The historical implementation ADR set runs from ADR-0001 through ADR-0064; planning ADRs
 0065–0077 continue the shared identifier sequence. ADRs 0078 through 0080 are subsequent published technical contracts
-in the implementation repository. Proposed ADR-0081 covers the [Media Generation API and Execution Queue](../milestones/API-003.md). Each record retains its location and authority; identifiers
+in the implementation repository. Accepted [ADR-0081](https://github.com/SkipperPrime/atlas/blob/main/docs/adr/0081-media-generation-api-and-execution-queue.md) governs the [Media Generation API and Execution Queue](../milestones/API-003.md). Each record retains its location and authority; identifiers
 must not be reused across repositories. The Atlas ADR index remains authoritative for technical
 ADRs, and this index for planning ADRs. The historical registry provides milestone-level cross-links.
 

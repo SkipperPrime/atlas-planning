@@ -16,3 +16,5 @@ The Slice 2 candidate adds caller-independent single-image execution through Stu
 
 
 **Slice 5 candidate.** Studio and an independently launched local worker generate saved Movies and stills through one ordered request. Each Movie has a placement-specific attempt, native artifact and verified receipt. The two-placement Maya/Aria queue demonstration remains in Slice 6.
+
+**2026-12-02 disposition** Closed through accepted API-003, including the production TUT-000 pair and final Studio presentation.

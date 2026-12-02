@@ -25,7 +25,7 @@ implementation repository; prospective scope and governance live here.
 | [API-001](../milestones/API-001.md) | Closed / Accepted (2026-11-27). Independent Resource Libraries and native programmatic authoring. Published implementation `c10def2ba14c86cf3309c653cc2b44221a012c2b`. |
 | [Task & Scenario Property and Widget Authoring Suite](../milestones/task-scenario-property-widget-authoring.md) | Closed / Accepted (2026-11-30). Studio definition editing, consumer preview and production Aria Tasks. |
 | [API-002](../milestones/API-002.md) | Closed / Accepted (2026-12-01). Studio Session authoring, scoped execution review and independent TUT-000 captures on a shared prepared environment passed in attended and unattended modes. |
-| [API-003](../milestones/API-003.md) | Slices 1–4 accepted, including ordered document generation and independent worker recovery. Saved Movie generation is in Slice 5 review. Real two-placement application acceptance follows in Slice 6. |
+| [API-003](../milestones/API-003.md) | Slices 1–5 accepted. The Slice 6 production request paused at the native Maya identity prompt. The attended two-placement capture and reuse proof remains open. |
 | [API-004](../milestones/API-004.md) | Deferred. Resource Versioning, Distribution & Update Propagation. |
 
 The [Atlas Hosted Platform](../initiatives/Atlas_Hosted_Platform.md) is a deferred strategic program governed by ADR-0071–0075. It has no numbered implementation milestones, dates, hosting selection, or authorization. It is not a prerequisite for ATLAS-044.

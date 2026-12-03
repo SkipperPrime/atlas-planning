@@ -39,6 +39,7 @@ The [2026-11-27 reconciliation](maintenance/2026-11-27-baseline-reconciliation.m
 
 - [API-001](milestones/API-001.md) is Closed / Accepted. The independent Resource Authoring API and Project-hosted consumer Library are verified on published Atlas main.
 - The [Task & Scenario Property and Widget Authoring Suite](milestones/task-scenario-property-widget-authoring.md) is Closed / Accepted. [API-002](milestones/API-002.md) is Closed / Accepted. Studio authoring and independent prepared-session captures passed in attended and unattended execution. [API-003](milestones/API-003.md) is Closed / Accepted, including ordered media generation, worker recovery and verified production Session reuse. [API-004](milestones/API-004.md) retains the deferred resource versioning, distribution and update work.
+- [TUT-000 GUI Task production](initiatives/TUT-000_GUI_Task_Production.md) records publication of Slices 1A–1C and production acceptance of managed toolbar images.
 
 - Most recently closed ATLAS-numbered product milestone: [ATLAS-047](milestones/ATLAS-047.md), Closed / Accepted 2026-11-17. Final implementation `5da83e3d0ff4ce553a6b55d592a7ec9c3feb97a9`; 456 focused tests/build passed, authoritative harvest 4 resolved 21/21 properties, and TUT-000 browser acceptance passed. ADR-0078 remains a technical ADR in Atlas with a dated implementation amendment. Tutorial production acceptance and UI/performance follow-ups remain nonblocking.
 

@@ -1,5 +1,7 @@
 # TUT-000 GUI Task production
 
+**Closed on December 3, 2026.** Human acceptance, coordinated publication of Slices 1D–1F and production Studio verification are complete. Atlas main is `d8dbe47a49bb09016c3b6f4d620b79ea9a4daa17`, with the exact accepted tree `872acc15cdf93ab5b94814f7835408c63ac14b1b`.
+
 Slices 1A–1C were accepted and published on 2026-12-03. Atlas main fast-forwarded from API-003 commit `bc77d1c928c9e9d8a30498318626cb651e98155d` to the exact accepted Slice 1C tree, `045accf6d3fd62a1e741a9e8f49cf8d033e62bac`.
 
 | Slice | Published checkpoint | Capability |
@@ -25,4 +27,50 @@ All 4,604 authoritative Project files matched the accepted Project manifest befo
 
 The published source passed 52 focused tests in 10 files and the TypeScript/Vite production build. The existing Vite chunk-size advisory remains. Production reading required only a restart of the registered Studio service. Maya PID 20826 retained the candidate installation in memory. Before the next live execution from the published checkout, close that dedicated worker normally if it is still running and recover it using the existing production runbook in Atlas at `docs/application-plugins/maya-connectivity.md`.
 
-The acceptance workspace retains browser screenshots, inspector snapshots, receipt checks, decoded pixel results and preservation manifests in `acceptance/tut-000-publication-1a-1c/`. Original captures and generation evidence remain in `acceptance/tut-000-slice-1c/production/recovered-production/`. Slice 1D remains pending.
+The acceptance workspace retains browser screenshots, inspector snapshots, receipt checks, decoded pixel results and preservation manifests in `acceptance/tut-000-publication-1a-1c/`. Original captures and generation evidence remain in `acceptance/tut-000-slice-1c/production/recovered-production/`.
+
+## Slices 1D–1G · Visual media authoring
+
+The author granted final human acceptance of Slice 1F, including the property, selected-layer and whole-composition reset controls. The Task & Scenario Production Authoring initiative uses one authored Resolve Visual Region selection for extraction, editable highlights and independently editable annotations on the same retained parent.
+
+| Slice | Accepted checkpoint | Capability |
+|---|---|---|
+| 1D | `b4fb6ad2651bb40bc3d90ca628a6c4fb6a43d10e` | Editable still highlights tied to the capture occurrence and observation |
+| 1E | `59218c3bd1c57e1fd4b6541fcea871f9d955c5b5` | Independently editable observation-anchored callouts and leaders |
+| 1F | `d8dbe47a49bb09016c3b6f4d620b79ea9a4daa17` | Graphical canvas, layers, shared color picker, palettes, presets, spline leaders, optimized retained media loading and scoped sparse override reset |
+
+The scope of content approval is unchanged. The accepted examples and their palettes, presets and experimental edits belong to the review Project. The authoritative production Project retains its selected instructional images and approvals. The user granted human acceptance of the authoring software and its verification compositions. Publication of software does not individually approve generated media.
+
+The Slice 1G evidence directory is `acceptance/tut-000-slice-1g/`. It indexes the original 1D, 1E, 1F, visual corrections and final override reset reports, native browser records and screenshots. It also retains the Git recovery bundle, review Project copy and checksum manifests.
+
+### Production binding and content
+
+Published Studio returned the authoritative Aria Project on port 5173. Fresh Chrome reopened the saved Task, three Link selections and inherited Base Session, displayed all three derivatives, and opened **Aria Product Overview** in Read mode. Unsaved Project presentation drafts previewed live changes and were cancelled. Production has zero review placements, palette entries or demonstration presets. The three retained two-layer compositions, Canvas/Resource switching and scoped reset controls were verified in the isolated review Project. The served source maps for the editor controls matched the accepted Git source. All 4,604 authoritative Project files and the complete directory tree matched the publication manifest before and after the checks. Production resource and editorial content changes were zero.
+
+The registered worker configuration, native authorization store and Studio plist retained their prior hashes. The existing worker, prepared Session, licensing and private Command Port procedures remain in force. Slice 1G required only the production Studio service restart.
+
+The complete comparative regression gate passed its no-new-failures criterion. The candidate recorded 7,896 passes and 76 failures across 7,982 cases in 624 files. Published 1C recorded 7,653 passes and 206 failures across 7,869 cases in 619 files. All 113 new cases passed. Both commits had eight ordinary skips and two independently bounded incomplete cases. Fifty-six failures had identical first-line diagnostics in both complete runs. The other 20 matched historical diagnostics, with paired checks explaining earlier failures on the published branch. The full case ledger and independent probes are in `acceptance/tut-000-slice-1g/regression/` and `persistence/`.
+
+Both builds passed TypeScript and Vite and produced identical hashes for all 11 build files. The 525 accepted focused tests passed both in the candidate gate and from the authoritative checkout. Movie layout and SVG outputs matched across 139 retained and 960 synthetic frames. Chrome's accepted reset/history exercise recorded zero HTTP requests for 12 actions. The existing Developer API returned one Resolve Visual Region Task from `library.visual-regions`. Published Studio reopened all four extraction receipts, the corresponding parents, and the 43,245 derivative pixels with zero differing RGBA bytes.
+
+### Technical follow-up
+
+Human visual acceptance included all ten corrected editor checks and the final property, selected-layer and composition reset controls. The authoring benchmark measured 833 ms from shell readiness to retained images, 2–12 ms to saved layer inventory, 112–175 ms to canvas composition, 0–7 ms for Cancel with zero sampled blank frames, and 21–27 ms for preset propagation. A full cold Project open still takes approximately 35 s under the accepted measurement conditions. Track cold opening separately from the accepted editor interactions.
+
+The review host’s initial 4 GB heap exhausted under overlapping Project opens. The accepted candidate ran with a 12 GB ceiling. The published Studio service already specified a 12 GB ceiling in its launchd plist and loaded environment before Slice 1G.
+
+The following five Vitest diagnostics require a repair to their fault-injection setup. The startup plugin imports the writer before per-file filesystem mocks are installed. The pause hook misses the pointer rename, and the rollback and certification tests complete their writes before their intended injected conditions can be applied.
+
+| Test file | Exact case |
+|---|---|
+| `tests/accepted-graph-persistence.test.ts` | `does not publish prepared graph state before the shared atomic commit` |
+| `tests/accepted-graph-persistence.test.ts` | `rolls back graph preparation when snapshot publication fails` |
+| `tests/accepted-graph-persistence.test.ts` | `rolls back graph preparation when custody publication fails` |
+| `tests/accepted-graph-persistence.test.ts` | `rolls back graph preparation when pointer publication fails` |
+| `tests/certified-project-reopen.test.ts` | `rejects prepared occurrence changes before certificate publication and preserves the pointer` |
+
+All five reproduced on published Slice 1C and the final Slice 1F candidate. If the tests remain as written, a later regression in these failure paths could go undetected. Native probes on both commits paused the actual pointer rename, injected kernel permission errors at four publication stages, and changed prepared occurrence bytes before certification. Readers observed the old generation until pointer replacement. Each fault preserved the prior pointer and readable generation, and retries succeeded. Aborted attempts could leave an unreferenced immutable material chunk. Reordering test module initialization in a disposable candidate archive made all 44 tests in the two files pass. The review evidence, scope of those guarantees and candidate-only test remedy are in `acceptance/tut-000-slice-1g/persistence/REVIEW.md`.
+
+Keep the next-live-worker procedure from the 1A–1C closeout. Before future live execution, check which admitted adapter the dedicated Maya worker has loaded and use the published production runbook if recovery is needed.
+
+The closeout also observed a slow Knowledge workspace read. The elapsed span from the Settings screenshot to the completed Article screenshot was 464.793 s on production and 215.599 s on the candidate. The production host completed its single read with the existing Article intact. Track this user-facing read separately. The observed span includes navigation and rendering and is not a server-only duration.

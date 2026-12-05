@@ -1,6 +1,6 @@
 # Slice 9 — Studio Performance & Responsiveness
 
-**Status: Implementation published and production runtime transitioned — 2026-12-04. Final production acceptance remains incomplete for the two workspace issues below.**
+**Status: Published, human accepted, and complete — 2026-12-05. Relationship Graph, Projection production readiness, and Preview compatibility have explicit human-approved deferrals; none is represented as resolved or verified by this closeout.**
 
 Slice 9B corrected ordinary Knowledge document access; Slice 9C.1 reused existing Project validation results within the established open operation; ADR-0082 and Slice 9C.3 separated bounded Project activation from operation-specific integrity admission; Slice 9C.4 applied scoped readers to Feeders and Projection while retaining authenticated Relationship Graph access. The accepted implementation is published in Atlas main. Production Studio remains bound to the authoritative Aria Project.
 
@@ -26,12 +26,23 @@ The accepted Slice 1F review Project retains its accepted color/preset catalog. 
 
 Production Studio remains at `http://127.0.0.1:5173/`, using its established Node 24.13.0, 12 GiB heap launchd configuration and authoritative Project binding. Maya remained stopped. Aria product source was not changed. No instructional media was generated.
 
-## Production acceptance exceptions
+## Production acceptance and human-approved deferrals
 
 Fresh-browser checks confirmed Project activation, Overview, Settings, Feeders inventory/configuration, Knowledge inventory and the nine-section Aria Product Overview, the TUT-000 reader and its existing decoded media, resource catalog access, and the Base Session summary. Relationship Graph completed its authenticated read and rendered 3,703 nodes / 7,079 relationships with controls; its performance remains deferred.
 
-The separate read-only Tutorial Preview is not accepted as working: the retained TUT-000 render cache carries operation catalog version 7 while published Atlas requires version 9. No preparation/re-render was attempted because that can execute Tutorial procedures and the Slice 9D authorization prohibits Maya execution and media generation. Production Projection did not reach meaningful content in the sampled interaction: duplicate canonical reads remained pending for over one minute before returning HTTP 200, with the workspace still displaying its loading state at the checked point. The empty candidate fixture's 108.6 ms result does not establish production readiness. These issues prevent a claim that every requested production workspace passed; the production Project remains intact and the exact network evidence is retained under `acceptance/tut-000-slice-9d/`.
+The human accepts the published Slice 9 implementation and authorizes formal closeout. The following production observations are retained and explicitly deferred until the complete TUT-000 instructional media inventory has been properly generated and accepted. These deferrals remove Projection and Preview readiness from Slice 9 closeout; they do not assert either issue was corrected:
+
+1. **Preview:** The separate read-only Tutorial Preview displays “Nothing available to preview yet.” Its retained TUT-000 render cache records operation catalog version 7; published Atlas uses version 9. Do not invalidate, regenerate, migrate, or overwrite this retained cache during closeout. Do not characterize Preview compatibility as resolved. Revisit after the complete TUT-000 media inventory is generated and accepted.
+2. **Projection:** Production entry remained at “Loading projection configuration…” while two identical `POST /api/atlas/project/destination-projection` reads were pending for over one minute, then returned HTTP 200. A later entry issued the same pair again. The empty candidate fixture's 108.6 ms result does not establish production readiness. Retain this observation and do not characterize production Projection as verified. Revisit after the complete TUT-000 media inventory is generated and accepted.
+
+The production Project remains intact and exact snapshots/network evidence are retained under `acceptance/tut-000-slice-9d/`.
+
+An isolated Slice 9D.1 candidate and evidence were created before the final closeout authorization. That candidate was not published or accepted; it is archived separately for provenance and does not supersede the published production observations above.
 
 ## Deferred Relationship Graph milestone
 
-Further graph performance and architecture work is deferred to a future **unassigned dedicated Atlas milestone**. Do not allocate this to ATLAS-040 and do not treat this scope as an architecture decision. Future investigation may cover graph look and feel, interaction/navigation, graph types and representations, project-wide/contextual views, deterministic data acquisition from structured Project resources, native Links and bindings, document/Task/Scenario/Media Container relationships, explicit developer-authored relationships, Developer API integration, harvest-derived relationships, optional semantic enrichment as a distinct source, provenance/authority, graph construction and lifecycle, and loading/validation/query/rendering performance and scalability. LLM synthesis is not assumed to be required for graph-data acquisition. No implementation plan was approved in Slice 9D.
+Further graph development is deferred to a future **unassigned dedicated Atlas milestone**. Do not allocate this to ATLAS-040 and do not treat this scope as an architecture decision. Future investigation may cover graph types and representations; look and feel; interaction/navigation; deterministic data acquisition from authoritative structured Project resources, native Links and bindings, document/Task/Scenario/Media Container relationships; explicit developer-authored relationships; Developer API integration; harvest-derived relationships; optional semantic enrichment as a distinct source; provenance/authority; graph construction and lifecycle; and loading/validation/query/rendering performance and scalability. LLM synthesis is not assumed to be required for graph-data acquisition. Preserve the existing graph implementation and verified persistence integrity. No implementation plan was approved.
+
+## Human closeout decision — 2026-12-05
+
+Slice 9 is **Published, human accepted, and complete**, with the Relationship Graph, Projection, and Preview work above explicitly deferred. The next initiative is completion of the full TUT-000 instructional media inventory using established production Atlas capabilities. Generating and accepting that inventory is the prerequisite for revisiting Projection production readiness and Preview cache compatibility. No Tutorial procedure execution, media generation, or production content authoring occurred during closeout.

@@ -16,7 +16,7 @@ The [Task & Scenario Property and Widget Authoring Suite](../milestones/task-sce
 
 [API-002 — GUI Resource Authoring & Production Validation](../milestones/API-002.md) closed with human acceptance on 2026-12-01. Studio-authored Session Definitions, contextual occurrence configuration and scoped execution review supported independent TUT-000 captures in attended and unattended runs. [API-003 — Media Generation API & Execution Queue](../milestones/API-003.md) closed with human acceptance on 2026-12-02, including the Developer API, independent worker, still and Movie queue and production TUT-000 results. [API-004 — Resource Versioning, Distribution & Update Propagation](../milestones/API-004.md) retains its deferred scope.
 
-[Slice 9 — Studio Performance & Responsiveness](../milestones/TUT-000-SLICE-9.md) closed and published on 2026-12-04. Its bounded activation and scoped workspace reads preserve operation-specific integrity admission. Further Relationship Graph performance and architecture work remains deferred to a future unassigned dedicated milestone; it is not assigned to ATLAS-040.
+[Slice 9 — Studio Performance & Responsiveness](../milestones/TUT-000-SLICE-9.md) is published, human accepted, and closed (2026-12-05). Its bounded activation and scoped workspace reads preserve operation-specific integrity admission. Relationship Graph development is deferred to a future unassigned dedicated milestone; Projection production readiness and Preview compatibility are deferred until the complete TUT-000 instructional media inventory has been generated and accepted. These deferrals retain unresolved observations rather than claim fixes; none is assigned to ATLAS-040.
 
 ## Current Knowledge production direction — 2026-11-10
 

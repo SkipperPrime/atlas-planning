@@ -1,6 +1,6 @@
 # Slice 9 — Studio Performance & Responsiveness
 
-**Status: Closed / Published / Production-verified — 2026-12-04.**
+**Status: Implementation published and production runtime transitioned — 2026-12-04. Final production acceptance remains incomplete for the two workspace issues below.**
 
 Slice 9B corrected ordinary Knowledge document access; Slice 9C.1 reused existing Project validation results within the established open operation; ADR-0082 and Slice 9C.3 separated bounded Project activation from operation-specific integrity admission; Slice 9C.4 applied scoped readers to Feeders and Projection while retaining authenticated Relationship Graph access. The accepted implementation is published in Atlas main. Production Studio remains bound to the authoritative Aria Project.
 
@@ -25,6 +25,12 @@ Slice 9C.4 scoped Feeders reads were 150.1 ms median (5.3 KB); Projection reads 
 The accepted Slice 1F review Project retains its accepted color/preset catalog. The authoritative production Aria Project's canonical Presentation catalog remains revision 0 with no palettes or presets. Slice 1G did not authorize moving review-only values into production, and no production settings writes were made. The existing Project Settings interface and canonical persistence remain available. The production Project's 5,040-entry (4,603 regular-file) preservation manifest, retained media, editorial selections, Tutorial/Article content and annotation compositions were checked; evidence is retained in `acceptance/tut-000-slice-9d/`.
 
 Production Studio remains at `http://127.0.0.1:5173/`, using its established Node 24.13.0, 12 GiB heap launchd configuration and authoritative Project binding. Maya remained stopped. Aria product source was not changed. No instructional media was generated.
+
+## Production acceptance exceptions
+
+Fresh-browser checks confirmed Project activation, Overview, Settings, Feeders inventory/configuration, Knowledge inventory and the nine-section Aria Product Overview, the TUT-000 reader and its existing decoded media, resource catalog access, and the Base Session summary. Relationship Graph completed its authenticated read and rendered 3,703 nodes / 7,079 relationships with controls; its performance remains deferred.
+
+The separate read-only Tutorial Preview is not accepted as working: the retained TUT-000 render cache carries operation catalog version 7 while published Atlas requires version 9. No preparation/re-render was attempted because that can execute Tutorial procedures and the Slice 9D authorization prohibits Maya execution and media generation. Production Projection did not reach meaningful content in the sampled interaction: duplicate canonical reads remained pending for over one minute before returning HTTP 200, with the workspace still displaying its loading state at the checked point. The empty candidate fixture's 108.6 ms result does not establish production readiness. These issues prevent a claim that every requested production workspace passed; the production Project remains intact and the exact network evidence is retained under `acceptance/tut-000-slice-9d/`.
 
 ## Deferred Relationship Graph milestone
 

@@ -1,6 +1,10 @@
 # TUT-000 GUI Task production
 
-**Closed on December 3, 2026.** Human acceptance, coordinated publication of Slices 1D–1F and production Studio verification are complete. Atlas main is `d8dbe47a49bb09016c3b6f4d620b79ea9a4daa17`, with the exact accepted tree `872acc15cdf93ab5b94814f7835408c63ac14b1b`.
+**Current status — 2026-12-05:** Slice 9 and Slice 8B.2 are published and human accepted. Slice 8C.1 unified Studio authoring implementation is authorized after the verified 8B.2 closeout. See [Slice 8](../milestones/TUT-000-SLICE-8.md) for the current published baseline, evidence, remaining sequence and gates. Overall execution remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**.
+
+## Historical Slice 1 publication
+
+**Slice 1 closeout on December 3, 2026.** Human acceptance, coordinated publication of Slices 1D–1F and production Studio verification are complete. Atlas main is `d8dbe47a49bb09016c3b6f4d620b79ea9a4daa17`, with the exact accepted tree `872acc15cdf93ab5b94814f7835408c63ac14b1b`.
 
 Slices 1A–1C were accepted and published on 2026-12-03. Atlas main fast-forwarded from API-003 commit `bc77d1c928c9e9d8a30498318626cb651e98155d` to the exact accepted Slice 1C tree, `045accf6d3fd62a1e741a9e8f49cf8d033e62bac`.
 

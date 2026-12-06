@@ -1,37 +1,33 @@
 # TUT-000 — Slice 8: Tutorial and Knowledge Article authoring
 
-**8B.2 is published, human accepted, and complete — 2026-12-05. 8C.1 implementation is authorized.**
+**8C.1 is published, technically accepted and closed — 2026-12-06. 8C.2 Document Authoring & Lifecycle Performance is authorized.** Comprehensive human editing acceptance is intentionally deferred until the redesigned unified workspace in 8C.3.
 
-The objective is one shared foundational document and Studio authoring implementation, with distinct first-class Tutorial and Knowledge authorities. Equivalent controls backed by independent implementations do not satisfy the objective.
+## Published baseline and implementation
 
-## Published foundation
+- Published 8B.2 foundation and lifecycle checkpoint `2dcdb193a6dd65b177a7cbd27a21bbed0d59df55`, with Atlas closeout `95fbe4880def064e8fff8811982de3ef543358aa`. ADR-0083, the narrow ADR-0025 minimum-one-Section amendment and ADR-0082’s accepted operation-specific integrity decision continue to govern.
+- The 8C.1 shared Studio controller, structural surface and native version controls replace separate Tutorial and Knowledge editor integrations in all four ordinary authoring contexts. The consumer ledger traces retained native authority, exact Section/Table/Media identities, history and retired callers. The canonical Technical acceptance record covers this functionality and its measured verification limits.
+- Final Atlas closeout is `3f39e73d0ed589c6c1df5c83725c7ee7ba106700`, with exact accepted implementation `f4bd14e11fe75b157f73c69bf36ae920fc60376f`. Final Planning ref and production/recovery bindings are recorded in `acceptance/tut-000-slice-8c1/FINAL-CLOSEOUT.md`. See Atlas `docs/audits/TUT-000-SLICE-8C1-CLOSEOUT.md` and the associated consumer migration ledger.
+- 8C.1 final gate 723/726 in 39 files. Applicable wider regression 2,296/2,330 in 226 further files. All 37 observed failing identities reproduced on exact published `95fbe488`. Retain the 5-second switch-cache timeout, older verification limits and performance observations. These counts describe the selected verification and do not imply comprehensive human acceptance.
 
-The human accepted candidate `2dcdb193a6dd65b177a7cbd27a21bbed0d59df55`, including all final navigation corrections. Atlas main published that exact implementation, then the documentation closeout at `95fbe4880def064e8fff8811982de3ef543358aa`. The authoritative records are `docs/audits/TUT-000-SLICE-8B2-CLOSEOUT.md` and `docs/audits/TUT-000-SLICE-8B2-CONSUMERS.md`. Complete source-bound evidence and recovery records remain in `acceptance/tut-000-slice-8b2/`; final repository/runtime binding is recorded in `FINAL-CLOSEOUT.md` there.
+Production uses the unchanged launchd service on port 5173, published Atlas checkout, Node 24.13.0 and 12 GiB heap. Authoritative Aria remains `/Users/tim/Documents/Atlas Projects/Aria`, ID `477e764a-962a-4166-9420-0e47561300c2`. Post-publication checks preserve 5,040 entries/4,603 files with zero Project or host differences, exact native documents and outputs, 53 Tutorial placements/20 table-cell placements/25 decoded images, and nine Article Sections/eight Media Containers. Shared navigation, Section footers and read-only History lists passed. Maya remained stopped. No production authoring, migration, version initialization or generation occurred.
 
-ADR-0083 establishes shared composition, structural operations/validation, native owner commit mechanisms, owner-level retained versions, non-destructive restoration, lazy snapshots, responsibility-based names and consumer retirement. The narrow ADR-0025 amendment rejects removal of the final Section. ADR-0082 receives only its accepted publication/status correction; its integrity and performance policies remain intact. ADR-0018 and ADR-0019 remain unchanged.
+## Performance priority
 
-Shared structural callbacks, direct and table-cell traversal, Session/resource associations, immutable snapshots, Tutorial history, Knowledge same-owner checkpoints and historical reference protection are implemented. Native Knowledge generations/candidates/accepted revisions remain distinct. No production document migration or media generation occurred. Read operations did not initialize production history storage.
+Native structural persistence and changed restoration reached approximately 225–289 seconds in the isolated representative workflows, while a narrow candidate prose save took approximately 318 ms. The user ruled this interactive lifecycle cost unacceptable. The observed accepted restore difference of approximately 231 seconds versus the 54.195-second baseline sequence remains unresolved. The existing full Project admission path and single sampled HTTP mutations are established. Warm Home activation and broader native integrity workloads have different boundaries. Comparable measurements and root attribution are the immediate next work. Do not remove integrity, stale-write guards, retained history or recovery guarantees to improve timing.
 
-Production Studio runs from `/Users/tim/Dev/Atlas/atlas` on port 5173 using the existing launchd service, Node 24.13.0 and 12 GiB heap. Aria remains `/Users/tim/Documents/Atlas Projects/Aria`, ID `477e764a-962a-4166-9420-0e47561300c2`. Production verification preserved 5,040 entries and 4,603 regular files with zero differences, including all 53 Tutorial placements, 20 table-cell placements and 21 receipts. Tutorial and Article Read/Edit navigation, visible Section Back to Top links, Base Session representation and continuous reading passed. Maya remains stopped.
-
-## Verification limits and performance
-
-Final footer correction: 234/234 focused tests, TypeScript/build pass and independent review approval. Final publication gate: 714/720, exactly the six individually established baseline failures. Broader evidence accounts for 631 discovered files, 65 observed failures reproduced on published main and two exact cases stalled on both versions. The original worker heap exhaustion remains unattributed. The separate Settings assertion and nonblocking React development SSR warning remain recorded. Earlier final-candidate timing failures passed in the final uncontended gate and remain retained. This is not an all-green regression claim or permission to reclassify new failures.
-
-Historical snapshot payloads remain lazy; existing accepted Knowledge history remains inline. Published full-Project admission observations remain approximately 205 seconds cold / 49 seconds warm. Publication browser verification measured a 236.712-second cold retained-media read before all 25 Tutorial images decoded. Warm Home median was 902.9 ms across five trials versus the retained 727 ms reference. These boundaries and observations remain separate; small samples do not prove statistical parity. 8C.1 must measure actual authoring impact and remediate demonstrated new regressions. Pre-existing architectural performance work belongs in the explicit 8E disposition, without weakening integrity admission.
-
-## Accepted remaining sequence
+## Accepted sequence
 
 | Slice | Status and boundary |
 |---|---|
 | 8A | Investigation accepted |
-| 8B.1 | Design accepted; complete ADR ingestion retained |
-| 8B.2 | Published and human accepted; shared foundation and lifecycle |
-| 8C.1 | Authorized: one shared structural editing surface, draft/workflow and lifecycle controls across Tutorials, manual Knowledge, generated candidates and accepted Articles; migrate actual production consumers and retire duplicate editors |
-| 8C.2 | Subsequent reviewed visual design: Structured and Full Scroll layouts over the same draft/selection state; no product-wide redesign |
-| 8D | Mandatory generation/programmatic compatibility verification; changes only where demonstrated necessary |
-| 8E | Comprehensive lifecycle, preservation, performance, Studio and publication acceptance; final nomenclature/retirement audit |
+| 8B.1 | Design accepted. ADR ingestion and preservation ledger retained. |
+| 8B.2 | Published and human accepted. Shared foundation, native lifecycle and navigation corrections. |
+| 8C.1 | Published implementation and technical acceptance. One common Studio surface, drafts and lifecycle UI across Tutorial, manual Article, generated candidate and accepted Article. Retired duplicate editors. Production read-only verification and exact preservation passed; comprehensive human editing remains deferred. |
+| 8C.2 | **Document Authoring & Lifecycle Performance**, authorized after verified 8C.1 closeout. Establish source-bound equivalent baselines, attribute costs, implement and verify demonstrated improvements across document authoring and lifecycle pathways with native admission and identity preservation. |
+| 8C.3 | Review and then implement visual workspace design, including Structured and Full Scroll over one draft and selection model and the deferred interim candidate heading/action arrangement. Comprehensive human editing acceptance follows the redesigned workspace. |
+| 8D | Mandatory generation/programmatic compatibility verification. Change only demonstrated requirements. |
+| 8E | Final cross-document lifecycle, Studio, performance, preservation, nomenclature/retirement and publication acceptance. |
 
-8C.1 starts only after 8B.2 production closeout is verified and uses the new authoritative Atlas and Planning commits. Its candidate remains isolated; human acceptance is required before publishing 8C.1 or beginning 8C.2. No new media generation, runtime/worker replacement or bulk production migration is authorized.
+Overall order remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**. Slice 9 remains closed with its exact deferrals. Relationship Graph development/performance remains assigned to a future unassigned milestone. Projection duplicate pending POST/readiness and Preview catalog compatibility retain their instructional-media production and acceptance deferrals. No new generation, runtime/worker replacement or bulk production migration is authorized by this milestone update.
 
-Overall sequence remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**. Slice 9 remains closed. Preserve its exact deferrals: Relationship Graph development/performance to an unassigned milestone; Projection duplicate-request/readiness and Preview catalog compatibility until required TUT-000 instructional media production and acceptance. Neither deferred workspace is claimed ready by this closeout.
+8C.2 begins from the final authoritative Atlas and Planning closeout commits. It must attribute the demonstrated costs before implementation, preserve ADR-0082/0083 and all native ownership/lifecycle/custody contracts, and use equivalent isolated Aria-scale comparisons. A material architecture change beyond accepted operation-specific admission requires review before implementation. Its performance candidate requires explicit acceptance before publication; 8C.3 does not begin automatically.

@@ -1,6 +1,6 @@
 # TUT-000 GUI Task production
 
-**Current status — 2026-12-05:** Slice 9 and Slice 8B.2 are published and human accepted. Slice 8C.1 unified Studio authoring implementation is authorized after the verified 8B.2 closeout. See [Slice 8](../milestones/TUT-000-SLICE-8.md) for the current published baseline, evidence, remaining sequence and gates. Overall execution remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**.
+**Current status — 2026-12-06:** Slice 9 and 8B.2 remain published and accepted. Slice 8C.1 is published and technically accepted; comprehensive human editing acceptance awaits the redesigned workspace. Slice 8C.2 — Document Authoring & Lifecycle Performance is authorized after verified 8C.1 closeout. Visual design is renumbered to 8C.3. See [Slice 8](../milestones/TUT-000-SLICE-8.md) for exact publication records, the active performance requirements, evidence and gates. Overall execution remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**.
 
 ## Historical Slice 1 publication
 

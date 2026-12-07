@@ -1,6 +1,6 @@
 # TUT-000 GUI Task production
 
-**Current status — 2026-12-06:** Slice 9 and 8B.2 remain published and accepted. Slice 8C.1 is published and technically accepted; comprehensive human editing acceptance awaits the redesigned workspace. Slice 8C.2 — Document Authoring & Lifecycle Performance is authorized after verified 8C.1 closeout. Visual design is renumbered to 8C.3. See [Slice 8](../milestones/TUT-000-SLICE-8.md) for exact publication records, the active performance requirements, evidence and gates. Overall execution remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**.
+**Current status — 2026-12-07:** Slice 9, 8B.2 and 8C.3 are published and accepted. Slice 8C.3 is `dd91cb238869456905f8d97dd98a654a4eaf9c6f`; its closeout and publication evidence are retained in Atlas `docs/audits/TUT-000-SLICE-8C3-CLOSEOUT.md` and `/Users/tim/Dev/Atlas/acceptance/tut-000-slice-8c3/`. The user authorized consolidated 8D/8E verification and implementation plus the remaining Slices 2–6 in one unattended isolated initiative. 8D/8E verification and recovery of original operation-family requirements are underway; no Slice 7 production media generation is authorized. Overall execution remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**.
 
 ## Historical Slice 1 publication
 

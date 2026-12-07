@@ -1,6 +1,6 @@
 # TUT-000 — Slice 8: Tutorial and Knowledge Article authoring
 
-**8C.1 is published, technically accepted and closed — 2026-12-06. 8C.2 Document Authoring & Lifecycle Performance is authorized.** Comprehensive human editing acceptance is intentionally deferred until the redesigned unified workspace in 8C.3.
+**8C.3 is published and technically closed — 2026-12-07.** The human accepted and authorized publication of the integrated Option B Library and Document workspace. Atlas publication and production verification are recorded in `docs/audits/TUT-000-SLICE-8C3-CLOSEOUT.md` and `/Users/tim/Dev/Atlas/acceptance/tut-000-slice-8c3/`. The Tutorial discovery launch correction, actual browser evidence, regression qualifications, and zero-difference production manifest are retained there. 8D generation compatibility and 8E final lifecycle/architecture verification remain authorized and in progress; this record does not claim them complete.
 
 ## Published baseline and implementation
 
@@ -24,9 +24,9 @@ Native structural persistence and changed restoration reached approximately 225�
 | 8B.2 | Published and human accepted. Shared foundation, native lifecycle and navigation corrections. |
 | 8C.1 | Published implementation and technical acceptance. One common Studio surface, drafts and lifecycle UI across Tutorial, manual Article, generated candidate and accepted Article. Retired duplicate editors. Production read-only verification and exact preservation passed; comprehensive human editing remains deferred. |
 | 8C.2 | **Document Authoring & Lifecycle Performance**, authorized after verified 8C.1 closeout. Establish source-bound equivalent baselines, attribute costs, implement and verify demonstrated improvements across document authoring and lifecycle pathways with native admission and identity preservation. |
-| 8C.3 | Review and then implement visual workspace design, including Structured and Full Scroll over one draft and selection model and the deferred interim candidate heading/action arrangement. Comprehensive human editing acceptance follows the redesigned workspace. |
-| 8D | Mandatory generation/programmatic compatibility verification. Change only demonstrated requirements. |
-| 8E | Final cross-document lifecycle, Studio, performance, preservation, nomenclature/retirement and publication acceptance. |
+| 8C.3 | **Published and human accepted.** Dedicated Library and Document workspaces; shared header, navigation, Structured and Full Scroll representations, contextual inspection, responsive styling and state preservation. |
+| 8D | Mandatory generation/programmatic compatibility verification; authorized and underway. Change only demonstrated requirements. |
+| 8E | Final cross-document lifecycle, Studio, performance, preservation, nomenclature/retirement and publication acceptance; authorized and underway. |
 
 Overall order remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**. Slice 9 remains closed with its exact deferrals. Relationship Graph development/performance remains assigned to a future unassigned milestone. Projection duplicate pending POST/readiness and Preview catalog compatibility retain their instructional-media production and acceptance deferrals. No new generation, runtime/worker replacement or bulk production migration is authorized by this milestone update.
 

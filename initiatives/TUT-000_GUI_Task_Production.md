@@ -1,6 +1,6 @@
 # TUT-000 GUI Task production
 
-**Current status — 2026-12-08.** Slice 2, Menu Operations and Media Generation, is complete, human accepted and published. Atlas main is `b2eb1cdfe2ecc9cc921162503ce5c18e9a99e2eb`. The accepted implementation is `3108b0c19cc6d72b93c10591de5dfe8d6b944dbd`. Slice 3, Dialog Operations and Standard Buttons, is ready to begin under the original approved requirements.
+**Current status — 2026-12-09.** Slice 2 and Slice 3, Dialog Operations and Standard Buttons, are complete, human accepted and published. Atlas main is `e0c2e3d0184426ce950521e02f7c19b5a07e40d9`. Slice 3 generates the full Network Properties dialog and its principal sections through API-003, with explicit Cancel and verified preservation of all 19 inspected network entries. Slice 4 remains pending.
 
 ## Slice 2 publication
 
@@ -88,3 +88,8 @@ All five reproduced on published Slice 1C and the final Slice 1F candidate. If t
 Keep the next-live-worker procedure from the 1A–1C closeout. Before future live execution, check which admitted adapter the dedicated Maya worker has loaded and use the published production runbook if recovery is needed.
 
 The closeout also observed a slow Knowledge workspace read. The elapsed span from the Settings screenshot to the completed Article screenshot was 464.793 s on production and 215.599 s on the candidate. The production host completed its single read with the existing Article intact. Track this user-facing read separately. The observed span includes navigation and rendering and is not a server-only duration.
+
+
+## Slice 3 publication
+
+The human accepted both Network Properties images. Atlas `e0c2e3d0184426ce950521e02f7c19b5a07e40d9` is published. The user Resource Library `library.tut000.gui-operations` owns the reusable dialog capture and Cancel Tasks. The authoritative Aria Project owns the confirmed Network Properties action Target, Scenario, placements, images and receipts. Production Studio verification confirms both images in TUT-000, Structured, 07 Network Properties, and confirms the five previously accepted Slice 2 menu placements remain intact. The production `network_properties.py` adapter records the Aria-specific preference-derived naming and Delta Packages initialization behavior. It uses the native Cancel path and verifies the original network state. No Aria source changes were made. The inherited TypeScript diagnostic and integrated Autodesk Identity Manager cold-start qualification remain outstanding. Slice 4 has not started.

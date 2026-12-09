@@ -1,6 +1,16 @@
 # TUT-000 GUI Task production
 
-**Current status — 2026-12-07:** Slice 9, 8B.2 and 8C.3 are published and accepted. Slice 8C.3 is `dd91cb238869456905f8d97dd98a654a4eaf9c6f`; its closeout and publication evidence are retained in Atlas `docs/audits/TUT-000-SLICE-8C3-CLOSEOUT.md` and `/Users/tim/Dev/Atlas/acceptance/tut-000-slice-8c3/`. The user authorized consolidated 8D/8E verification and implementation plus the remaining Slices 2–6 in one unattended isolated initiative. 8D/8E verification and recovery of original operation-family requirements are underway; no Slice 7 production media generation is authorized. Overall execution remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**.
+**Current status — 2026-12-08.** Slice 2, Menu Operations and Media Generation, is complete, human accepted and published. Atlas main is `b2eb1cdfe2ecc9cc921162503ce5c18e9a99e2eb`. The accepted implementation is `3108b0c19cc6d72b93c10591de5dfe8d6b944dbd`. Slice 3, Dialog Operations and Standard Buttons, is ready to begin under the original approved requirements.
+
+## Slice 2 publication
+
+The human visually accepted File, Settings, Views, Network and Help in the TUT-000 Tutorial. Production Studio on port 5173 reopened all five matching PNGs in **Aria Interface Overview → Structured → 03 Main Menu Reference** on the authoritative Aria Project. The original ordered API-003 request prepared File once, reused the same validated Maya adapter four times and recorded five verified explicit dismissals.
+
+The user Resource Library `library.tut000.menu-operations` owns the reusable navigation, popup capture and dismissal Tasks. Five Project-owned Scenarios use the original confirmed Targets and their own Cleanup TaskUses. The production Project retains the Tutorial associations, exact captured PNGs and original execution and Cleanup receipts. The candidate Studio was retired after production verification. See Atlas `docs/audits/TUT-000-SLICE-2-MENU-ACCEPTANCE.md` for the receipt identities, host recovery and publication record.
+
+The integrated launcher still needs a startup observation with Autodesk Identity Manager initially stopped. The candidate and its accepted parent produced the same unrelated TS2769 diagnostic at `tests/studio-tutorial-render.test.ts:18`. Slice 8 and Slice 9 retain their recorded acceptance and deferrals.
+
+**Historical status — 2026-12-07:** Slice 9, 8B.2 and 8C.3 are published and accepted. Slice 8C.3 is `dd91cb238869456905f8d97dd98a654a4eaf9c6f`; its closeout and publication evidence are retained in Atlas `docs/audits/TUT-000-SLICE-8C3-CLOSEOUT.md` and `/Users/tim/Dev/Atlas/acceptance/tut-000-slice-8c3/`. The user authorized consolidated 8D/8E verification and implementation plus the remaining Slices 2–6 in one unattended isolated initiative. 8D/8E verification and recovery of original operation-family requirements are underway; no Slice 7 production media generation is authorized. Overall execution remains **9 → 8 → 2 → 3 → 4 → 5 → 6 → 7**.
 
 ## Historical Slice 1 publication
 

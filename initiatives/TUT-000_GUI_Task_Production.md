@@ -1,6 +1,6 @@
 # TUT-000 GUI Task production
 
-**Current status — 2026-12-09.** Slice 2 and Slice 3, Dialog Operations and Standard Buttons, are complete, human accepted and published. Atlas main is `e0c2e3d0184426ce950521e02f7c19b5a07e40d9`. Slice 3 generates the full Network Properties dialog and its principal sections through API-003, with explicit Cancel and verified preservation of all 19 inspected network entries. Slice 4 remains pending.
+**Current status — 2026-12-09.** Slice 2 and Slice 3, Dialog Operations and Standard Buttons, are complete, human accepted and published. Atlas main is `e0c2e3d0184426ce950521e02f7c19b5a07e40d9`. Slice 3 generates the full Network Properties dialog and its principal sections through API-003, with explicit Cancel and verified preservation of all 19 inspected network entries. Slice 4's eight toolbar/control captures are human accepted at `9faa240c18adfa04463030d2ea9a40f1b1af6ebe`. Publication is held for the approved Slice 4A Capture Framing & Presentation refinement; its candidate has completed technical/live verification and is ready for human visual acceptance.
 
 ## Slice 2 publication
 
@@ -92,4 +92,29 @@ The closeout also observed a slow Knowledge workspace read. The elapsed span fro
 
 ## Slice 3 publication
 
-The human accepted both Network Properties images. Atlas `e0c2e3d0184426ce950521e02f7c19b5a07e40d9` is published. The user Resource Library `library.tut000.gui-operations` owns the reusable dialog capture and Cancel Tasks. The authoritative Aria Project owns the confirmed Network Properties action Target, Scenario, placements, images and receipts. Production Studio verification confirms both images in TUT-000, Structured, 07 Network Properties, and confirms the five previously accepted Slice 2 menu placements remain intact. The production `network_properties.py` adapter records the Aria-specific preference-derived naming and Delta Packages initialization behavior. It uses the native Cancel path and verifies the original network state. No Aria source changes were made. The inherited TypeScript diagnostic and integrated Autodesk Identity Manager cold-start qualification remain outstanding. Slice 4 has not started.
+The human accepted both Network Properties images. Atlas `e0c2e3d0184426ce950521e02f7c19b5a07e40d9` is published. The user Resource Library `library.tut000.gui-operations` owns the reusable dialog capture and Cancel Tasks. The authoritative Aria Project owns the confirmed Network Properties action Target, Scenario, placements, images and receipts. Production Studio verification confirms both images in TUT-000, Structured, 07 Network Properties, and confirms the five previously accepted Slice 2 menu placements remain intact. The production `network_properties.py` adapter records the Aria-specific preference-derived naming and Delta Packages initialization behavior. It uses the native Cancel path and verifies the original network state. No Aria source changes were made. The inherited TypeScript diagnostic and integrated Autodesk Identity Manager cold-start qualification remain outstanding. This is the Slice 3 publication checkpoint; subsequent Slice 4/4A status is recorded below.
+
+
+## Slice 4 and Slice 4A — 2026-12-09 candidate continuation
+
+The human visually accepted the eight original Slice 4 toolbar/control captures at Atlas
+`9faa240c18adfa04463030d2ea9a40f1b1af6ebe` on `candidate/tut-000-slice-4`.
+Publication is held for the explicitly authorized **TUT-000 — Slice 4A: Capture Framing & Presentation**.
+The published Atlas and Planning heads remain unchanged. This record does not mark Slice 4A human acceptance.
+
+Slice 4A extends Capture Screen State and the existing Visual Region, Media Container and shared
+Media Editor contracts. Captured pixels and capture evidence remain immutable. Resolved TaskUse
+properties supply a retained generated presentation baseline; the placement owns sparse editorial
+padding, background, border and corner overrides. Editorial edits do not execute an application.
+Region expansion is captured geometry, while canvas padding is reversible presentation.
+
+The isolated acceptance scope comprises the eight existing Section 04 Main Toolbar placements:
+`media-container.tut000-toolbar-groups`, `media-container.tut000-toolbar-shape-network`,
+`media-container.tut000-toolbar-neutral-mesh`, `media-container.tut000-toolbar-network-operations`,
+`media-container.tut000-toolbar-network-status`, `media-container.tut000-icon--current-network-label`,
+`media-container.tut000-icon--current-network-combo`, and `media-container.tut000-icon--network-state-widget`.
+Original bytes and receipts are retained. Bounded isolated fixtures exercise both capture modes,
+regeneration and Knowledge parity. No production promotion, merge or publication is authorized
+before the next human visual review. Evidence: `acceptance/tut-000-slice-4a/` in the Atlas workspace.
+
+Slice 4A technical closeout: 71 focused tests and the Vite build pass. Both capture padding modes ran through API-003; regeneration retained editorial framing and instructional geometry. All eight Section 04 sources/receipts remain byte-identical, with their non-destructive framing visible in Studio. Tutorial and Knowledge Save/reload parity is verified. The final two-placement queue prepared once and reused Session `a3ccb7b8-39a8-46c9-9b79-e6391830bdbe` on Maya PID 46438, with explicit Scenario Cleanup complete. Production preservation confirms 4,648 unchanged Project files and both original source documents. See Atlas `docs/audits/TUT-000-SLICE-4A-CAPTURE-PRESENTATION.md` and candidate snapshots under `production/aria/tutorials/tut-000/slice-4a/`. The inherited TypeScript diagnostic and Identity Manager initially-stopped cold-start qualification remain. **Slice 4A human acceptance and publication remain pending.**

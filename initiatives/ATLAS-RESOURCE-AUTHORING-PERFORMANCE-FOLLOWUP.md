@@ -1,0 +1,11 @@
+# Atlas Resource Authoring — Write-path Performance Follow-up
+
+**Status:** Observed follow-up; root cause not established; no implementation authorized by this record.
+
+During the 2026-12-10 TUT-000 Slice 5 canonical Task and Scenario authoring session, small resource writes repeatedly traversed accepted Project evidence and performed integrity and collision admission. The observed work was CPU-bound for some writes. An authoritative Task update also encountered a Node response-header timeout. The session observed a revision-basis discrepancy between cached `.atlas/tasks` representations and the authoritative asset read through the opened Resource Library.
+
+The evidence demonstrates a performance concern, not its cause. It does not establish whether traversal, admission, storage, response handling, cache freshness, or their interaction accounts for the observed latency. Do not weaken integrity admission, collision detection, revision guards, canonical ownership, or resource validation; do not route writes around API-001.
+
+The follow-up objective is to keep canonical programmatic Task and Scenario authoring lightweight while preserving those guarantees. The Slice 5 closeout retains the canonical resource-write result output and successful Tutorial write result under `resource-authoring-performance/`. The authoring-session record reports roughly 27 seconds for a Resource Library discovery, roughly 27 seconds across three sequential canonical resource registrations, and about 74 seconds for the Tutorial binding write; these are end-to-end observed spans, not isolated server timings. A prior Task update produced a Node response-header timeout and revision-basis discrepancy. The exact raw timeout text and per-request timing trace were not retained. Recover them if available before implementation work; do not treat these observations as a benchmark or infer an underlying bottleneck from them.
+
+This follow-up is distinct from the completed Slice 9 Studio cold-open and navigation improvements. It does not authorize a new performance implementation initiative or reopen Slice 9. Any later implementation requires its own scope, diagnosis, and authorization through the established Atlas process.

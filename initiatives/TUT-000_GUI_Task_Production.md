@@ -1,6 +1,6 @@
 # TUT-000 GUI Task production
 
-**Current status — 2026-12-09.** Slice 2 and Slice 3, Dialog Operations and Standard Buttons, are complete, human accepted and published. Atlas main is `e0c2e3d0184426ce950521e02f7c19b5a07e40d9`. Slice 3 generates the full Network Properties dialog and its principal sections through API-003, with explicit Cancel and verified preservation of all 19 inspected network entries. Slice 4's eight toolbar/control captures are human accepted at `9faa240c18adfa04463030d2ea9a40f1b1af6ebe`. Publication is held for the approved Slice 4A Capture Framing & Presentation refinement; Slice 4A has not been human accepted. The initial framing inspector required correction. Pass 1 now consolidates Presentation, Annotations and Resource in the accepted image canvas shell and is ready for human visual acceptance. Publication remains held.
+**Current status — 2026-12-09.** Slices 2, 3, 4 and 4A are human accepted and published. Atlas main is `1409ca17d50d55606ed5339cb0d3e5ba39a69fb1`; production Studio on port 5173 is bound to the authoritative Aria Project. The eight accepted Slice 4 images retain editable framing and complete API-003/Cleanup evidence. The production Main Interface Regions composition has three independently editable callouts and remains under its existing unapproved Reader Preview review state. The three recovered Slice 1F review compositions and their dependencies are now persisted in their Section 04 review placements. See the Slice 4/4A publication closeout below. Slice 5 is the next initiative boundary and has not begun.
 
 ## Slice 2 publication
 
@@ -126,3 +126,32 @@ Slice 4A technical closeout: 71 focused tests and the Vite build pass. Both capt
 Presentation, Annotations and Resource share the existing image editor shell, canvas, placement draft and history. Compact framing controls reuse accepted numeric/color/disclosure/reset mechanisms. The document form theme no longer overrides the image editor. API-003 generated Regions, toolbar-source and the existing bounded framing-regeneration fixture in one retained Maya Session; explicit Cleanup and composition preservation passed. Sixty focused tests and the Vite build passed; the inherited TypeScript diagnostic remains. Production and original sources are preserved.
 
 Evidence: Atlas `docs/audits/TUT-000-SLICE-4A-PASS1-IMAGE-EDITOR.md` and `/Users/tim/Dev/Atlas/acceptance/tut-000-slice-4a-pass1/`. Candidate Studio remains port 61099. Pass 2 multiple-image-annotation authoring and all movie integration remain deferred. No publication or production promotion authorized by this checkpoint.
+
+## Slice 4 and Slice 4A publication closeout — 2026-12-09
+
+Slices 4 and 4A are human accepted, integrated and published. Atlas main is `1409ca17d50d55606ed5339cb0d3e5ba39a69fb1`; the accepted `candidate/tut-000-slice-4` tip was integrated without rewriting its history. Production Studio on port 5173 runs that published checkout and is bound to the authoritative Aria Project `project.477e764a-962a-4166-9420-0e47561300c2`.
+
+Slice 4's eight accepted Section 04 placements are present with their original source pixels, verified outputs, execution and Cleanup evidence, and placement-local editable framing:
+
+- `media-container.tut000-toolbar-groups`
+- `media-container.tut000-toolbar-shape-network`
+- `media-container.tut000-toolbar-neutral-mesh`
+- `media-container.tut000-toolbar-network-operations`
+- `media-container.tut000-toolbar-network-status`
+- `media-container.tut000-icon--current-network-label`
+- `media-container.tut000-icon--current-network-combo`
+- `media-container.tut000-icon--network-state-widget`
+
+Production Read and the Image Media Editor were verified in Studio. The placements resolve to their accepted sources and preserve the separate generated presentation baseline and sparse editorial overrides. The retained source digest for `media-container.tut000-regions` is `sha256-393cfa89fe9396a60111fb883c3271411ca7ab4be6724cb7094f0f5ebbd9e8bc`. Its saved schema 2 composition has three independently identified callouts: `callout.b2bf52d102b1cf978cd963957056ce69` (Main Toolbar, observed target `aria.toolbar.main`), `callout.cd18ae8b-af71-43c0-9516-2630b1fdf21f` (Shape View, manually authored geometry), and `callout.bbf2e465-d86e-452a-804f-03b11e05b403` (Property View, manually authored geometry). All three render in production Studio Read and are editable in the published Image Media Editor. The composition remains unapproved for Reader Preview; no approval was fabricated or transitioned. No approved output existed before this publication, and none was created by it.
+
+The three recovered Slice 1F compositions are persisted in their existing review placements under Section 04 — Main Toolbar: `media-container.review-toolbar-highlight`, `media-container.review-file-new-highlight`, and `media-container.review-file-group-highlight`. Their original sources, capture receipts, callouts, layer identities and style dependencies were promoted through the Project editorial and style mechanisms. They were not flattened or substituted for other media.
+
+The User Resource Library `library.tut000.gui-operations` owns reusable Tasks `task.atlas.gui.set-control` and `task.atlas.capture-framed-widget`. The authoritative Project owns the eight Section 04 Scenarios, confirmed Target associations, Tutorial placements and composition state. The Project style catalog retains the accepted presets and palette. API-003 evidence verifies eight generated outputs and eight completed explicit Cleanup phases. A persisted production readback verified all 19 relevant placements: the Main Interface Regions image, three recovered review placements, eight Slice 4 placements, five accepted menu placements and two accepted Network Properties placements.
+
+The fresh production Project comparison retained at `acceptance/tut-000-slice-4-4a-publication-20261209/` compares 4,648 baseline files with 4,714 post-publication files: 66 additions, zero deletions and two expected edits (the prepared-session Scenario's effective profile correction and Tutorial identities). Added files are the promoted Slice 4 media and required capture/native/Cleanup evidence, the eight Scenarios, five confirmed Target resources, Project style catalog and retained derived/crop images. The User Library comparison records only the two accepted reusable Task files added. Pre-publication APFS backups, production screenshots, `production-verification.json`, media promotion ledger and exact diffs remain in that evidence directory.
+
+The production candidate runtime was retired after verification; published Studio remains active. The accepted source branch and all acceptance/recovery evidence remain recoverable. Maya was not restarted for publication; see the closeout record for the actual worker and prepared Session status.
+
+Accepted implementation records: Atlas `docs/audits/TUT-000-SLICE-4-CONTROLS-ACCEPTANCE.md`, `docs/audits/TUT-000-SLICE-4A-CAPTURE-PRESENTATION.md`, `docs/audits/TUT-000-SLICE-4A-PASS1-IMAGE-EDITOR.md`, `docs/audits/TUT-000-SLICE-4A-PASS2-MULTI-CALLOUTS.md`, and `docs/audits/TUT-000-SLICE-4A-PASS2-PUBLICATION-MANIFEST.md`; final candidate UX evidence at `/Users/tim/Dev/Atlas/acceptance/tut-000-slice-4a-pass2-ux/`.
+
+Remaining qualifications are unchanged: the inherited TypeScript diagnostic at `tests/studio-tutorial-render.test.ts:18`; Autodesk Identity Manager initially-stopped integrated cold-start verification; the Aria empty-tags fixture teardown workaround; Aria-specific Network Properties mutation behavior; Qt/DOM adapter refactoring; the existing Reader Preview parent-review restriction; and movie editing/integration, explicitly deferred until concrete instructional movie requirements exist. No Slice 5 work is included here. The next authorized scope is TUT-000 Slice 5 — List, Table, Tree & Option Selection.

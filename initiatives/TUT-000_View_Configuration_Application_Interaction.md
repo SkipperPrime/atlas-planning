@@ -1,6 +1,6 @@
 # TUT-000 — View Configuration & Application Interaction
 
-**Status: Candidate implementation prepared for human acceptance; live Maya execution, candidate media generation, and new Session layout binding remain blocked by Launch Profile integrity. Not published, editorially approved, or complete.**
+**Status: Candidate implementation extended for Project Development Mode and source-independent Launch Profile authority; live Maya execution, Session registration, and candidate media generation remain pending candidate worker authorization. Not published, editorially approved, or complete.**
 
 This candidate continues from accepted Slice 6 and preserves existing Task, Scenario, Tutorial, and Media Container identities. It consolidates application layout and interaction operations, extends selected TUT-000 view Scenarios, and binds the existing Split Maps and Combination Preview placements to their canonical Scenario producers. The candidate is isolated from production and remains available for review at Studio port 61107.
 
@@ -56,3 +56,13 @@ To enable live acceptance, provide an approved candidate Launch Profile revision
 ## Evidence
 
 Detailed source, resource, preservation, browser, build, regression, provider integrity, and API-003 preflight evidence is retained under `/Users/tim/Dev/Atlas/acceptance/tut-000-view-config/verification/`. The candidate has not been published or promoted to production.
+
+## Project Development Mode and Launch Authority Reconciliation (2026-12-12)
+
+The accepted lifecycle direction is recorded in [ADR-0079](../decisions/0079-project-development-and-production-lifecycle-modes.md). Atlas candidate commit `b64ddf49` adds typed Project lifecycle mode with legacy Production default, Project Settings editing, Development Mode replacement baseline persistence, failed/incomplete refresh diagnostics, unchanged-refresh suppression, and the explicit `npm run refresh:development -- <project-root>` trigger. The candidate Project `project.477e764a-962a-4166-9420-0e47561300c2` is set to Development Mode through the canonical lifecycle mutation API; the authoritative Project remains unchanged.
+
+The same commit separates mutable Aria source bytes from stable Launch Profile authority, accepts prior digest-coupled approvals and Layout Preset fingerprints compatibly, verifies protected executable/preferences/components as before, and adds current source binding/revision/component digests to prepared execution provenance. No candidate profile was registered or approved. The candidate worker configuration remains prepared-not-started; the profile uses a dedicated candidate socket and filesystem boundary, which requires the existing host authorization procedure if the host does not already authorize that runtime binding.
+
+Focused verification passed 175 tests across lifecycle, harvest persistence, Launch Profile integrity, layout, Session authoring, and movie runtime. The configured 39-file serial gate passed at 864/868, exactly matching the retained 2026-12-11 baseline failure identities and first-line diagnostics; no new gate regressions were found. Direct Vite production build passes with the existing large-chunk warning. TypeScript remains blocked only by the inherited `tests/studio-tutorial-render.test.ts:18` missing `tutorials` prop diagnostic.
+
+The application-source implementation at `/Users/tim/ExoTools/dev/aria` remains at `dce4d649eeb1b14f8da4cd64a554071cdbf68457` with the pre-existing `licensesystem` and `scripts/aria/prefs/jali.ini` modifications intact. No source, scene, Aria document, split-map data, Maya preference, or authoritative Project change was made. Maya PID `15885` is absent at the current check; no Maya worker has been started. The retained Studio on port 61107 remains bound to this candidate worktree and isolated Project. Live TUT-000 Session registration and API-003 media generation remain outstanding pending approved candidate worker runtime authority.

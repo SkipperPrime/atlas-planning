@@ -1,0 +1,46 @@
+# TUT-000 — View Configuration & Application Interaction
+
+**Status: Candidate implementation prepared for human acceptance; live Maya execution, candidate media generation, and new Session layout binding remain blocked by Launch Profile integrity. Not published, editorially approved, or complete.**
+
+This candidate continues from accepted Slice 6 and preserves existing Task, Scenario, Tutorial, and Media Container identities. It consolidates application layout and interaction operations, extends selected TUT-000 view Scenarios, and binds the existing Split Maps and Combination Preview placements to their canonical Scenario producers. The candidate is isolated from production and remains available for review at Studio port 61107.
+
+## Candidate scope and identity
+
+- Atlas branch: `candidate/tut-000-view-config`; candidate source commit `36faec937cbf349698abeccb5531ae89b01a0363`.
+- Atlas Planning branch: `candidate/tut-000-view-config`.
+- Candidate Project: `/Users/tim/Dev/Atlas/acceptance/tut-000-view-config/isolated/Aria`, Project `project.477e764a-962a-4166-9420-0e47561300c2`.
+- Candidate Studio: `http://127.0.0.1:61107/`.
+- Candidate discovery: 47 Tasks and 25 Scenarios, with zero Task/Scenario identity collisions or configuration conflicts.
+- Production remains on Studio port 5173 and the authoritative Project `/Users/tim/Documents/Atlas Projects/Aria`.
+
+## Implemented candidate capabilities
+
+Atlas now exposes reusable layout preset application and layout state capture/restore Tasks through the same provider operations used in prepared Session configuration. Session Definitions can select a Project-owned, profile-bound Layout Preset, applied after preparation and readiness. The Launcher & Layouts workspace remains the canonical authoring surface for profile-associated presets. Standalone Tasks support partial layout application and explicit state restoration. Qt internal dock sizing uses `resizeDocks()` and verifies actual region proportions, including tab groups.
+
+Atlas GUI operations now include PathChooser value setting with normal commit behavior and optional verification of loaded list entries, stable list-item selection and verification, and active Aria neutral selection. Existing Maya object selection, Aria node selection, view opening, capture, and button operations are reused. The existing Aria node-selection Task supports Replace/Add selection, expands ancestors, scrolls selected rows into view, and verifies the selection.
+
+Scenario cleanup now has explicit layout, Aria transient view, and Split Maps session restoration. A Scenario-created Combination Preview is reset and closed through Aria's dock manager when the captured baseline lacked that view. The Split Maps snapshot restores map path/list state, Maya selection and tool context without saving Maya scenes, Aria documents, preferences, or map data.
+
+## Candidate resources and placements
+
+- New Atlas shared Tasks: `task.atlas.set-path`, `task.atlas.select-list-item`, `task.atlas.select-network-neutral`, `task.atlas.apply-layout-preset`, `task.atlas.capture-layout-state`, `task.atlas.restore-layout-state`, `task.atlas.verify-list-items`, `task.atlas.capture-split-map-session`, `task.atlas.restore-split-map-session`, `task.capture-aria-view-state`, and `task.restore-aria-view-state`.
+- Existing Project Task `Select Aria Network Node` was revised in place for Replace/Add selection and Shape View reveal behavior.
+- Candidate Layout Presets cover Maya-hosted Aria, standalone Aria, Split Maps, Combination Preview, Shape/Property, and Node Graph arrangements.
+- New Project Scenarios: `scenario.tut000.view-split-maps` and `scenario.tut000.view-combination-preview`.
+- Existing Shape/Property and Node Graph capture Scenarios were revised in place to capture, apply, and restore per-view layouts.
+- Existing TUT-000 placements `media-container.tut000-view-split-maps-view` and `media-container.tut000-view-combination-preview` now use the new Scenario producers and have descriptive candidate caption/alt text. Existing display settings, requirements, outputs, and histories were preserved. Neither placement has a generated or selected output.
+- The existing Shape/Property and Node Graph outputs remain selected and retained. Their updated Scenarios have not been regenerated.
+
+## Verification and limitations
+
+Deterministic runtime, provider, Task catalog, state-restoration, and authoring tests passed (9 focused suites / 299 tests); the isolated production-regeneration suite passed 55/55; the Vite production build succeeds. `npm run check` remains blocked by the inherited TypeScript diagnostic in `tests/studio-tutorial-render.test.ts:18` (the mocked session omits `tutorials`).
+
+The configured 39-file serial gate completed 864/868 tests, with 76 suites passing and six suites failing. All four failures match the accepted Slice 6 baseline by test identity and first-line diagnostic; there are no new serial-gate regressions. A final 2-worker recheck completed 861/868: the same four baseline failures plus three `STACK_TRACE_ERROR` failures in `production-regeneration.test.ts` (`rejects contradictory fields in a native save decision`, `rejects contradictory fields in a native branch decision`, and `validates the promoted source owner when only the attempt survives`). Those three failures do not reproduce in the isolated serial 55/55 run or the configured serial gate. Machine-readable results and the baseline comparison are retained in the Atlas acceptance verification directory.
+
+No live Maya execution, API-003 generation, artifact selection, or image approval is claimed. Maya PID `15885` is an externally owned instance and must not be connected to, stopped, restarted, or modified. The retained review Launch Profile pins Aria scripts digest `sha256-aa5e72f6…`; the current checkout computes `sha256-c238839f…`. Its approval was not added to the candidate profile and no new approval was fabricated. API-003 preflight for all affected placements reports `Approved Application Launch Profiles host configuration is required.` Session registration for the new view-specific configurations is consequently blocked before persistence.
+
+To enable live acceptance, provide an approved candidate Launch Profile revision for the exact current Aria scripts digest and a dedicated isolated managed Maya worker that does not reuse PID `15885`, or close that external Maya instance normally and establish the managed worker through the approved operating procedure. Then register the two view-specific Session Definitions, rerun Session and Scenario verification, execute API-003 generation for the new placements and affected view captures, and leave outputs as candidates pending human editorial review.
+
+## Evidence
+
+Detailed source, resource, preservation, browser, build, regression, provider integrity, and API-003 preflight evidence is retained under `/Users/tim/Dev/Atlas/acceptance/tut-000-view-config/verification/`. The candidate has not been published or promoted to production.

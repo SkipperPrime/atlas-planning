@@ -6,7 +6,7 @@ This candidate continues from accepted Slice 6 and preserves existing Task, Scen
 
 ## Candidate scope and identity
 
-- Atlas branch: `candidate/tut-000-view-config`; candidate source commit `36faec937cbf349698abeccb5531ae89b01a0363`.
+- Atlas branch: `candidate/tut-000-view-config`; candidate source commit `71a19ecec261dc06c4ee3a9b0a148b00f58ddf2f`.
 - Atlas Planning branch: `candidate/tut-000-view-config`.
 - Candidate Project: `/Users/tim/Dev/Atlas/acceptance/tut-000-view-config/isolated/Aria`, Project `project.477e764a-962a-4166-9420-0e47561300c2`.
 - Candidate Studio: `http://127.0.0.1:61107/`.
@@ -21,6 +21,8 @@ Atlas GUI operations now include PathChooser value setting with normal commit be
 
 Scenario cleanup now has explicit layout, Aria transient view, and Split Maps session restoration. A Scenario-created Combination Preview is reset and closed through Aria's dock manager when the captured baseline lacked that view. The Split Maps snapshot restores map path/list state, Maya selection and tool context without saving Maya scenes, Aria documents, preferences, or map data.
 
+The final authoring pass corrected cleanup ordering: Aria view state is captured before instructional views open, and Split Maps cleanup uses its captured pre-Scenario path/map snapshot without a second instructional-path setter. The four revised Scenario revisions are recorded in `scenario-cleanup-canonical-readback-20261212.json`. The Scenario authoring script is idempotent and its six compositions passed duplicate-TaskUse identity checks. Native list `Add` now verifies that Qt retained the exact union of the previous and requested rows; it fails instead of reporting success if a single-selection view discards prior selection. `Replace` verifies that only the requested row remains selected.
+
 ## Candidate resources and placements
 
 - New Atlas shared Tasks: `task.atlas.set-path`, `task.atlas.select-list-item`, `task.atlas.select-network-neutral`, `task.atlas.apply-layout-preset`, `task.atlas.capture-layout-state`, `task.atlas.restore-layout-state`, `task.atlas.verify-list-items`, `task.atlas.capture-split-map-session`, `task.atlas.restore-split-map-session`, `task.capture-aria-view-state`, and `task.restore-aria-view-state`.
@@ -33,9 +35,9 @@ Scenario cleanup now has explicit layout, Aria transient view, and Split Maps se
 
 ## Verification and limitations
 
-Deterministic runtime, provider, Task catalog, state-restoration, and authoring tests passed (9 focused suites / 299 tests); the isolated production-regeneration suite passed 55/55; the Vite production build succeeds. `npm run check` remains blocked by the inherited TypeScript diagnostic in `tests/studio-tutorial-render.test.ts:18` (the mocked session omits `tutorials`).
+Deterministic focused verification passed: list selection runtime 12/12; layout/Session/provider 6 suites / 113 tests; Launcher, Task authoring, and Studio editor 5 suites / 64 tests; the isolated production-regeneration suite 55/55. The Vite production build succeeds. `npm run check` remains blocked by the inherited TypeScript diagnostic in `tests/studio-tutorial-render.test.ts:18` (the mocked session omits `tutorials`).
 
-The configured 39-file serial gate completed 864/868 tests, with 76 suites passing and six suites failing. All four failures match the accepted Slice 6 baseline by test identity and first-line diagnostic; there are no new serial-gate regressions. A final 2-worker recheck completed 861/868: the same four baseline failures plus three `STACK_TRACE_ERROR` failures in `production-regeneration.test.ts` (`rejects contradictory fields in a native save decision`, `rejects contradictory fields in a native branch decision`, and `validates the promoted source owner when only the attempt survives`). Those three failures do not reproduce in the isolated serial 55/55 run or the configured serial gate. Machine-readable results and the baseline comparison are retained in the Atlas acceptance verification directory.
+The configured 39-file serial gate after the final source change completed 864/868 tests, with 76 suites passing and six suites failing. All four failures match the accepted Slice 6 baseline by test identity and first-line diagnostic; there are no new serial-gate regressions. The final 2-worker recheck completed 861/868: the same four baseline failures plus three `STACK_TRACE_ERROR` failures in `production-regeneration.test.ts` (`rejects contradictory fields in a native save decision`, `rejects contradictory fields in a native branch decision`, and `validates the promoted source owner when only the attempt survives`). Those three failures do not reproduce in the isolated serial 55/55 run or the configured serial gate. Machine-readable results and the baseline comparison are retained in the Atlas acceptance verification directory.
 
 No live Maya execution, API-003 generation, artifact selection, or image approval is claimed. Maya PID `15885` is an externally owned instance and must not be connected to, stopped, restarted, or modified. The retained review Launch Profile pins Aria scripts digest `sha256-aa5e72f6…`; the current checkout computes `sha256-c238839f…`. Its approval was not added to the candidate profile and no new approval was fabricated. API-003 preflight for all affected placements reports `Approved Application Launch Profiles host configuration is required.` Session registration for the new view-specific configurations is consequently blocked before persistence.
 

@@ -86,3 +86,20 @@ Two canonical API-003 Combination Preview attempts produced the same 1396 × 868
 The Split Maps Scenario loaded the saved right map before enabling Artisan and then selected the required left map. Maya reported 12,466 weights whose digest matched the protected left map. The initial hosted Qt screenshot omitted the native GPU viewport. It was retained as diagnostic history. The capture provider now includes the renderer pixels of the owned Maya model panels. Native Cleanup evidence includes the source-neutral paint attribute, map session, original list selection, directory binding, tool, camera and dock layout.
 
 The retained acceptance record at `/Users/tim/Dev/Atlas/acceptance/tut-000-view-config/ACCEPTANCE.md` links the canonical inventories, generated images, execution receipts, preservation comparisons and Studio walkthrough.
+
+## Integrated human acceptance candidate
+
+Atlas candidate `8aa4af27187638304cf1e55723246309637b8b74` serves the isolated Development Mode Project at port 61107. Four source files served by the listener matched the committed Git blobs. The isolated resource corpus contains 47 Tasks, 25 Scenarios, six compatible Layout Presets, one retained preset for the earlier Review profile, and three Session Definitions.
+
+Studio saved and decoded all four selected outputs. The original caption, alternative text, framing and editorial state of each placement were preserved. Replacing an unannotated source at a different size used the explicit Studio geometry review. Generated artifacts and receipts for previously selected sources were verified by digest.
+
+| Placement | Size | Selected API-003 receipt |
+|---|---:|---|
+| Split Maps | 3840 × 1476 | `8fc62a5ed5023d2f7d001800d1ff64abe3831dcee97ef0472d7dbaefca1442c9` |
+| Combination Preview | 1396 × 868 | `270a745a5f5e0f2903bcececbf993f4aefe77f985bf2f797348ef25bf98ae3c2` |
+| Shape/Property | 1396 × 868 | `5006e37a36865d3b8fed908bf80910ed2f9e30a8b5e4bfeee96154ac12ef22ec` |
+| Node Graph | 1396 × 868 | `91973510c7a89d26d781439e4d1f3d8ceef7bf9dfef7497993fe021809b1df0e` |
+
+Both new Scenarios repeated on their own prepared Session. Split Maps → Combination Preview → Split Maps exercised both cross-configuration orders with verified dedicated-worker handoffs. Shape/Property → Node Graph reused its Base Session. The final Graph run exercised the tabification and activation operations, achieved 38:62 effective sizing and restored all seven docks and the complete Aria view snapshot. Native evidence verified the Split Maps buffer, active tool, selection and directory restoration. The corrected GPU capture was independently compared with the Maya window.
+
+The candidate was left with a fresh, unclaimed Maya 2025 peer for the first human Generate. The approved worker sandbox permits the Session execution roots. The direct interactive Launcher uses a different root; its narrow candidate-only authorization package and the macOS permission decisions are retained. Production Studio, all 5,168 authoritative Project entries, the published repositories and twelve protected source/preference/map files were verified. The human acceptance record, evidence, exact runtime identity and direct image links are in `/Users/tim/Dev/Atlas/acceptance/tut-000-view-config/ACCEPTANCE.md`.
